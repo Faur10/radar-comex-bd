@@ -1,29 +1,221 @@
 [
   {
-    "id": "2026-11-27-actualizacion-del-tipo-de-cambio-oficial-del-bcra-42f902",
-    "slug": "actualizacion-del-tipo-de-cambio-oficial-del-bcra",
+    "id": "2026-11-30-actualizacion-del-tipo-de-cambio-oficial-del-mulc-al-30-de-noviembre-de-2026-a7198d",
+    "slug": "actualizacion-del-tipo-de-cambio-oficial-del-mulc-al-30-de-noviembre-de-2026",
     "organismo": "BCRA",
-    "fecha": "2026-11-27",
-    "impacto": "medio",
+    "fecha": "2026-11-30",
+    "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
       "MULC",
-      "tipo de cambio",
-      "divisas",
-      "operaciones cambiarias"
+      "Tipo de Cambio",
+      "BCRA",
+      "Divisas",
+      "Comercio Exterior"
     ],
-    "titulo": "Actualización del tipo de cambio oficial del BCRA",
-    "resumen": "Se informa el valor del tipo de cambio oficial del Mercado Único y Libre de Cambios para la fecha indicada.",
-    "queSignifica": "El operador debe utilizar esta cotización de referencia para la liquidación de divisas o el cálculo de obligaciones en moneda extranjera. Se sugiere verificar su impacto en los costos operativos y la registración contable de las operaciones de comercio exterior.",
+    "titulo": "Actualización del tipo de cambio oficial del MULC al 30 de noviembre de 2026",
+    "resumen": "El BCRA ha fijado el tipo de cambio oficial para el Mercado Único y Libre de Cambios en 1064.05 pesos argentinos por dólar estadounidense para la fecha indicada.",
+    "queSignifica": "Se sugiere verificar este valor al realizar el cierre de operaciones de cambio o al calcular costos de tributos aduaneros vinculados al tipo de cambio vendedor. Se recomienda validar la vigencia de este valor con su entidad bancaria antes de cursar cualquier liquidación.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-11-27T19:18:18.757Z"
+    "actualizadoEn": "2026-11-30T23:03:35.488Z"
   },
   {
-    "id": "2026-11-27-nueva-terminal-de-cargas-habilitada-por-senasa-en-santa-elena-entre-rios-01d6fe",
+    "id": "2026-11-30-prorroga-de-vigencia-para-la-solvencia-economica-de-operadores-de-comercio-exter-7c2f41",
+    "slug": "prorroga-de-vigencia-para-la-solvencia-economica-de-operadores-de-comercio-exter",
+    "organismo": "ARCA",
+    "fecha": "2026-11-30",
+    "impacto": "medio",
+    "categoria": "normativa",
+    "tags": [
+      "garantía de actuación",
+      "solvencia económica",
+      "operadores de comercio exterior",
+      "ARCA",
+      "régimen de garantías"
+    ],
+    "titulo": "Prórroga de vigencia para la solvencia económica de operadores de comercio exterior",
+    "resumen": "La normativa extiende el plazo de validez de la solvencia económica acreditada mediante garantía de actuación para los operadores del comercio exterior. Esto asegura la continuidad administrativa de los sujetos alcanzados ante el organismo.",
+    "queSignifica": "Debe revisar el estado de su garantía de actuación en el sistema informático para verificar si su plazo de vigencia ha sido extendido automáticamente. Se sugiere consultar con su asesor legal o despachante para confirmar si esta prórroga alcanza específicamente a su situación particular.",
+    "fuente": {
+      "nombre": "Boletín Oficial de la República Argentina",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351041/20261130"
+    },
+    "normativaRef": "Resolución General 5930/2026",
+    "publicadoEn": "2026-11-30T23:02:29.539Z",
+    "actualizadoEn": "2026-11-30T23:03:35.488Z"
+  },
+  {
+    "id": "2026-11-30-actualizacion-de-normas-operativas-del-bcra-para-el-acceso-al-mercado-de-cambios-137368",
+    "slug": "actualizacion-de-normas-operativas-del-bcra-para-el-acceso-al-mercado-de-cambios",
+    "organismo": "BCRA",
+    "fecha": "2026-11-30",
+    "impacto": "alto",
+    "categoria": "normativa",
+    "tags": [
+      "MULC",
+      "Acceso al Mercado de Cambios",
+      "BCRA",
+      "Giros al exterior",
+      "Cumplimiento cambiario"
+    ],
+    "titulo": "Actualización de normas operativas del BCRA para el acceso al Mercado de Cambios",
+    "resumen": "La norma establece modificaciones en los requisitos y condiciones para el acceso al mercado de cambios respecto a las operaciones de comercio exterior. Define nuevos controles y exigencias documentales para cursar pagos al exterior.",
+    "queSignifica": "Es necesario revisar exhaustivamente el cumplimiento de las nuevas condiciones impuestas para el giro de divisas antes de realizar cualquier operación. Se recomienda validar con su entidad bancaria si la operatoria actual se ve alcanzada por los nuevos plazos o requisitos técnicos.",
+    "fuente": {
+      "nombre": "Boletín Oficial de la República Argentina",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351048/20261130"
+    },
+    "normativaRef": "Comunicación \"A\" 8512/2026",
+    "publicadoEn": "2026-11-30T23:02:34.699Z",
+    "actualizadoEn": "2026-11-30T23:03:35.488Z"
+  },
+  {
+    "id": "2026-11-30-actualizacion-de-normas-de-acceso-al-mercado-de-cambios-del-bcra-10f63a",
+    "slug": "actualizacion-de-normas-de-acceso-al-mercado-de-cambios-del-bcra",
+    "organismo": "BCRA",
+    "fecha": "2026-11-30",
+    "impacto": "alto",
+    "categoria": "normativa",
+    "tags": [
+      "MULC",
+      "BCRA",
+      "Cambios",
+      "Acceso al Mercado",
+      "Regulaciones Cambiarias"
+    ],
+    "titulo": "Actualización de normas de acceso al mercado de cambios del BCRA",
+    "resumen": "La Comunicación A 8513/2026 introduce modificaciones en la normativa que rige el acceso al mercado de cambios para operaciones de comercio exterior. Esta disposición actualiza las condiciones y requisitos vigentes para la liquidación y pago de divisas.",
+    "queSignifica": "Es necesario verificar de inmediato si los formularios o declaraciones juradas actuales requieren ajustes conforme a la nueva redacción normativa. Se sugiere consultar con su entidad bancaria para validar la continuidad de los giros pendientes y evitar potenciales bloqueos operativos.",
+    "fuente": {
+      "nombre": "Boletín Oficial de la República Argentina",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351049/20261130"
+    },
+    "normativaRef": "Comunicación \"A\" 8513/2026",
+    "publicadoEn": "2026-11-30T23:02:40.333Z",
+    "actualizadoEn": "2026-11-30T23:03:35.488Z"
+  },
+  {
+    "id": "2026-11-30-convocatoria-del-cda-a-mesa-de-trabajo-para-asociados-068ff9",
+    "slug": "convocatoria-del-cda-a-mesa-de-trabajo-para-asociados",
+    "organismo": "Aduana",
+    "fecha": "2026-11-30",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "CDA",
+      "comercio exterior",
+      "mesa de trabajo",
+      "gestión aduanera"
+    ],
+    "titulo": "Convocatoria del CDA a Mesa de Trabajo para asociados",
+    "resumen": "El Centro Despachantes de Aduana convoca a sus miembros a un espacio de diálogo profesional.",
+    "queSignifica": "Se sugiere revisar el cronograma del CDA para evaluar la participación si los temas a tratar afectan su operativa cotidiana. No requiere acciones inmediatas sobre operaciones de comercio exterior.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42878"
+    },
+    "publicadoEn": "2026-11-24T20:28:30.182Z",
+    "actualizadoEn": "2026-11-30T23:03:35.488Z"
+  },
+  {
+    "id": "2026-11-30-publicacion-de-la-edicion-n-912-de-la-revista-comercio-exterior-del-cda-e96630",
+    "slug": "publicacion-de-la-edicion-n-912-de-la-revista-comercio-exterior-del-cda",
+    "organismo": "Aduana",
+    "fecha": "2026-11-30",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "CDA",
+      "capacitacion",
+      "revista",
+      "comercio exterior"
+    ],
+    "titulo": "Publicación de la edición Nº 912 de la Revista Comercio Exterior del CDA",
+    "resumen": "El Centro Despachantes de Aduana ha publicado la edición digital Nº 912 de su revista institucional. Este material contiene información técnica y de actualidad sobre el sector.",
+    "queSignifica": "Se sugiere revisar el índice de la revista para identificar posibles artículos de interés sobre cambios en la normativa vigente. No implica modificaciones operativas ni procedimentales.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42815"
+    },
+    "publicadoEn": "2026-11-30T23:02:53.579Z",
+    "actualizadoEn": "2026-11-30T23:03:35.488Z"
+  },
+  {
+    "id": "2026-11-30-capacitacion-sobre-control-valoracion-y-tributacion-aduanera-0b7db6",
+    "slug": "capacitacion-sobre-control-valoracion-y-tributacion-aduanera",
+    "organismo": "Aduana",
+    "fecha": "2026-11-30",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "capacitación",
+      "valoración aduanera",
+      "tributación",
+      "control aduanero",
+      "gestión de riesgo"
+    ],
+    "titulo": "Capacitación sobre control, valoración y tributación aduanera",
+    "resumen": "El CDA y SUPARA convocan a una jornada de formación sobre criterios de control y valoración.",
+    "queSignifica": "Se sugiere evaluar la participación si se requiere profundizar en criterios técnicos de valoración y tributación. Es una actividad informativa y no implica cambios operativos obligatorios.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42879"
+    },
+    "publicadoEn": "2026-11-24T20:28:12.572Z",
+    "actualizadoEn": "2026-11-30T23:03:35.488Z"
+  },
+  {
+    "id": "2026-11-30-informe-sobre-la-asamblea-general-ordinaria-del-centro-despachantes-de-aduana-14afa7",
+    "slug": "informe-sobre-la-asamblea-general-ordinaria-del-centro-despachantes-de-aduana",
+    "organismo": "Aduana",
+    "fecha": "2026-11-27",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "institucional",
+      "CDA",
+      "gremial",
+      "comercio exterior",
+      "despachantes"
+    ],
+    "titulo": "Informe sobre la Asamblea General Ordinaria del Centro Despachantes de Aduana",
+    "resumen": "Se realizó la Asamblea General Ordinaria institucional en la sede del Centro Despachantes de Aduana para tratar temas internos de la entidad.",
+    "queSignifica": "Se trata de un evento institucional sin impacto operativo para el comercio exterior; se recomienda mantenerse informado sobre las minutas de la asamblea para conocer la agenda gremial del sector.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42888"
+    },
+    "publicadoEn": "2026-11-30T23:03:14.080Z",
+    "actualizadoEn": "2026-11-30T23:03:35.488Z"
+  },
+  {
+    "id": "2026-11-30-habilitacion-de-preinscripcion-online-para-la-asamblea-general-ordinaria-del-cda-f58e33",
+    "slug": "habilitacion-de-preinscripcion-online-para-la-asamblea-general-ordinaria-del-cda",
+    "organismo": "Aduana",
+    "fecha": "2026-11-27",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "CDA",
+      "Asamblea",
+      "Gestion Institucional"
+    ],
+    "titulo": "Habilitación de preinscripción online para la Asamblea General Ordinaria del CDA",
+    "resumen": "El Centro Despachantes de Aduana informa la apertura del proceso de preinscripción digital para su próxima Asamblea General Ordinaria.",
+    "queSignifica": "Los socios habilitados deben verificar si tienen intención de participar en la asamblea y realizar el trámite online. Se recomienda revisar el cronograma institucional para asegurar el cumplimiento de las formalidades correspondientes.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42836"
+    },
+    "publicadoEn": "2026-10-28T16:24:18.917Z",
+    "actualizadoEn": "2026-11-30T23:03:35.488Z"
+  },
+  {
+    "id": "2026-11-30-nueva-terminal-de-cargas-habilitada-por-senasa-en-santa-elena-entre-rios-05b374",
     "slug": "nueva-terminal-de-cargas-habilitada-por-senasa-en-santa-elena-entre-rios",
     "organismo": "SENASA",
     "fecha": "2026-11-27",
@@ -32,61 +224,43 @@
     "tags": [
       "SENASA",
       "Exportación",
-      "Terminal de Cargas",
-      "Origen Vegetal",
-      "Habilitación"
+      "Logística",
+      "Habilitación",
+      "Origen vegetal"
     ],
     "titulo": "Nueva terminal de cargas habilitada por SENASA en Santa Elena, Entre Ríos",
-    "resumen": "El SENASA habilitó una nueva terminal en Santa Elena para la operatoria de exportación de productos de origen vegetal.",
-    "queSignifica": "Los exportadores con base en la zona pueden evaluar esta terminal como una nueva alternativa logística para sus embarques. Se recomienda verificar con el operador logístico si la terminal cuenta con las certificaciones específicas para el tipo de producto vegetal a exportar.",
+    "resumen": "El SENASA habilitó un nuevo establecimiento en Santa Elena, Entre Ríos, para operar en la exportación de productos de origen vegetal tras verificar el cumplimiento de requisitos operativos.",
+    "queSignifica": "Los exportadores del sector vegetal deben revisar si esta nueva terminal optimiza su cadena logística. Se sugiere verificar con sus agentes de carga la disponibilidad de servicios en este nodo para sus futuras operaciones.",
     "fuente": {
       "nombre": "SENASA Comunica",
       "url": "https://www.argentina.gob.ar/noticias/se-registro-una-nueva-terminal-de-cargas-en-entre-rios-para-la-exportacion-de-productos-de"
     },
     "publicadoEn": "2026-11-27T19:17:40.723Z",
-    "actualizadoEn": "2026-11-27T19:18:18.757Z"
+    "actualizadoEn": "2026-11-30T23:03:35.488Z"
   },
   {
-    "id": "2026-11-27-retiro-del-mercado-de-nueve-lotes-de-gobbifol-5492ac",
-    "slug": "retiro-del-mercado-de-nueve-lotes-de-gobbifol",
+    "id": "2026-11-30-retiro-preventivo-de-nueve-lotes-de-gobbifol-por-parte-de-anmat-d481de",
+    "slug": "retiro-preventivo-de-nueve-lotes-de-gobbifol-por-parte-de-anmat",
     "organismo": "ANMAT / INAL",
     "fecha": "2026-11-27",
     "impacto": "alto",
-    "categoria": "logistica",
-    "tags": [],
-    "titulo": "Retiro del mercado de nueve lotes de GOBBIFOL",
-    "resumen": "Retiro del mercado de nueve lotes de GOBBIFOL",
-    "queSignifica": "Consultá si esta normativa exige nuevas certificaciones, registros o modifica los plazos logísticos en la cadena de importación/exportación.",
+    "categoria": "importacion",
+    "tags": [
+      "ANMAT",
+      "RETIRO DE MERCADO",
+      "CONTROL SANITARIO",
+      "PRODUCTO FARMACEUTICO",
+      "GESTION DE RIESGO"
+    ],
+    "titulo": "Retiro preventivo de nueve lotes de GOBBIFOL por parte de ANMAT",
+    "resumen": "La ANMAT dispuso el retiro del mercado de nueve lotes del producto GOBBIFOL debido a posibles desvíos de calidad. La medida exige el cese inmediato de la comercialización y distribución de los lotes afectados.",
+    "queSignifica": "Debe verificar si cuenta con stock o despachos en curso de los lotes alcanzados por la medida para evitar su comercialización. Se recomienda auditar el inventario y contactar al departamento de asuntos regulatorios o al laboratorio fabricante para coordinar el retiro.",
     "fuente": {
       "nombre": "ANMAT – Alertas",
       "url": "https://www.argentina.gob.ar/noticias/retiro-del-mercado-de-nueve-lotes-de-gobbifol"
     },
     "publicadoEn": "2026-11-27T19:17:55.680Z",
-    "actualizadoEn": "2026-11-27T19:18:18.757Z"
-  },
-  {
-    "id": "2026-11-26-preinscripcion-online-para-la-asamblea-general-ordinaria-del-cda-ca430a",
-    "slug": "preinscripcion-online-para-la-asamblea-general-ordinaria-del-cda",
-    "organismo": "Aduana",
-    "fecha": "2026-11-26",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "Asamblea",
-      "Institucional",
-      "Despachantes",
-      "Gremial"
-    ],
-    "titulo": "Preinscripción online para la Asamblea General Ordinaria del CDA",
-    "resumen": "El Centro Despachantes de Aduana habilitó el sistema de preinscripción digital para su próxima Asamblea General Ordinaria.",
-    "queSignifica": "Esta comunicación es de carácter institucional y no afecta la operatividad aduanera. Se recomienda a los asociados revisar el sitio oficial del CDA si desean participar o conocer el orden del día.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42836"
-    },
-    "publicadoEn": "2026-10-28T16:24:18.917Z",
-    "actualizadoEn": "2026-11-26T19:24:51.788Z"
+    "actualizadoEn": "2026-11-30T23:03:35.488Z"
   },
   {
     "id": "2026-11-26-inauguracion-de-muestra-de-arte-en-el-centro-despachantes-de-aduana-5c7462",
@@ -203,53 +377,6 @@
     },
     "normativaRef": "Comunicación \"A\" 8511/2026",
     "publicadoEn": "2026-11-24T20:28:04.261Z",
-    "actualizadoEn": "2026-11-26T19:24:51.788Z"
-  },
-  {
-    "id": "2026-11-26-capacitacion-sobre-control-valoracion-y-tributacion-aduanera-76594b",
-    "slug": "capacitacion-sobre-control-valoracion-y-tributacion-aduanera",
-    "organismo": "Aduana",
-    "fecha": "2026-11-24",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "capacitación",
-      "valoración aduanera",
-      "tributación",
-      "control aduanero",
-      "actualización profesional"
-    ],
-    "titulo": "Capacitación sobre control, valoración y tributación aduanera",
-    "resumen": "El CDA y SUPARA convocan a una jornada de capacitación técnica sobre mecanismos de control, valoración y tributación en el comercio exterior.",
-    "queSignifica": "Se sugiere revisar el temario de la convocatoria para evaluar si los contenidos resultan pertinentes para actualizar los conocimientos operativos de su equipo técnico.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42879"
-    },
-    "publicadoEn": "2026-11-24T20:28:12.572Z",
-    "actualizadoEn": "2026-11-26T19:24:51.788Z"
-  },
-  {
-    "id": "2026-11-26-convocatoria-del-cda-a-mesa-de-trabajo-para-asociados-542b97",
-    "slug": "convocatoria-del-cda-a-mesa-de-trabajo-para-asociados",
-    "organismo": "Aduana",
-    "fecha": "2026-11-24",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "comercio exterior",
-      "mesa de trabajo",
-      "gestión aduanera"
-    ],
-    "titulo": "Convocatoria del CDA a Mesa de Trabajo para asociados",
-    "resumen": "El Centro Despachantes de Aduana organiza un espacio de intercambio para sus socios sobre temas de interés en la operativa de comercio exterior.",
-    "queSignifica": "Se sugiere a los asociados consultar el cronograma de la entidad para verificar si los temas a tratar impactan en sus operaciones vigentes y evaluar la conveniencia de participar.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42878"
-    },
-    "publicadoEn": "2026-11-24T20:28:30.182Z",
     "actualizadoEn": "2026-11-26T19:24:51.788Z"
   },
   {
@@ -674,127 +801,5 @@
     },
     "publicadoEn": "2026-11-17T18:54:57.216Z",
     "actualizadoEn": "2026-11-19T18:48:41.736Z"
-  },
-  {
-    "id": "2026-11-16-xi-encuentro-nacional-de-despachantes-de-aduana-en-mar-del-plata-82b875",
-    "slug": "xi-encuentro-nacional-de-despachantes-de-aduana-en-mar-del-plata",
-    "organismo": "Aduana",
-    "fecha": "2026-11-13",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "capacitacion",
-      "comercio exterior",
-      "despachantes de aduana",
-      "actualidad gremial"
-    ],
-    "titulo": "XI Encuentro Nacional de Despachantes de Aduana en Mar del Plata",
-    "resumen": "Se llevó a cabo el encuentro anual del Centro Despachantes de Aduana con el objetivo de debatir sobre la actualidad del sector. La reunión tuvo un carácter institucional y académico sin cambios normativos asociados.",
-    "queSignifica": "Es una noticia de carácter institucional. Se recomienda verificar los canales oficiales del CDA para acceder a las minutas de los temas técnicos tratados durante el evento.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42854"
-    },
-    "publicadoEn": "2026-09-30T16:12:09.264Z",
-    "actualizadoEn": "2026-11-16T19:58:48.985Z"
-  },
-  {
-    "id": "2026-11-16-recordatorio-sobre-el-procedimiento-para-certificados-derivados-dcf1f1",
-    "slug": "recordatorio-sobre-el-procedimiento-para-certificados-derivados",
-    "organismo": "Aduana",
-    "fecha": "2026-11-13",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "Certificados Derivados",
-      "DI TECN",
-      "Procedimiento aduanero",
-      "Documentación",
-      "Simplificación"
-    ],
-    "titulo": "Recordatorio sobre el procedimiento para certificados derivados",
-    "resumen": "La Dirección de Técnica reitera el cumplimiento del procedimiento vigente para la gestión de certificados derivados.",
-    "queSignifica": "Se recomienda revisar el instructivo técnico vigente para asegurar que las presentaciones se ajusten a los requisitos formales y evitar rechazos operativos.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42860"
-    },
-    "publicadoEn": "2026-11-13T17:27:42.257Z",
-    "actualizadoEn": "2026-11-16T19:58:48.985Z"
-  },
-  {
-    "id": "2026-11-16-retiro-del-mercado-de-lote-de-ciprofloxacina-ugal-por-anmat-632d51",
-    "slug": "retiro-del-mercado-de-lote-de-ciprofloxacina-ugal-por-anmat",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-11-13",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "productos médicos",
-      "retiro de mercado",
-      "control sanitario",
-      "bloqueo operativo"
-    ],
-    "titulo": "Retiro del mercado de lote de Ciprofloxacina UGAL por ANMAT",
-    "resumen": "La ANMAT dispuso el retiro preventivo del mercado de un lote específico del medicamento Ciprofloxacina UGAL. La medida responde a una alerta sanitaria que impide su comercialización y uso.",
-    "queSignifica": "El importador debe verificar inmediatamente sus inventarios y stock en depósito para identificar si posee unidades del lote afectado. Se sugiere suspender preventivamente la comercialización o despacho de dicho lote hasta obtener instrucciones específicas del organismo.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/retiro-del-mercado-de-un-lote-de-ciprofloxacina-ugal"
-    },
-    "publicadoEn": "2026-11-16T19:58:41.762Z",
-    "actualizadoEn": "2026-11-16T19:58:48.985Z"
-  },
-  {
-    "id": "2026-11-13-actualizacion-de-normas-cambiarias-bcra-comunicacion-a-8502-aaf8ed",
-    "slug": "actualizacion-de-normas-cambiarias-bcra-comunicacion-a-8502",
-    "organismo": "BCRA",
-    "fecha": "2026-11-13",
-    "impacto": "alto",
-    "categoria": "normativa",
-    "tags": [
-      "MULC",
-      "BCRA",
-      "Cambios",
-      "Liquidación",
-      "Operaciones"
-    ],
-    "titulo": "Actualización de normas cambiarias BCRA Comunicación A 8502",
-    "resumen": "La norma establece nuevas disposiciones sobre el acceso y la operatoria en el Mercado Único y Libre de Cambios (MULC). Afecta directamente la normativa vigente que regula los pagos de importaciones y cobros de exportaciones.",
-    "queSignifica": "Es necesario que el importador o exportador revise con su entidad bancaria cómo estas modificaciones impactan en sus operaciones en curso. Se recomienda verificar los nuevos plazos y requisitos para evitar posibles bloqueos en las transferencias.",
-    "fuente": {
-      "nombre": "Boletín Oficial de la República Argentina",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350299/20261113"
-    },
-    "normativaRef": "Comunicación \"A\" 8502/2026",
-    "publicadoEn": "2026-11-13T17:27:21.003Z",
-    "actualizadoEn": "2026-11-13T17:28:56.002Z"
-  },
-  {
-    "id": "2026-11-13-actualizacion-de-normas-cambiarias-para-el-acceso-al-mercado-libre-de-cambios-1b4f57",
-    "slug": "actualizacion-de-normas-cambiarias-para-el-acceso-al-mercado-libre-de-cambios",
-    "organismo": "BCRA",
-    "fecha": "2026-11-13",
-    "impacto": "alto",
-    "categoria": "normativa",
-    "tags": [
-      "BCRA",
-      "MULC",
-      "acceso a divisas",
-      "comercio exterior",
-      "pagos al exterior"
-    ],
-    "titulo": "Actualización de normas cambiarias para el acceso al Mercado Libre de Cambios",
-    "resumen": "La comunicación establece nuevas pautas operativas para la gestión y acceso a divisas en el MULC vinculadas a operaciones de comercio exterior. Define criterios técnicos que modifican los requisitos de cumplimiento previos a la liquidación o pago de operaciones.",
-    "queSignifica": "Debe verificar su situación particular en el sistema del BCRA y consultar con su entidad financiera la aplicación de esta norma sobre sus giros pendientes. Se recomienda analizar minuciosamente los nuevos requisitos de conformidad para evitar bloqueos en el acceso al mercado de cambios.",
-    "fuente": {
-      "nombre": "Boletín Oficial de la República Argentina",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350300/20261113"
-    },
-    "normativaRef": "Comunicación \"A\" 8507/2026",
-    "publicadoEn": "2026-11-13T17:27:27.641Z",
-    "actualizadoEn": "2026-11-13T17:28:56.002Z"
   }
 ]
