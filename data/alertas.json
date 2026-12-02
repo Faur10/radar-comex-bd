@@ -1,27 +1,209 @@
 [
   {
-    "id": "2026-11-30-actualizacion-del-tipo-de-cambio-oficial-del-mulc-al-30-de-noviembre-de-2026-a7198d",
-    "slug": "actualizacion-del-tipo-de-cambio-oficial-del-mulc-al-30-de-noviembre-de-2026",
+    "id": "2026-12-02-actualizacion-del-tipo-de-cambio-oficial-mulc-al-01-12-2026-d7b5aa",
+    "slug": "actualizacion-del-tipo-de-cambio-oficial-mulc-al-01-12-2026",
     "organismo": "BCRA",
-    "fecha": "2026-11-30",
-    "impacto": "bajo",
+    "fecha": "2026-12-02",
+    "impacto": "medio",
     "categoria": "normativa",
     "tags": [
       "MULC",
-      "Tipo de Cambio",
-      "BCRA",
-      "Divisas",
-      "Comercio Exterior"
+      "tipo de cambio",
+      "divisas",
+      "comercio exterior",
+      "BCRA"
     ],
-    "titulo": "Actualización del tipo de cambio oficial del MULC al 30 de noviembre de 2026",
-    "resumen": "El BCRA ha fijado el tipo de cambio oficial para el Mercado Único y Libre de Cambios en 1064.05 pesos argentinos por dólar estadounidense para la fecha indicada.",
-    "queSignifica": "Se sugiere verificar este valor al realizar el cierre de operaciones de cambio o al calcular costos de tributos aduaneros vinculados al tipo de cambio vendedor. Se recomienda validar la vigencia de este valor con su entidad bancaria antes de cursar cualquier liquidación.",
+    "titulo": "Actualización del tipo de cambio oficial (MULC) al 01-12-2026",
+    "resumen": "Se informa la cotización del dólar oficial para el Mercado Único y Libre de Cambios establecida por el BCRA para la fecha indicada. Esta cifra es la referencia técnica para la liquidación de divisas y pagos al exterior.",
+    "queSignifica": "El operador debe verificar este valor para actualizar sus proyecciones de costos, presupuestos y liquidaciones de divisas. Se recomienda validar el tipo de cambio aplicado en la entidad bancaria interviniente antes de formalizar cualquier pago o cobro.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-11-30T23:03:35.488Z"
+    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+  },
+  {
+    "id": "2026-12-02-acuerdo-salarial-aeda-para-el-periodo-20262027-4fa14d",
+    "slug": "acuerdo-salarial-aeda-para-el-periodo-20262027",
+    "organismo": "Aduana",
+    "fecha": "2026-12-01",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "paritarias",
+      "costos laborales",
+      "CDA",
+      "acuerdo gremial",
+      "despachante"
+    ],
+    "titulo": "Acuerdo salarial AEDA para el periodo 2026/2027",
+    "resumen": "El Centro Despachantes de Aduana comunicó la firma del acuerdo paritario correspondiente al ciclo 2026/2027.",
+    "queSignifica": "Se recomienda a los estudios despachantes verificar el impacto de este nuevo esquema salarial en sus estructuras de costos operativos y actualizar sus proyecciones financieras.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42893"
+    },
+    "publicadoEn": "2026-12-02T07:29:42.924Z",
+    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+  },
+  {
+    "id": "2026-12-02-implementacion-de-nuevas-cabinas-publicas-en-la-sede-del-cda-8fe315",
+    "slug": "implementacion-de-nuevas-cabinas-publicas-en-la-sede-del-cda",
+    "organismo": "Aduana",
+    "fecha": "2026-12-01",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "infraestructura",
+      "CDA",
+      "servicios",
+      "despachante",
+      "aduanas"
+    ],
+    "titulo": "Implementación de nuevas cabinas públicas en la sede del CDA",
+    "resumen": "El CDA ha instalado nuevas cabinas públicas en su sede para facilitar la realización de gestiones a sus asociados.",
+    "queSignifica": "Es una mejora en los servicios de infraestructura del CDA; se recomienda consultar la disponibilidad de estas nuevas herramientas para gestiones presenciales ante los organismos correspondientes.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42866"
+    },
+    "publicadoEn": "2026-11-18T18:32:32.493Z",
+    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+  },
+  {
+    "id": "2026-12-02-saludo-institucional-del-cda-por-el-aniversario-de-assekuransa-cab780",
+    "slug": "saludo-institucional-del-cda-por-el-aniversario-de-assekuransa",
+    "organismo": "Aduana",
+    "fecha": "2026-12-01",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "institucional",
+      "CDA",
+      "comercio exterior"
+    ],
+    "titulo": "Saludo institucional del CDA por el aniversario de Assekuransa",
+    "resumen": "Nota institucional del Centro Despachantes de Aduana celebrando el 36° aniversario de Assekuransa.",
+    "queSignifica": "No implica cambios operativos ni normativos para las operaciones de comercio exterior. Se recomienda continuar con las gestiones habituales.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42891"
+    },
+    "publicadoEn": "2026-12-02T07:29:58.033Z",
+    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+  },
+  {
+    "id": "2026-12-02-disponibilidad-de-material-literario-sobre-la-profesion-aduanera-en-la-sede-del--4ef85f",
+    "slug": "disponibilidad-de-material-literario-sobre-la-profesion-aduanera-en-la-sede-del-",
+    "organismo": "Aduana",
+    "fecha": "2026-12-01",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "institucional",
+      "capacitación",
+      "profesión aduanera",
+      "comunidad",
+      "cda"
+    ],
+    "titulo": "Disponibilidad de material literario sobre la profesión aduanera en la sede del CDA",
+    "resumen": "El Centro Despachantes de Aduana comunica que se encuentran ejemplares disponibles para la venta en su sede central sobre una novela temática.",
+    "queSignifica": "Esta información es de carácter estrictamente institucional y no afecta procedimientos operativos, aduaneros ni cambiarios. Se sugiere consultar los canales oficiales del CDA si desea adquirir el material.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42882"
+    },
+    "publicadoEn": "2026-11-25T19:42:23.597Z",
+    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+  },
+  {
+    "id": "2026-12-02-informe-de-crecimiento-del-7-en-exportaciones-de-citricos-campana-2025-159361",
+    "slug": "informe-de-crecimiento-del-7-en-exportaciones-de-citricos-campana-2025",
+    "organismo": "SENASA",
+    "fecha": "2026-12-01",
+    "impacto": "bajo",
+    "categoria": "exportacion",
+    "tags": [
+      "cítricos",
+      "fitosanitario",
+      "SENASA",
+      "Corenea",
+      "Corenoa"
+    ],
+    "titulo": "Informe de crecimiento del 7% en exportaciones de cítricos campaña 2025",
+    "resumen": "El SENASA comunicó un aumento del 7% en el volumen de exportación de cítricos durante la campaña 2025 tras reuniones con comités regionales.",
+    "queSignifica": "Esta información es de carácter estadístico. Se recomienda a los exportadores continuar monitoreando las exigencias fitosanitarias vigentes para sus mercados de destino.",
+    "fuente": {
+      "nombre": "SENASA Comunica",
+      "url": "https://www.argentina.gob.ar/noticias/la-exportacion-de-citricos-argentinos-aumento-un-7-respecto-de-la-campana-2025"
+    },
+    "publicadoEn": "2026-12-02T07:31:02.043Z",
+    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+  },
+  {
+    "id": "2026-12-02-convocatoria-a-mesa-de-trabajo-del-centro-despachantes-de-aduana-e1c4cd",
+    "slug": "convocatoria-a-mesa-de-trabajo-del-centro-despachantes-de-aduana",
+    "organismo": "Aduana",
+    "fecha": "2026-11-30",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "CDA",
+      "capacitacion",
+      "gestion aduanera",
+      "comercio exterior"
+    ],
+    "titulo": "Convocatoria a mesa de trabajo del Centro Despachantes de Aduana",
+    "resumen": "El CDA convoca a sus asociados a participar de un espacio de intercambio y análisis técnico.",
+    "queSignifica": "Se sugiere revisar el cronograma de actividades para evaluar si los temas a tratar impactan en la operatoria habitual y considerar la participación para mantenerse actualizado.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42878"
+    },
+    "publicadoEn": "2026-11-24T20:28:30.182Z",
+    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+  },
+  {
+    "id": "2026-12-02-publicacion-de-la-edicion-n-912-de-la-revista-comercio-exterior-del-cda-e3894c",
+    "slug": "publicacion-de-la-edicion-n-912-de-la-revista-comercio-exterior-del-cda",
+    "organismo": "Aduana",
+    "fecha": "2026-11-30",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "CDA",
+      "capacitación",
+      "actualidad",
+      "profesionalización"
+    ],
+    "titulo": "Publicación de la edición Nº 912 de la Revista Comercio Exterior del CDA",
+    "resumen": "El Centro Despachantes de Aduana publicó su revista institucional mensual, disponible para consulta de los asociados.",
+    "queSignifica": "Se recomienda revisar el contenido de la revista para mantenerse informado sobre novedades institucionales o análisis técnicos sectoriales, sin que esto implique cambios operativos inmediatos.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42815"
+    },
+    "publicadoEn": "2026-11-30T23:02:53.579Z",
+    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+  },
+  {
+    "id": "2026-12-02-capacitacion-control-valoracion-tributacion-y-riesgo-p-2eada5",
+    "slug": "capacitacion-control-valoracion-tributacion-y-riesgo-p",
+    "organismo": "CDA",
+    "fecha": "2026-11-30",
+    "impacto": "bajo",
+    "categoria": "importacion",
+    "tags": [],
+    "titulo": "Capacitación: Control, valoración, tributación y riesgo p",
+    "resumen": "El Centro Despachantes de Aduana (CDA) informa a sus asociados sobre una nueva propuesta de capacitación organizada por SUPARA y la Asociac...",
+    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42879"
+    },
+    "publicadoEn": "2026-11-24T20:28:12.572Z",
+    "actualizadoEn": "2026-12-02T07:31:07.088Z"
   },
   {
     "id": "2026-11-30-prorroga-de-vigencia-para-la-solvencia-economica-de-operadores-de-comercio-exter-7c2f41",
@@ -96,76 +278,6 @@
     },
     "normativaRef": "Comunicación \"A\" 8513/2026",
     "publicadoEn": "2026-11-30T23:02:40.333Z",
-    "actualizadoEn": "2026-11-30T23:03:35.488Z"
-  },
-  {
-    "id": "2026-11-30-convocatoria-del-cda-a-mesa-de-trabajo-para-asociados-068ff9",
-    "slug": "convocatoria-del-cda-a-mesa-de-trabajo-para-asociados",
-    "organismo": "Aduana",
-    "fecha": "2026-11-30",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "comercio exterior",
-      "mesa de trabajo",
-      "gestión aduanera"
-    ],
-    "titulo": "Convocatoria del CDA a Mesa de Trabajo para asociados",
-    "resumen": "El Centro Despachantes de Aduana convoca a sus miembros a un espacio de diálogo profesional.",
-    "queSignifica": "Se sugiere revisar el cronograma del CDA para evaluar la participación si los temas a tratar afectan su operativa cotidiana. No requiere acciones inmediatas sobre operaciones de comercio exterior.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42878"
-    },
-    "publicadoEn": "2026-11-24T20:28:30.182Z",
-    "actualizadoEn": "2026-11-30T23:03:35.488Z"
-  },
-  {
-    "id": "2026-11-30-publicacion-de-la-edicion-n-912-de-la-revista-comercio-exterior-del-cda-e96630",
-    "slug": "publicacion-de-la-edicion-n-912-de-la-revista-comercio-exterior-del-cda",
-    "organismo": "Aduana",
-    "fecha": "2026-11-30",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "capacitacion",
-      "revista",
-      "comercio exterior"
-    ],
-    "titulo": "Publicación de la edición Nº 912 de la Revista Comercio Exterior del CDA",
-    "resumen": "El Centro Despachantes de Aduana ha publicado la edición digital Nº 912 de su revista institucional. Este material contiene información técnica y de actualidad sobre el sector.",
-    "queSignifica": "Se sugiere revisar el índice de la revista para identificar posibles artículos de interés sobre cambios en la normativa vigente. No implica modificaciones operativas ni procedimentales.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42815"
-    },
-    "publicadoEn": "2026-11-30T23:02:53.579Z",
-    "actualizadoEn": "2026-11-30T23:03:35.488Z"
-  },
-  {
-    "id": "2026-11-30-capacitacion-sobre-control-valoracion-y-tributacion-aduanera-0b7db6",
-    "slug": "capacitacion-sobre-control-valoracion-y-tributacion-aduanera",
-    "organismo": "Aduana",
-    "fecha": "2026-11-30",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "capacitación",
-      "valoración aduanera",
-      "tributación",
-      "control aduanero",
-      "gestión de riesgo"
-    ],
-    "titulo": "Capacitación sobre control, valoración y tributación aduanera",
-    "resumen": "El CDA y SUPARA convocan a una jornada de formación sobre criterios de control y valoración.",
-    "queSignifica": "Se sugiere evaluar la participación si se requiere profundizar en criterios técnicos de valoración y tributación. Es una actividad informativa y no implica cambios operativos obligatorios.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42879"
-    },
-    "publicadoEn": "2026-11-24T20:28:12.572Z",
     "actualizadoEn": "2026-11-30T23:03:35.488Z"
   },
   {
@@ -307,28 +419,6 @@
     },
     "publicadoEn": "2026-11-25T19:43:23.140Z",
     "actualizadoEn": "2026-11-27T19:18:18.757Z"
-  },
-  {
-    "id": "2026-11-26-disponibilidad-de-ejemplares-de-la-novela-institucional-del-cda-45d957",
-    "slug": "disponibilidad-de-ejemplares-de-la-novela-institucional-del-cda",
-    "organismo": "Aduana",
-    "fecha": "2026-11-25",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "institucional",
-      "cda",
-      "profesión"
-    ],
-    "titulo": "Disponibilidad de ejemplares de la novela institucional del CDA",
-    "resumen": "El CDA informa que se encuentra disponible para la venta en su sede central una novela que reivindica la profesión de despachante de aduana.",
-    "queSignifica": "Es una comunicación de carácter institucional sin impacto en la operatoria de comercio exterior; se sugiere desestimar para la gestión de despachos.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42882"
-    },
-    "publicadoEn": "2026-11-25T19:42:23.597Z",
-    "actualizadoEn": "2026-11-26T19:24:51.788Z"
   },
   {
     "id": "2026-11-27-anmat-prohibe-el-uso-comercializacion-y-distribucion-de-productos-medicos-metal--958e2c",
@@ -659,30 +749,6 @@
     "actualizadoEn": "2026-11-20T18:14:49.704Z"
   },
   {
-    "id": "2026-11-20-actualizacion-de-cabinas-de-atencion-para-asociados-en-el-cda-434531",
-    "slug": "actualizacion-de-cabinas-de-atencion-para-asociados-en-el-cda",
-    "organismo": "Aduana",
-    "fecha": "2026-11-18",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "CDA",
-      "gestión operativa",
-      "infraestructura",
-      "despachante de aduana",
-      "servicios"
-    ],
-    "titulo": "Actualización de cabinas de atención para asociados en el CDA",
-    "resumen": "El CDA ha renovado sus equipos y cabinas de atención en su sede para facilitar la gestión de trámites de los asociados.",
-    "queSignifica": "Se recomienda consultar los canales oficiales del CDA para verificar la disponibilidad y los nuevos turnos si planea realizar gestiones presenciales. Evalúe si este recurso optimiza su operativa diaria en las oficinas del centro.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42866"
-    },
-    "publicadoEn": "2026-11-18T18:32:32.493Z",
-    "actualizadoEn": "2026-11-20T18:14:49.704Z"
-  },
-  {
     "id": "2026-11-20-anmat-prohibe-comercializacion-y-uso-del-gel-neutro-de-alcofrac-sa-df2c86",
     "slug": "anmat-prohibe-comercializacion-y-uso-del-gel-neutro-de-alcofrac-sa",
     "organismo": "ANMAT / INAL",
@@ -705,101 +771,5 @@
     },
     "publicadoEn": "2026-11-18T18:33:37.174Z",
     "actualizadoEn": "2026-11-20T18:14:49.704Z"
-  },
-  {
-    "id": "2026-11-20-unificacion-de-procedimientos-para-tratamientos-de-fumigacion-en-comercio-exteri-36a653",
-    "slug": "unificacion-de-procedimientos-para-tratamientos-de-fumigacion-en-comercio-exteri",
-    "organismo": "SENASA",
-    "fecha": "2026-11-17",
-    "impacto": "medio",
-    "categoria": "logistica",
-    "tags": [
-      "fumigacion",
-      "fitosanitario",
-      "comercio exterior",
-      "senasa",
-      "despacho"
-    ],
-    "titulo": "Unificación de procedimientos para tratamientos de fumigación en comercio exterior",
-    "resumen": "La Resolución SENASA 955/2026 estandariza los requisitos operativos y de seguridad para los tratamientos fitosanitarios aplicados a mercadería. Busca coordinar los procesos entre empresas fumigadoras y los operadores de comercio exterior.",
-    "queSignifica": "Se recomienda revisar los nuevos lineamientos con las empresas de servicios de fumigación contratadas para asegurar la correcta emisión de los certificados fitosanitarios. Es fundamental verificar que los procesos actuales cumplan con las exigencias de seguridad unificadas para evitar demoras en la liberación de la carga.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/se-actualizo-procedimiento-para-supervisar-tratamientos-de-fumigacion-oficial-en-el"
-    },
-    "publicadoEn": "2026-11-18T18:33:22.714Z",
-    "actualizadoEn": "2026-11-20T18:14:49.704Z"
-  },
-  {
-    "id": "2026-11-19-nuevo-procedimiento-unificado-de-senasa-para-tratamientos-fitosanitarios-en-expo-0e4722",
-    "slug": "nuevo-procedimiento-unificado-de-senasa-para-tratamientos-fitosanitarios-en-expo",
-    "organismo": "SENASA",
-    "fecha": "2026-11-17",
-    "impacto": "medio",
-    "categoria": "exportacion",
-    "tags": [
-      "SENASA",
-      "fitosanitario",
-      "fumigación",
-      "certificación",
-      "embalajes de madera"
-    ],
-    "titulo": "Nuevo procedimiento unificado de SENASA para tratamientos fitosanitarios en exportaciones",
-    "resumen": "La Resolución 955/2026 estandariza los procedimientos nacionales para los tratamientos fitosanitarios aplicados a mercaderías y embalajes de madera. Define las responsabilidades y pasos obligatorios para exportadores y empresas prestadoras del servicio.",
-    "queSignifica": "Verifique con su empresa fumigadora si cuenta con la habilitación actualizada bajo esta nueva normativa y asegúrese de que el certificado fitosanitario emitido cumpla con los nuevos estándares unificados antes de la presentación ante SENASA.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42867"
-    },
-    "publicadoEn": "2026-11-17T18:54:29.424Z",
-    "actualizadoEn": "2026-11-19T18:48:41.736Z"
-  },
-  {
-    "id": "2026-11-19-unificacion-y-simplificacion-de-los-procesos-de-certificacion-fitosanitaria-de-s-44ce61",
-    "slug": "unificacion-y-simplificacion-de-los-procesos-de-certificacion-fitosanitaria-de-s",
-    "organismo": "SENASA",
-    "fecha": "2026-11-17",
-    "impacto": "medio",
-    "categoria": "logistica",
-    "tags": [
-      "SENASA",
-      "certificación fitosanitaria",
-      "despacho aduanero",
-      "VUCE",
-      "control sanitario"
-    ],
-    "titulo": "Unificación y simplificación de los procesos de certificación fitosanitaria de SENASA",
-    "resumen": "La Resolución 952/2026 armoniza los procedimientos de control y certificación, buscando optimizar la intervención de SENASA en las operaciones de comercio exterior.",
-    "queSignifica": "Se recomienda verificar los nuevos instructivos operativos en los sistemas de gestión para adecuar la documentación. Debe revisar si sus trámites en curso requieren actualización según el nuevo marco unificado.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42864"
-    },
-    "publicadoEn": "2026-11-17T18:54:35.237Z",
-    "actualizadoEn": "2026-11-19T18:48:41.736Z"
-  },
-  {
-    "id": "2026-11-19-unificacion-y-modernizacion-de-procesos-para-la-certificacion-fitosanitaria-de-e-e69c74",
-    "slug": "unificacion-y-modernizacion-de-procesos-para-la-certificacion-fitosanitaria-de-e",
-    "organismo": "SENASA",
-    "fecha": "2026-11-16",
-    "impacto": "medio",
-    "categoria": "exportacion",
-    "tags": [
-      "fitosanitario",
-      "certificacion",
-      "comercio exterior",
-      "SENASA",
-      "procedimientos"
-    ],
-    "titulo": "Unificación y modernización de procesos para la certificación fitosanitaria de exportaciones",
-    "resumen": "La Resolución 952/2026 estandariza los controles fitosanitarios y optimiza las intervenciones oficiales del SENASA para agilizar las exportaciones de productos vegetales.",
-    "queSignifica": "Se recomienda revisar el nuevo manual de procedimientos para verificar si los circuitos de solicitud de certificados han sido modificados. Es necesario validar con la oficina local de SENASA si las operaciones actuales requieren ajustes en la presentación de la documentación técnica.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/senasa-simplifica-y-moderniza-los-controles-fitosanitarios-de-exportacion-de-productos"
-    },
-    "publicadoEn": "2026-11-17T18:54:57.216Z",
-    "actualizadoEn": "2026-11-19T18:48:41.736Z"
   }
 ]
