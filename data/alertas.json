@@ -1,101 +1,258 @@
 [
   {
-    "id": "2026-12-02-actualizacion-del-tipo-de-cambio-oficial-mulc-al-01-12-2026-d7b5aa",
-    "slug": "actualizacion-del-tipo-de-cambio-oficial-mulc-al-01-12-2026",
+    "id": "2026-12-03-actualizacion-del-tipo-de-cambio-oficial-del-bcra-al-02122026-60cf67",
+    "slug": "actualizacion-del-tipo-de-cambio-oficial-del-bcra-al-02122026",
     "organismo": "BCRA",
-    "fecha": "2026-12-02",
-    "impacto": "medio",
+    "fecha": "2026-12-03",
+    "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
       "MULC",
-      "tipo de cambio",
-      "divisas",
-      "comercio exterior",
-      "BCRA"
+      "Tipo de cambio",
+      "BCRA",
+      "Divisas",
+      "Comercio Exterior"
     ],
-    "titulo": "Actualización del tipo de cambio oficial (MULC) al 01-12-2026",
-    "resumen": "Se informa la cotización del dólar oficial para el Mercado Único y Libre de Cambios establecida por el BCRA para la fecha indicada. Esta cifra es la referencia técnica para la liquidación de divisas y pagos al exterior.",
-    "queSignifica": "El operador debe verificar este valor para actualizar sus proyecciones de costos, presupuestos y liquidaciones de divisas. Se recomienda validar el tipo de cambio aplicado en la entidad bancaria interviniente antes de formalizar cualquier pago o cobro.",
+    "titulo": "Actualización del tipo de cambio oficial del BCRA al 02/12/2026",
+    "resumen": "El BCRA ha fijado el tipo de cambio oficial de referencia para el MULC en 1073.01 pesos por dólar para la fecha indicada.",
+    "queSignifica": "Es recomendable utilizar este valor oficial para la proyección de costos de operaciones cambiarias en el MULC. Se sugiere verificar con su entidad bancaria la aplicación específica de esta cotización según la normativa cambiaria vigente para su operación.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
   },
   {
-    "id": "2026-12-02-acuerdo-salarial-aeda-para-el-periodo-20262027-4fa14d",
-    "slug": "acuerdo-salarial-aeda-para-el-periodo-20262027",
+    "id": "2026-12-03-anmat-prohibe-la-comercializacion-y-uso-de-productos-medicos-hanshi-y-magnetic-t-87cdc7",
+    "slug": "anmat-prohibe-la-comercializacion-y-uso-de-productos-medicos-hanshi-y-magnetic-t",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-03",
+    "impacto": "alto",
+    "categoria": "importacion",
+    "tags": [
+      "ANMAT",
+      "productos medicos",
+      "prohibicion",
+      "despacho",
+      "control sanitario"
+    ],
+    "titulo": "ANMAT prohíbe la comercialización y uso de productos médicos HANSHI y MAGNETIC TAPE",
+    "resumen": "La normativa establece la prohibición del uso, comercialización y distribución de todos los productos médicos identificados bajo las marcas HANSHI y MAGNETIC TAPE en todo el territorio nacional.",
+    "queSignifica": "Se recomienda verificar el inventario de stock y las declaraciones juradas de importación para asegurar que no contengan productos de dichas marcas. Se sugiere consultar con el servicio técnico de ANMAT antes de cursar cualquier operación de destinación aduanera que involucre estos ítems.",
+    "fuente": {
+      "nombre": "ANMAT – Alertas",
+      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-medicos-de-las-marcas-hanshi-y-magnetic-tape-0"
+    },
+    "publicadoEn": "2026-12-03T12:12:56.542Z",
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
+  },
+  {
+    "id": "2026-12-03-anmat-prohibe-productos-medicos-de-las-marcas-hanshi-y-magnetic-tape-710220",
+    "slug": "anmat-prohibe-productos-medicos-de-las-marcas-hanshi-y-magnetic-tape",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-03",
+    "impacto": "alto",
+    "categoria": "logistica",
+    "tags": [
+      "ANMAT"
+    ],
+    "titulo": "ANMAT prohíbe productos médicos de las marcas HANSHI y MAGNETIC TAPE",
+    "resumen": "ANMAT prohíbe productos médicos de las marcas HANSHI y MAGNETIC TAPE",
+    "queSignifica": "Consultá si esta normativa exige nuevas certificaciones, registros o modifica los plazos logísticos en la cadena de importación/exportación.",
+    "fuente": {
+      "nombre": "ANMAT – Alertas",
+      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-medicos-de-las-marcas-hanshi-y-magnetic-tape"
+    },
+    "publicadoEn": "2026-12-03T12:13:05.984Z",
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
+  },
+  {
+    "id": "2026-12-03-nueva-normativa-cambiaria-del-bcra-sobre-acceso-al-mercado-de-divisas-342758",
+    "slug": "nueva-normativa-cambiaria-del-bcra-sobre-acceso-al-mercado-de-divisas",
+    "organismo": "BCRA",
+    "fecha": "2026-12-02",
+    "impacto": "alto",
+    "categoria": "normativa",
+    "tags": [
+      "MULC",
+      "Acceso al Mercado de Cambios",
+      "Pagos al exterior",
+      "BCRA",
+      "Operaciones cambiarias"
+    ],
+    "titulo": "Nueva normativa cambiaria del BCRA sobre acceso al mercado de divisas",
+    "resumen": "La Comunicación 'A' 8515 establece nuevas condiciones regulatorias para el acceso y la liquidación de divisas en el Mercado Único y Libre de Cambios. La norma modifica los requisitos operativos para el cumplimiento de obligaciones cambiarias.",
+    "queSignifica": "Se sugiere revisar el cumplimiento de los nuevos requisitos documentales y las condiciones de elegibilidad antes de cursar pagos al exterior. Es fundamental verificar con su entidad bancaria si la operación en curso se ve afectada por los cambios en las validaciones sistémicas.",
+    "fuente": {
+      "nombre": "Boletín Oficial de la República Argentina",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351254/20261202"
+    },
+    "normativaRef": "Comunicación \"A\" 8515/2026",
+    "publicadoEn": "2026-12-03T12:11:41.554Z",
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
+  },
+  {
+    "id": "2026-12-03-actualizacion-de-normas-cambiarias-para-acceso-al-mercado-de-cambios-0feb8b",
+    "slug": "actualizacion-de-normas-cambiarias-para-acceso-al-mercado-de-cambios",
+    "organismo": "BCRA",
+    "fecha": "2026-12-02",
+    "impacto": "alto",
+    "categoria": "normativa",
+    "tags": [
+      "MULC",
+      "BCRA",
+      "giros al exterior",
+      "pagos",
+      "acceso a divisas"
+    ],
+    "titulo": "Actualización de normas cambiarias para acceso al mercado de cambios",
+    "resumen": "La Comunicación A 8516 regula las condiciones y plazos para el acceso al Mercado Único y Libre de Cambios (MULC) para operaciones de comercio exterior. Establece nuevos requisitos documentales y de cumplimiento para las empresas que operan con divisas.",
+    "queSignifica": "Es necesario verificar con el banco interviniente si su operación encuadra en las nuevas condiciones de acceso antes de confirmar pagos. Se recomienda auditar la documentación respaldatoria para asegurar el cumplimiento estricto con la normativa vigente.",
+    "fuente": {
+      "nombre": "Boletín Oficial de la República Argentina",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351255/20261202"
+    },
+    "normativaRef": "Comunicación \"A\" 8516/2026",
+    "publicadoEn": "2026-12-03T12:11:47.399Z",
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
+  },
+  {
+    "id": "2026-12-03-cese-de-actividades-del-cda-por-feriados-del-07-y-08-de-diciembre-de-2026-a120bb",
+    "slug": "cese-de-actividades-del-cda-por-feriados-del-07-y-08-de-diciembre-de-2026",
     "organismo": "Aduana",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-02",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "feriados",
+      "operativa aduanera",
+      "cronograma",
+      "gestión despachante"
+    ],
+    "titulo": "Cese de actividades del CDA por feriados del 07 y 08 de diciembre de 2026",
+    "resumen": "El Centro Despachantes de Aduana comunica que permanecerá cerrado los días 07 y 08 de diciembre de 2026 por feriados.",
+    "queSignifica": "Se recomienda revisar la disponibilidad de atención de las dependencias aduaneras y de los servicios de terceros durante dichas jornadas, ya que la operatividad administrativa podría verse limitada.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42898"
+    },
+    "publicadoEn": "2026-12-03T12:11:52.482Z",
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
+  },
+  {
+    "id": "2026-12-03-mesa-de-trabajo-sobre-el-alcance-del-dnu-702023-4b3ed4",
+    "slug": "mesa-de-trabajo-sobre-el-alcance-del-dnu-702023",
+    "organismo": "Aduana",
+    "fecha": "2026-12-02",
     "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
-      "paritarias",
-      "costos laborales",
-      "CDA",
-      "acuerdo gremial",
-      "despachante"
+      "DNU 70/2023",
+      "Comercio Exterior",
+      "Despachantes",
+      "Gestión Aduanera",
+      "Capacitación"
     ],
-    "titulo": "Acuerdo salarial AEDA para el periodo 2026/2027",
-    "resumen": "El Centro Despachantes de Aduana comunicó la firma del acuerdo paritario correspondiente al ciclo 2026/2027.",
-    "queSignifica": "Se recomienda a los estudios despachantes verificar el impacto de este nuevo esquema salarial en sus estructuras de costos operativos y actualizar sus proyecciones financieras.",
+    "titulo": "Mesa de trabajo sobre el alcance del DNU 70/2023",
+    "resumen": "El CDA convoca a sus asociados a un espacio de intercambio técnico para analizar la implementación y los efectos del DNU 70/2023 en el comercio exterior. Se trata de una instancia informativa y de debate gremial sin carácter de norma vinculante.",
+    "queSignifica": "Se recomienda a los profesionales interesados participar para mantenerse actualizados sobre las interpretaciones y criterios de aplicación vigentes. Debe verificarse la agenda del evento y revisar la normativa vigente para cada destinación en curso.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42878"
+    },
+    "publicadoEn": "2026-11-24T20:28:30.182Z",
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
+  },
+  {
+    "id": "2026-12-03-convocatoria-a-misa-en-memoria-de-gustavo-daniel-lopez-f0b6b9",
+    "slug": "convocatoria-a-misa-en-memoria-de-gustavo-daniel-lopez",
+    "organismo": "Aduana",
+    "fecha": "2026-12-02",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "institucional",
+      "gremial",
+      "cda"
+    ],
+    "titulo": "Convocatoria a misa en memoria de Gustavo Daniel López",
+    "resumen": "El Centro Despachantes de Aduana invita a sus asociados a una ceremonia religiosa institucional.",
+    "queSignifica": "Se trata de un comunicado de carácter institucional sin impacto operativo ni técnico para la gestión de operaciones de comercio exterior.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42896"
+    },
+    "publicadoEn": "2026-12-03T12:12:02.756Z",
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
+  },
+  {
+    "id": "2026-12-03-paritarias-acuerdo-aeda-paritarias-20262027-3ca24d",
+    "slug": "paritarias-acuerdo-aeda-paritarias-20262027",
+    "organismo": "CDA",
+    "fecha": "2026-12-01",
+    "impacto": "bajo",
+    "categoria": "importacion",
+    "tags": [],
+    "titulo": "Paritarias: Acuerdo AEDA - Paritarias 2026/2027",
+    "resumen": "El Centro Despachantes de Aduana (CDA) les informa a sus asociados que se celebró un acuerdo de partes referido a paritarias 2026/2027 con ...",
+    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42893"
     },
     "publicadoEn": "2026-12-02T07:29:42.924Z",
-    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
   },
   {
-    "id": "2026-12-02-implementacion-de-nuevas-cabinas-publicas-en-la-sede-del-cda-8fe315",
-    "slug": "implementacion-de-nuevas-cabinas-publicas-en-la-sede-del-cda",
+    "id": "2026-12-03-implementacion-de-nuevas-cabinas-para-gestion-operativa-en-el-cda-4697a6",
+    "slug": "implementacion-de-nuevas-cabinas-para-gestion-operativa-en-el-cda",
     "organismo": "Aduana",
     "fecha": "2026-12-01",
     "impacto": "bajo",
     "categoria": "logistica",
     "tags": [
-      "infraestructura",
       "CDA",
-      "servicios",
-      "despachante",
-      "aduanas"
+      "gestión operativa",
+      "SIM",
+      "despachante de aduanas",
+      "infraestructura"
     ],
-    "titulo": "Implementación de nuevas cabinas públicas en la sede del CDA",
-    "resumen": "El CDA ha instalado nuevas cabinas públicas en su sede para facilitar la realización de gestiones a sus asociados.",
-    "queSignifica": "Es una mejora en los servicios de infraestructura del CDA; se recomienda consultar la disponibilidad de estas nuevas herramientas para gestiones presenciales ante los organismos correspondientes.",
+    "titulo": "Implementación de nuevas cabinas para gestión operativa en el CDA",
+    "resumen": "El Centro Despachantes de Aduana renovó sus instalaciones con nuevas cabinas para el uso de sus asociados.",
+    "queSignifica": "Se recomienda a los asociados verificar la disponibilidad y los turnos para el uso de estos espacios en la sede del CDA si requieren realizar gestiones operativas presenciales. No implica cambios en la normativa aduanera ni en procedimientos ante ARCA.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42866"
     },
     "publicadoEn": "2026-11-18T18:32:32.493Z",
-    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
   },
   {
-    "id": "2026-12-02-saludo-institucional-del-cda-por-el-aniversario-de-assekuransa-cab780",
-    "slug": "saludo-institucional-del-cda-por-el-aniversario-de-assekuransa",
+    "id": "2026-12-03-saludo-institucional-del-cda-por-el-36-aniversario-de-assekuransa-bf2fda",
+    "slug": "saludo-institucional-del-cda-por-el-36-aniversario-de-assekuransa",
     "organismo": "Aduana",
     "fecha": "2026-12-01",
     "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
       "institucional",
-      "CDA",
+      "cda",
       "comercio exterior"
     ],
-    "titulo": "Saludo institucional del CDA por el aniversario de Assekuransa",
-    "resumen": "Nota institucional del Centro Despachantes de Aduana celebrando el 36° aniversario de Assekuransa.",
-    "queSignifica": "No implica cambios operativos ni normativos para las operaciones de comercio exterior. Se recomienda continuar con las gestiones habituales.",
+    "titulo": "Saludo institucional del CDA por el 36° aniversario de Assekuransa",
+    "resumen": "Nota institucional del Centro Despachantes de Aduana saludando a la compañía Assekuransa.",
+    "queSignifica": "No implica cambios operativos ni regulatorios para el despachante o el operador de comercio exterior.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42891"
     },
     "publicadoEn": "2026-12-02T07:29:58.033Z",
-    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
   },
   {
-    "id": "2026-12-02-disponibilidad-de-material-literario-sobre-la-profesion-aduanera-en-la-sede-del--4ef85f",
-    "slug": "disponibilidad-de-material-literario-sobre-la-profesion-aduanera-en-la-sede-del-",
+    "id": "2026-12-03-disponibilidad-de-material-literario-sobre-la-profesion-en-sede-central-del-cda-61e588",
+    "slug": "disponibilidad-de-material-literario-sobre-la-profesion-en-sede-central-del-cda",
     "organismo": "Aduana",
     "fecha": "2026-12-01",
     "impacto": "bajo",
@@ -103,22 +260,21 @@
     "tags": [
       "institucional",
       "capacitación",
-      "profesión aduanera",
-      "comunidad",
-      "cda"
+      "cda",
+      "profesión"
     ],
-    "titulo": "Disponibilidad de material literario sobre la profesión aduanera en la sede del CDA",
-    "resumen": "El Centro Despachantes de Aduana comunica que se encuentran ejemplares disponibles para la venta en su sede central sobre una novela temática.",
-    "queSignifica": "Esta información es de carácter estrictamente institucional y no afecta procedimientos operativos, aduaneros ni cambiarios. Se sugiere consultar los canales oficiales del CDA si desea adquirir el material.",
+    "titulo": "Disponibilidad de material literario sobre la profesión en sede central del CDA",
+    "resumen": "El Centro Despachantes de Aduana comunica la puesta a la venta de ejemplares de una obra literaria vinculada a la profesión.",
+    "queSignifica": "Esta publicación es meramente informativa y de carácter institucional. No requiere ninguna acción operativa o administrativa por parte del despachante o el operador de comercio exterior.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42882"
     },
     "publicadoEn": "2026-11-25T19:42:23.597Z",
-    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
   },
   {
-    "id": "2026-12-02-informe-de-crecimiento-del-7-en-exportaciones-de-citricos-campana-2025-159361",
+    "id": "2026-12-03-informe-de-crecimiento-del-7-en-exportaciones-de-citricos-campana-2025-d5ff26",
     "slug": "informe-de-crecimiento-del-7-en-exportaciones-de-citricos-campana-2025",
     "organismo": "SENASA",
     "fecha": "2026-12-01",
@@ -132,63 +288,35 @@
       "Corenoa"
     ],
     "titulo": "Informe de crecimiento del 7% en exportaciones de cítricos campaña 2025",
-    "resumen": "El SENASA comunicó un aumento del 7% en el volumen de exportación de cítricos durante la campaña 2025 tras reuniones con comités regionales.",
-    "queSignifica": "Esta información es de carácter estadístico. Se recomienda a los exportadores continuar monitoreando las exigencias fitosanitarias vigentes para sus mercados de destino.",
+    "resumen": "El SENASA reportó un incremento del 7% en el volumen de exportación de cítricos argentinos durante la campaña 2025. Los datos fueron difundidos en el marco de las reuniones de los comités regionales Corenea y Corenoa.",
+    "queSignifica": "Esta información es de carácter estadístico y no implica cambios operativos. Se recomienda a los exportadores verificar la normativa fitosanitaria vigente de sus mercados de destino para asegurar el cumplimiento continuo de los requisitos de ingreso.",
     "fuente": {
       "nombre": "SENASA Comunica",
       "url": "https://www.argentina.gob.ar/noticias/la-exportacion-de-citricos-argentinos-aumento-un-7-respecto-de-la-campana-2025"
     },
     "publicadoEn": "2026-12-02T07:31:02.043Z",
-    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
   },
   {
-    "id": "2026-12-02-convocatoria-a-mesa-de-trabajo-del-centro-despachantes-de-aduana-e1c4cd",
-    "slug": "convocatoria-a-mesa-de-trabajo-del-centro-despachantes-de-aduana",
-    "organismo": "Aduana",
+    "id": "2026-12-03-ya-esta-disponible-la-version-digital-de-la-revista-comerc-ee0095",
+    "slug": "ya-esta-disponible-la-version-digital-de-la-revista-comerc",
+    "organismo": "CDA",
     "fecha": "2026-11-30",
     "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "capacitacion",
-      "gestion aduanera",
-      "comercio exterior"
-    ],
-    "titulo": "Convocatoria a mesa de trabajo del Centro Despachantes de Aduana",
-    "resumen": "El CDA convoca a sus asociados a participar de un espacio de intercambio y análisis técnico.",
-    "queSignifica": "Se sugiere revisar el cronograma de actividades para evaluar si los temas a tratar impactan en la operatoria habitual y considerar la participación para mantenerse actualizado.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42878"
-    },
-    "publicadoEn": "2026-11-24T20:28:30.182Z",
-    "actualizadoEn": "2026-12-02T07:31:07.088Z"
-  },
-  {
-    "id": "2026-12-02-publicacion-de-la-edicion-n-912-de-la-revista-comercio-exterior-del-cda-e3894c",
-    "slug": "publicacion-de-la-edicion-n-912-de-la-revista-comercio-exterior-del-cda",
-    "organismo": "Aduana",
-    "fecha": "2026-11-30",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "capacitación",
-      "actualidad",
-      "profesionalización"
-    ],
-    "titulo": "Publicación de la edición Nº 912 de la Revista Comercio Exterior del CDA",
-    "resumen": "El Centro Despachantes de Aduana publicó su revista institucional mensual, disponible para consulta de los asociados.",
-    "queSignifica": "Se recomienda revisar el contenido de la revista para mantenerse informado sobre novedades institucionales o análisis técnicos sectoriales, sin que esto implique cambios operativos inmediatos.",
+    "categoria": "importacion",
+    "tags": [],
+    "titulo": "Ya está disponible la versión digital de la Revista Comerc",
+    "resumen": "El Centro Despachantes de Aduana (CDA) informa a sus asociados que ya se encuentra disponible la edición Nº 912 de la Revista Comercio Ext...",
+    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42815"
     },
     "publicadoEn": "2026-11-30T23:02:53.579Z",
-    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
   },
   {
-    "id": "2026-12-02-capacitacion-control-valoracion-tributacion-y-riesgo-p-2eada5",
+    "id": "2026-12-03-capacitacion-control-valoracion-tributacion-y-riesgo-p-50cbc4",
     "slug": "capacitacion-control-valoracion-tributacion-y-riesgo-p",
     "organismo": "CDA",
     "fecha": "2026-11-30",
@@ -203,7 +331,7 @@
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42879"
     },
     "publicadoEn": "2026-11-24T20:28:12.572Z",
-    "actualizadoEn": "2026-12-02T07:31:07.088Z"
+    "actualizadoEn": "2026-12-03T12:13:10.374Z"
   },
   {
     "id": "2026-11-30-prorroga-de-vigencia-para-la-solvencia-economica-de-operadores-de-comercio-exter-7c2f41",
@@ -722,54 +850,6 @@
       "url": "https://www.argentina.gob.ar/noticias/retiro-del-mercado-de-todos-los-lotes-de-sinaxial"
     },
     "publicadoEn": "2026-11-19T18:48:21.360Z",
-    "actualizadoEn": "2026-11-20T18:14:49.704Z"
-  },
-  {
-    "id": "2026-11-20-eliminacion-de-la-presentacion-obligatoria-de-la-constancia-de-inscripcion-en-el-75099b",
-    "slug": "eliminacion-de-la-presentacion-obligatoria-de-la-constancia-de-inscripcion-en-el",
-    "organismo": "Aduana",
-    "fecha": "2026-11-18",
-    "impacto": "medio",
-    "categoria": "normativa",
-    "tags": [
-      "DGA",
-      "SIM",
-      "despacho de aduana",
-      "documentación complementaria",
-      "facilitación del comercio"
-    ],
-    "titulo": "Eliminación de la presentación obligatoria de la constancia de inscripción en el SIM",
-    "resumen": "La DGA dejó sin efecto la obligación de adjuntar la constancia de inscripción como requisito formal en las destinaciones.",
-    "queSignifica": "Se recomienda verificar en el manual de procedimientos actualizado si la exigencia persiste en algún régimen específico. Es aconsejable consultar con su despachante la no necesidad de adjuntar este documento previo a la oficialización para evitar errores en la carga de la declaración.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42870"
-    },
-    "publicadoEn": "2026-11-19T18:46:42.178Z",
-    "actualizadoEn": "2026-11-20T18:14:49.704Z"
-  },
-  {
-    "id": "2026-11-20-anmat-prohibe-comercializacion-y-uso-del-gel-neutro-de-alcofrac-sa-df2c86",
-    "slug": "anmat-prohibe-comercializacion-y-uso-del-gel-neutro-de-alcofrac-sa",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-11-18",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "prohibición",
-      "seguridad sanitaria",
-      "productos médicos",
-      "control aduanero"
-    ],
-    "titulo": "ANMAT prohíbe comercialización y uso del Gel Neutro de ALCOFRAC SA",
-    "resumen": "La norma establece la prohibición de comercializar y utilizar en todo el territorio nacional el producto 'Gel Neutro' fabricado por la firma ALCOFRAC SA por razones sanitarias. La medida responde a una irregularidad en el registro o calidad del producto.",
-    "queSignifica": "Se recomienda verificar el inventario de stock y las existencias bajo destinación aduanera para asegurar que no se comercialice ni importe dicho producto. Es prudente contactar a su despachante para constatar si este lote o producto específico forma parte de sus operaciones vigentes.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-el-producto-gel-neutro-de-la-firma-alcofrac-sa"
-    },
-    "publicadoEn": "2026-11-18T18:33:37.174Z",
     "actualizadoEn": "2026-11-20T18:14:49.704Z"
   }
 ]
