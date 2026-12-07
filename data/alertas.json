@@ -1,96 +1,117 @@
 [
   {
-    "id": "2026-12-04-cotizacion-oficial-del-tipo-de-cambio-en-el-mulc-al-3-de-diciembre-de-2026-42de7d",
-    "slug": "cotizacion-oficial-del-tipo-de-cambio-en-el-mulc-al-3-de-diciembre-de-2026",
+    "id": "2026-12-07-actualizacion-del-tipo-de-cambio-oficial-del-bcra-al-4-de-diciembre-de-2026-e0ec74",
+    "slug": "actualizacion-del-tipo-de-cambio-oficial-del-bcra-al-4-de-diciembre-de-2026",
     "organismo": "BCRA",
-    "fecha": "2026-12-04",
-    "impacto": "medio",
+    "fecha": "2026-12-07",
+    "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
       "MULC",
-      "tipo de cambio",
-      "operaciones cambiarias",
-      "divisas",
-      "comercio exterior"
+      "Tipo de Cambio",
+      "BCRA",
+      "Divisas",
+      "Comercio Exterior"
     ],
-    "titulo": "Cotización oficial del tipo de cambio en el MULC al 3 de diciembre de 2026",
-    "resumen": "Se informa el valor oficial de referencia del dólar estadounidense en el Mercado Único y Libre de Cambios para la fecha indicada. Este valor es utilizado como base para la liquidación de divisas y pagos de operaciones de comercio exterior.",
-    "queSignifica": "Verifique este valor de referencia con su entidad bancaria al momento de realizar pagos o liquidaciones. Se recomienda confirmar que el tipo de cambio aplicado en sus operaciones coincida con las minutas vigentes del BCRA para evitar diferencias en sus rendiciones de cuentas.",
+    "titulo": "Actualización del tipo de cambio oficial del BCRA al 4 de diciembre de 2026",
+    "resumen": "El BCRA ha oficializado la cotización del dólar en el Mercado Único y Libre de Cambios (MULC) para la fecha indicada. Se trata de un registro informativo diario sobre el valor de referencia de la divisa estadounidense.",
+    "queSignifica": "Debe utilizar esta cotización como referencia para la liquidación de divisas o el pago de importaciones según corresponda. Se sugiere verificar su aplicación específica con su entidad bancaria interviniente para cualquier operación cambiaria vigente.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-04T18:38:01.531Z"
+    "actualizadoEn": "2026-12-07T23:30:25.254Z"
   },
   {
-    "id": "2026-12-04-cronograma-de-operatividad-de-terminales-portuarias-para-los-feriados-de-diciemb-510120",
-    "slug": "cronograma-de-operatividad-de-terminales-portuarias-para-los-feriados-de-diciemb",
+    "id": "2026-12-07-cronograma-de-operacion-en-terminales-portuarias-para-los-feriados-de-diciembre-7a0c98",
+    "slug": "cronograma-de-operacion-en-terminales-portuarias-para-los-feriados-de-diciembre",
     "organismo": "Aduana",
     "fecha": "2026-12-04",
     "impacto": "bajo",
     "categoria": "logistica",
     "tags": [
-      "cronograma",
       "terminales portuarias",
+      "cronograma operativo",
       "feriados",
-      "operativa aduanera"
+      "logistica",
+      "puertos"
     ],
-    "titulo": "Cronograma de operatividad de terminales portuarias para los feriados de diciembre",
-    "resumen": "El CDA informa sobre la disponibilidad operativa de las distintas terminales portuarias durante los días 7 y 8 de diciembre.",
-    "queSignifica": "Se sugiere revisar los cronogramas específicos de cada terminal para coordinar adecuadamente los turnos de retiro o ingreso de cargas y evitar sobrecostos por demoras.",
+    "titulo": "Cronograma de operación en terminales portuarias para los feriados de diciembre",
+    "resumen": "El CDA publica el esquema de atención y operatividad de las terminales portuarias durante los feriados del 7 y 8 de diciembre.",
+    "queSignifica": "Se recomienda revisar el cronograma específico de la terminal donde opere para anticipar retiros o ingresos de carga. Verifique con su transportista la disponibilidad de turnos para evitar demoras en la cadena logística.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42892"
     },
     "publicadoEn": "2026-12-04T18:36:31.912Z",
-    "actualizadoEn": "2026-12-04T18:38:01.531Z"
+    "actualizadoEn": "2026-12-07T23:30:25.254Z"
   },
   {
-    "id": "2026-12-04-cese-de-actividades-del-cda-por-feriados-del-07-y-08-de-diciembre-de-2026-940591",
-    "slug": "cese-de-actividades-del-cda-por-feriados-del-07-y-08-de-diciembre-de-2026",
+    "id": "2026-12-07-cese-de-actividades-del-cda-por-feriados-del-7-y-8-de-diciembre-495877",
+    "slug": "cese-de-actividades-del-cda-por-feriados-del-7-y-8-de-diciembre",
     "organismo": "Aduana",
     "fecha": "2026-12-04",
     "impacto": "bajo",
     "categoria": "logistica",
     "tags": [
-      "feriados",
-      "aduana",
-      "gestión operativa",
-      "atención al público"
+      "asueto",
+      "operativa aduanera",
+      "CDA",
+      "gestión administrativa",
+      "logística"
     ],
-    "titulo": "Cese de actividades del CDA por feriados del 07 y 08 de diciembre de 2026",
-    "resumen": "El Centro Despachantes de Aduana comunica que permanecerá cerrado los días 07 y 08 de diciembre de 2026. La medida responde a los feriados nacionales correspondientes a dichas fechas.",
-    "queSignifica": "Se recomienda verificar los plazos de vencimiento de las operaciones en curso y coordinar con los servicios de guardia aduanera correspondientes, ya que la atención administrativa institucional estará suspendida.",
+    "titulo": "Cese de actividades del CDA por feriados del 7 y 8 de diciembre",
+    "resumen": "El CDA informa que sus oficinas permanecerán cerradas durante el 7 y 8 de diciembre de 2026. Es una comunicación de carácter institucional sin impacto en la operatividad del sistema aduanero.",
+    "queSignifica": "Se recomienda prever la gestión de trámites administrativos ante la institución con antelación a dichas fechas. Es conveniente verificar si las terminales portuarias o depósitos mantendrán guardias para operaciones urgentes.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42898"
     },
     "publicadoEn": "2026-12-03T12:11:52.482Z",
-    "actualizadoEn": "2026-12-04T18:38:01.531Z"
+    "actualizadoEn": "2026-12-07T23:30:25.254Z"
   },
   {
-    "id": "2026-12-04-mesa-de-trabajo-del-cda-sobre-dnu-702023-y-reforma-del-codigo-aduanero-b50fc3",
-    "slug": "mesa-de-trabajo-del-cda-sobre-dnu-702023-y-reforma-del-codigo-aduanero",
-    "organismo": "Aduana",
+    "id": "2026-12-07-tu-participacion-es-clave-dnu-702023-y-reforma-del-codig-81a757",
+    "slug": "tu-participacion-es-clave-dnu-702023-y-reforma-del-codig",
+    "organismo": "CDA",
     "fecha": "2026-12-04",
     "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "DNU 70/2023",
-      "Código Aduanero",
-      "Reforma",
-      "Capacitación"
-    ],
-    "titulo": "Mesa de trabajo del CDA sobre DNU 70/2023 y reforma del Código Aduanero",
-    "resumen": "El CDA convoca a una mesa de trabajo para analizar el impacto de la reforma normativa establecida por el DNU 70/2023.",
-    "queSignifica": "Se sugiere participar o consultar las minutas de la reunión para evaluar posibles cambios procedimentales. Es recomendable revisar la normativa vigente para asegurar el cumplimiento de las declaraciones actuales.",
+    "categoria": "importacion",
+    "tags": [],
+    "titulo": "Tu participación es clave: DNU 70/2023 y Reforma del Códig",
+    "resumen": "El Centro Despachantes de Aduana (CDA) invita a todos sus asociados a participar de una nueva Mesa de Trabajo, que tendrá lugar el próximo...",
+    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42878"
     },
     "publicadoEn": "2026-11-24T20:28:30.182Z",
-    "actualizadoEn": "2026-12-04T18:38:01.531Z"
+    "actualizadoEn": "2026-12-07T23:30:25.254Z"
+  },
+  {
+    "id": "2026-12-07-alerta-de-anmat-sobre-deteccion-de-unidades-falsificadas-del-producto-botox-26aab1",
+    "slug": "alerta-de-anmat-sobre-deteccion-de-unidades-falsificadas-del-producto-botox",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-04",
+    "impacto": "alto",
+    "categoria": "importacion",
+    "tags": [
+      "ANMAT",
+      "productos médicos",
+      "falsificación",
+      "control de calidad",
+      "seguridad aduanera"
+    ],
+    "titulo": "Alerta de ANMAT sobre detección de unidades falsificadas del producto BOTOX",
+    "resumen": "La ANMAT ha emitido una alerta oficial debido a la circulación de unidades falsificadas del producto BOTOX (Toxina Botulínica tipo A). Se advierte que estos productos carecen de garantías de seguridad, eficacia y calidad.",
+    "queSignifica": "Se recomienda a los importadores y agentes de carga extremar la verificación de la trazabilidad y legitimidad de los lotes de productos médicos. Sugerimos validar la documentación de origen con los distribuidores oficiales antes de cualquier trámite de nacionalización.",
+    "fuente": {
+      "nombre": "ANMAT – Alertas",
+      "url": "https://www.argentina.gob.ar/noticias/anmat-advierte-nuevamente-sobre-botoxr-falsificado"
+    },
+    "publicadoEn": "2026-12-07T23:30:17.890Z",
+    "actualizadoEn": "2026-12-07T23:30:25.254Z"
   },
   {
     "id": "2026-12-04-disponibilidad-de-alquiler-de-lockers-en-la-sede-del-centro-despachantes-de-adua-1cd6fd",
@@ -737,140 +758,5 @@
     },
     "publicadoEn": "2026-11-19T18:46:12.533Z",
     "actualizadoEn": "2026-11-26T19:24:51.788Z"
-  },
-  {
-    "id": "2026-11-23-el-cda-fue-sede-de-la-presentacion-del-borrador-del-proyec-6f7ab5",
-    "slug": "el-cda-fue-sede-de-la-presentacion-del-borrador-del-proyec",
-    "organismo": "CDA",
-    "fecha": "2026-11-20",
-    "impacto": "bajo",
-    "categoria": "importacion",
-    "tags": [],
-    "titulo": "El CDA fue sede de la presentación del borrador del proyec",
-    "resumen": "En el día de ayer (19 de noviembre), se realizó en la sede del Centro Despachantes de Aduana (CDA) una presentación del borrador del proy...",
-    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42877"
-    },
-    "publicadoEn": "2026-11-20T18:12:23.675Z",
-    "actualizadoEn": "2026-11-23T21:53:18.607Z"
-  },
-  {
-    "id": "2026-11-23-el-cda-estara-presente-en-el-congreso-cepy-2026-en-bahia-b-c66d47",
-    "slug": "el-cda-estara-presente-en-el-congreso-cepy-2026-en-bahia-b",
-    "organismo": "CDA",
-    "fecha": "2026-11-20",
-    "impacto": "bajo",
-    "categoria": "importacion",
-    "tags": [],
-    "titulo": "El CDA estará presente en el Congreso CEPY 2026 en Bahía B",
-    "resumen": "El Centro Despachantes de Aduana (CDA) participará el próximo 4 de diciembre en el Congreso CEPY 2026, que se llevará a cabo en el Audito...",
-    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42874"
-    },
-    "publicadoEn": "2026-11-20T18:12:28.832Z",
-    "actualizadoEn": "2026-11-23T21:53:18.607Z"
-  },
-  {
-    "id": "2026-11-23-indec-intercambio-comercial-argentino-octubre-2026-ca6d53",
-    "slug": "indec-intercambio-comercial-argentino-octubre-2026",
-    "organismo": "CDA",
-    "fecha": "2026-11-20",
-    "impacto": "bajo",
-    "categoria": "importacion",
-    "tags": [],
-    "titulo": "INDEC - Intercambio Comercial Argentino octubre 2026",
-    "resumen": "El Centro Despachantes de Aduana les acerca a sus asociados los informes técnicos sobre el Índice de precios y cantidades del comercio ext...",
-    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42873"
-    },
-    "publicadoEn": "2026-11-20T18:12:35.909Z",
-    "actualizadoEn": "2026-11-23T21:53:18.607Z"
-  },
-  {
-    "id": "2026-11-23-hoy-reforma-del-codigo-aduanero-03f05c",
-    "slug": "hoy-reforma-del-codigo-aduanero",
-    "organismo": "CDA",
-    "fecha": "2026-11-20",
-    "impacto": "bajo",
-    "categoria": "importacion",
-    "tags": [],
-    "titulo": "#HOY Reforma del Código Aduanero",
-    "resumen": "El Centro Despachantes de Aduana (CDA) invita a sus asociados y profesionales del comercio exterior a participar de una nueva charla informa...",
-    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42841"
-    },
-    "publicadoEn": "2026-11-05T17:48:05.770Z",
-    "actualizadoEn": "2026-11-23T21:53:18.607Z"
-  },
-  {
-    "id": "2026-11-23-actualizacion-normativa-y-operativa-en-inocuidad-y-calidad-en-frigorificos-del-c-64cb5f",
-    "slug": "actualizacion-normativa-y-operativa-en-inocuidad-y-calidad-en-frigorificos-del-c",
-    "organismo": "SENASA",
-    "fecha": "2026-11-20",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "SENASA",
-      "exportación"
-    ],
-    "titulo": "Actualización normativa y operativa en inocuidad y calidad en frigoríficos del centro y norte bonaer",
-    "resumen": "La realizó SENASA ante jefes de servicio y responsables del área de calidad de los establecimientos de exportación y mercado interno, de todas las especies.",
-    "queSignifica": "Consultá si esta normativa exige nuevas certificaciones, registros o modifica los plazos logísticos en la cadena de importación/exportación.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/actualizacion-normativa-y-operativa-en-inocuidad-y-calidad-en-frigorificos-del-centro-y"
-    },
-    "publicadoEn": "2026-11-20T18:14:04.580Z",
-    "actualizadoEn": "2026-11-23T21:53:18.607Z"
-  },
-  {
-    "id": "2026-11-23-se-certifico-la-exportacion-de-56-toneladas-de-arroz-entrerriano-con-destino-a-c-d52570",
-    "slug": "se-certifico-la-exportacion-de-56-toneladas-de-arroz-entrerriano-con-destino-a-c",
-    "organismo": "SENASA",
-    "fecha": "2026-11-20",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "SENASA",
-      "exportación"
-    ],
-    "titulo": "Se certificó la exportación de 56 toneladas de arroz entrerriano con destino a Chile",
-    "resumen": "En la localidad de La Paz, el SENASA inspeccionó la partida de arroz blanco elaborado a granel para consumo humano cumpliendo con los requisitos del vecino país.",
-    "queSignifica": "Consultá si esta normativa exige nuevas certificaciones, registros o modifica los plazos logísticos en la cadena de importación/exportación.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/se-certifico-la-exportacion-de-56-toneladas-de-arroz-entrerriano-con-destino-chile"
-    },
-    "publicadoEn": "2026-11-20T18:14:15.697Z",
-    "actualizadoEn": "2026-11-23T21:53:18.607Z"
-  },
-  {
-    "id": "2026-11-23-sistema-de-fiscalizacion-inteligente-para-la-exportacion-de-ajo-de-mendoza-y-san-972dc7",
-    "slug": "sistema-de-fiscalizacion-inteligente-para-la-exportacion-de-ajo-de-mendoza-y-san",
-    "organismo": "SENASA",
-    "fecha": "2026-11-20",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "SENASA",
-      "exportación"
-    ],
-    "titulo": "Sistema de fiscalización inteligente para la exportación de ajo de Mendoza y San Juan a Brasil",
-    "resumen": "SENASA establece un procedimiento operativo basado en el análisis de riesgo para fortalecer la trazabilidad y la calidad de la producción, y minimizar riesgos de rechazo en frontera.",
-    "queSignifica": "Consultá si esta normativa exige nuevas certificaciones, registros o modifica los plazos logísticos en la cadena de importación/exportación.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/sistema-de-fiscalizacion-inteligente-para-la-exportacion-de-ajo-de-mendoza-y-san-juan"
-    },
-    "publicadoEn": "2026-11-20T18:14:22.247Z",
-    "actualizadoEn": "2026-11-23T21:53:18.607Z"
   }
 ]
