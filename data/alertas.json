@@ -1,9 +1,9 @@
 [
   {
-    "id": "2026-12-07-actualizacion-del-tipo-de-cambio-oficial-del-bcra-al-4-de-diciembre-de-2026-e0ec74",
-    "slug": "actualizacion-del-tipo-de-cambio-oficial-del-bcra-al-4-de-diciembre-de-2026",
+    "id": "2026-12-08-referencia-oficial-del-tipo-de-cambio-del-mulc-para-el-04-12-2026-b33a91",
+    "slug": "referencia-oficial-del-tipo-de-cambio-del-mulc-para-el-04-12-2026",
     "organismo": "BCRA",
-    "fecha": "2026-12-07",
+    "fecha": "2026-12-08",
     "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
@@ -11,17 +11,17 @@
       "Tipo de Cambio",
       "BCRA",
       "Divisas",
-      "Comercio Exterior"
+      "Valoración"
     ],
-    "titulo": "Actualización del tipo de cambio oficial del BCRA al 4 de diciembre de 2026",
-    "resumen": "El BCRA ha oficializado la cotización del dólar en el Mercado Único y Libre de Cambios (MULC) para la fecha indicada. Se trata de un registro informativo diario sobre el valor de referencia de la divisa estadounidense.",
-    "queSignifica": "Debe utilizar esta cotización como referencia para la liquidación de divisas o el pago de importaciones según corresponda. Se sugiere verificar su aplicación específica con su entidad bancaria interviniente para cualquier operación cambiaria vigente.",
+    "titulo": "Referencia oficial del tipo de cambio del MULC para el 04-12-2026",
+    "resumen": "El BCRA ha fijado el tipo de cambio oficial de referencia del MULC en 1067.27 pesos por dólar para la fecha indicada.",
+    "queSignifica": "Utilice este valor como referencia para las liquidaciones y pagos de operaciones cambiarias. Se recomienda verificar la aplicación de este tipo de cambio según la normativa cambiaria vigente para su posición arancelaria específica.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-07T23:30:25.254Z"
+    "actualizadoEn": "2026-12-08T21:41:25.341Z"
   },
   {
     "id": "2026-12-07-cronograma-de-operacion-en-terminales-portuarias-para-los-feriados-de-diciembre-7a0c98",
