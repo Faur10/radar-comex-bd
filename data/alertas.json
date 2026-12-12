@@ -1,27 +1,242 @@
 [
   {
-    "id": "2026-12-11-actualizacion-del-tipo-de-cambio-de-referencia-del-bcra-12f381",
-    "slug": "actualizacion-del-tipo-de-cambio-de-referencia-del-bcra",
+    "id": "2026-12-12-actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc-da5458",
+    "slug": "actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc",
     "organismo": "BCRA",
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-12",
     "impacto": "medio",
     "categoria": "normativa",
     "tags": [
       "MULC",
       "tipo de cambio",
-      "divisas",
       "operaciones cambiarias",
-      "BCRA"
+      "divisas",
+      "comercio exterior"
     ],
-    "titulo": "Actualización del tipo de cambio de referencia del BCRA",
-    "resumen": "Se establece el tipo de cambio oficial del Mercado Único y Libre de Cambios (MULC) para la fecha informada. El valor fijado es de 1060.80 pesos argentinos por dólar estadounidense.",
-    "queSignifica": "El operador debe utilizar esta cotización como referencia para la liquidación de divisas o el pago de obligaciones en moneda extranjera. Se recomienda verificar la vigencia de este valor con su entidad financiera antes de cursar cualquier transferencia.",
+    "titulo": "Actualización de la cotización oficial del dólar en el MULC",
+    "resumen": "El BCRA establece el tipo de cambio oficial del día para las operaciones cursadas a través del Mercado Único y Libre de Cambios.",
+    "queSignifica": "El operador debe verificar esta cotización para el cálculo de costos, valoraciones aduaneras y liquidación de divisas. Se recomienda validar el tipo de cambio aplicado en las carpetas de seguimiento de pagos y cobros ante su entidad bancaria.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-11T03:00:10.272Z"
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-actualizacion-de-normas-sobre-acceso-al-mercado-de-cambios-2e3d5b",
+    "slug": "actualizacion-de-normas-sobre-acceso-al-mercado-de-cambios",
+    "organismo": "BCRA",
+    "fecha": "2026-12-11",
+    "impacto": "alto",
+    "categoria": "normativa",
+    "tags": [
+      "MULC",
+      "Acceso al Mercado de Cambios",
+      "Regulaciones Cambiarias",
+      "BCRA",
+      "Operaciones de Cambio"
+    ],
+    "titulo": "Actualización de normas sobre acceso al mercado de cambios",
+    "resumen": "La norma establece nuevas condiciones operativas para el acceso al mercado libre de cambios por parte de los operadores de comercio exterior. Define ajustes en los requisitos documentales y plazos de liquidación aplicables a las operaciones cambiarias.",
+    "queSignifica": "Es necesario que los operadores revisen su operatoria vigente con sus entidades financieras y el departamento contable. Se recomienda auditar la documentación respaldatoria antes de cursar pagos al exterior para verificar el cumplimiento de las nuevas exigencias.",
+    "fuente": {
+      "nombre": "Boletín Oficial de la República Argentina",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351708/20261211"
+    },
+    "normativaRef": "Comunicación \"A\" 8514/2026",
+    "publicadoEn": "2026-12-12T02:59:56.810Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-cese-de-actividades-administrativas-del-cda-el-15-de-diciembre-a973fa",
+    "slug": "cese-de-actividades-administrativas-del-cda-el-15-de-diciembre",
+    "organismo": "Aduana",
+    "fecha": "2026-12-11",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "CDA",
+      "gestión administrativa",
+      "atención al cliente",
+      "operativa aduanera",
+      "agenda institucional"
+    ],
+    "titulo": "Cese de actividades administrativas del CDA el 15 de diciembre",
+    "resumen": "El Centro Despachantes de Aduana informa que suspenderá su atención presencial y administrativa el próximo 15 de diciembre.",
+    "queSignifica": "Se recomienda verificar si las gestiones pendientes ante la institución requieren atención presencial y adelantarlas antes de dicha fecha para evitar demoras en sus trámites administrativos.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42899"
+    },
+    "publicadoEn": "2026-12-12T03:00:02.013Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-beneficios-por-pago-anticipado-de-cuota-social-del-cda-85faec",
+    "slug": "beneficios-por-pago-anticipado-de-cuota-social-del-cda",
+    "organismo": "Aduana",
+    "fecha": "2026-12-11",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "CDA",
+      "cuota social",
+      "beneficios",
+      "asociados",
+      "gestión administrativa"
+    ],
+    "titulo": "Beneficios por pago anticipado de cuota social del CDA",
+    "resumen": "El Centro Despachantes de Aduana ofrece opciones de pago anual o semestral con beneficios económicos para sus asociados.",
+    "queSignifica": "Se sugiere verificar las condiciones y fechas límite en el portal del asociado para evaluar si el ahorro resulta conveniente para la gestión administrativa de su matrícula.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42908"
+    },
+    "publicadoEn": "2026-12-12T03:00:06.902Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-cooperacion-tecnica-internacional-entre-inti-y-latu-para-el-sector-apicola-6ffdc5",
+    "slug": "cooperacion-tecnica-internacional-entre-inti-y-latu-para-el-sector-apicola",
+    "organismo": "INTI",
+    "fecha": "2026-12-11",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "apicultura",
+      "cooperación internacional",
+      "normas técnicas",
+      "INTI"
+    ],
+    "titulo": "Cooperación técnica internacional entre INTI y LATU para el sector apícola",
+    "resumen": "Se trata de un proyecto de cooperación triangular para fortalecer el modelo apícola regional con participación de especialistas del INTI y LATU en España.",
+    "queSignifica": "Es una noticia de carácter institucional sin impacto operativo inmediato en el despacho. Se sugiere monitorear si el INTI publica futuras actualizaciones en reglamentos técnicos o exigencias para la exportación de productos apícolas.",
+    "fuente": {
+      "nombre": "INTI – Noticias",
+      "url": "https://www.argentina.gob.ar/noticias/cooperacion-internacional-para-el-fortalecimiento-del-modelo-apicola-en-la-region"
+    },
+    "publicadoEn": "2026-12-12T03:01:23.873Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-comunicado-institucional-misa-en-memoria-del-ex-presidente-gustavo-daniel-lopez-6327c6",
+    "slug": "comunicado-institucional-misa-en-memoria-del-ex-presidente-gustavo-daniel-lopez",
+    "organismo": "Aduana",
+    "fecha": "2026-12-10",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "institucional",
+      "gremial",
+      "comunicado",
+      "cda"
+    ],
+    "titulo": "Comunicado institucional: Misa en memoria del ex presidente Gustavo Daniel López",
+    "resumen": "El Centro Despachantes de Aduana convoca a una misa conmemorativa por el fallecimiento de un ex presidente de la institución.",
+    "queSignifica": "Se trata de un comunicado de carácter institucional sin impacto operativo. Se sugiere desestimar para la gestión aduanera de operaciones comerciales.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42896"
+    },
+    "publicadoEn": "2026-12-03T12:12:02.756Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-participacion-del-cda-en-el-evento-de-fin-de-ano-de-supara-d4001f",
+    "slug": "participacion-del-cda-en-el-evento-de-fin-de-ano-de-supara",
+    "organismo": "Aduana",
+    "fecha": "2026-12-10",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "institucional",
+      "gremial",
+      "comercio exterior",
+      "aduanas",
+      "relaciones institucionales"
+    ],
+    "titulo": "Participación del CDA en el evento de fin de año de SUPARA",
+    "resumen": "Nota informativa sobre la presencia institucional del CDA en los festejos organizados por SUPARA.",
+    "queSignifica": "Esta información es de carácter meramente institucional y no genera cambios en la operativa aduanera. Se recomienda continuar con las tareas de despacho habituales sin considerar esta novedad para los procesos de comercio exterior.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42909"
+    },
+    "publicadoEn": "2026-12-12T03:00:17.198Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-espacio-cultural-y-artistico-en-el-centro-despachantes-de-aduana-b0b3d1",
+    "slug": "espacio-cultural-y-artistico-en-el-centro-despachantes-de-aduana",
+    "organismo": "Aduana",
+    "fecha": "2026-12-10",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "comunidad",
+      "eventos",
+      "capacitacion",
+      "despachante",
+      "comercio exterior"
+    ],
+    "titulo": "Espacio cultural y artístico en el Centro Despachantes de Aduana",
+    "resumen": "El CDA organiza una actividad recreativa y cultural destinada a los profesionales del sector.",
+    "queSignifica": "Se trata de una invitación institucional sin implicancias operativas. Se sugiere revisar la agenda de eventos del CDA si desea participar de la actividad.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42885"
+    },
+    "publicadoEn": "2026-12-12T03:00:26.325Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-invitacion-a-mesa-de-trabajo-del-centro-despachantes-de-aduana-34b48e",
+    "slug": "invitacion-a-mesa-de-trabajo-del-centro-despachantes-de-aduana",
+    "organismo": "Aduana",
+    "fecha": "2026-12-10",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "CDA",
+      "capacitación",
+      "gestión aduanera",
+      "actualidad normativa",
+      "comercio exterior"
+    ],
+    "titulo": "Invitación a Mesa de Trabajo del Centro Despachantes de Aduana",
+    "resumen": "El CDA convoca a sus asociados a participar de un espacio de debate sobre la actualidad del sector. La actividad tiene carácter informativo y de representación gremial.",
+    "queSignifica": "Se sugiere a los asociados consultar el cronograma y temario del encuentro para evaluar si los temas a tratar son de interés particular para su gestión profesional.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42878"
+    },
+    "publicadoEn": "2026-11-24T20:28:30.182Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-anmat-prohibe-el-transito-interjurisdiccional-a-drogueria-galbro-22e54c",
+    "slug": "anmat-prohibe-el-transito-interjurisdiccional-a-drogueria-galbro",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-10",
+    "impacto": "alto",
+    "categoria": "logistica",
+    "tags": [
+      "ANMAT",
+      "productos médicos",
+      "habilitación interjurisdiccional",
+      "comercio exterior",
+      "cumplimiento"
+    ],
+    "titulo": "ANMAT prohíbe el tránsito interjurisdiccional a Droguería Galbro",
+    "resumen": "La disposición prohíbe a Droguería Galbro realizar el tránsito interjurisdiccional de productos médicos en todo el territorio nacional.",
+    "queSignifica": "Se recomienda a los importadores verificar si poseen operaciones en curso o contratos de distribución vigentes con este proveedor. Es fundamental auditar la documentación y habilitaciones de sus socios logísticos y distribuidores para evitar inconvenientes en el despacho y liberación de mercadería.",
+    "fuente": {
+      "nombre": "ANMAT – Alertas",
+      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-drogueria-galbro-realizar-transito-interjurisdiccional-de-productos-medicos"
+    },
+    "publicadoEn": "2026-12-11T02:59:58.263Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
   },
   {
     "id": "2026-12-11-anmat-prohibe-la-comercializacion-de-quemadores-de-grasa-sin-identificacion-ofic-754b6d",
@@ -48,28 +263,100 @@
     "actualizadoEn": "2026-12-11T03:00:10.272Z"
   },
   {
-    "id": "2026-12-11-anmat-prohibe-el-transito-interjurisdiccional-a-drogueria-galbro-ae8fe6",
-    "slug": "anmat-prohibe-el-transito-interjurisdiccional-a-drogueria-galbro",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-10",
-    "impacto": "alto",
+    "id": "2026-12-12-nuevas-exigencias-y-controles-en-la-aduana-de-estados-unidos-7bf272",
+    "slug": "nuevas-exigencias-y-controles-en-la-aduana-de-estados-unidos",
+    "organismo": "Aduana",
+    "fecha": "2026-12-09",
+    "impacto": "medio",
     "categoria": "logistica",
     "tags": [
-      "productos médicos",
-      "ANMAT",
-      "habilitación",
-      "tránsito interjurisdiccional",
-      "cumplimiento regulatorio"
+      "controles aduaneros",
+      "cumplimiento",
+      "costos logísticos",
+      "fiscalización",
+      "seguridad aduanera"
     ],
-    "titulo": "ANMAT prohíbe el tránsito interjurisdiccional a Droguería Galbro",
-    "resumen": "La ANMAT ha inhabilitado a Droguería Galbro para realizar el traslado de productos médicos entre distintas jurisdicciones. Esta medida afecta directamente la distribución y comercialización federal de sus insumos.",
-    "queSignifica": "Se recomienda revisar si su empresa posee operaciones vigentes, despachos en curso o contratos de distribución con este operador. Es prudente verificar el estado de habilitación ante ANMAT antes de programar cualquier movimiento logístico relacionado con este proveedor.",
+    "titulo": "Nuevas exigencias y controles en la aduana de Estados Unidos",
+    "resumen": "La normativa intensifica los controles aduaneros y los requisitos documentales para el ingreso de mercaderías a Estados Unidos. Esto puede derivar en un incremento de costos logísticos y tiempos de revisión en destino.",
+    "queSignifica": "Se sugiere revisar los procedimientos de carga y la documentación técnica de sus embarques hacia EE. UU. ante posibles mayores controles aduaneros. Verifique con sus agentes de carga y corresponsales locales cualquier requerimiento específico de cumplimiento adicional.",
     "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-drogueria-galbro-realizar-transito-interjurisdiccional-de-productos-medicos"
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42903"
     },
-    "publicadoEn": "2026-12-11T02:59:58.263Z",
-    "actualizadoEn": "2026-12-11T03:00:10.272Z"
+    "publicadoEn": "2026-12-10T00:30:25.742Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-compensacion-de-impuestos-con-reintegros-de-exportacion-y-recupero-de-iva-4e65e1",
+    "slug": "compensacion-de-impuestos-con-reintegros-de-exportacion-y-recupero-de-iva",
+    "organismo": "Aduana",
+    "fecha": "2026-12-09",
+    "impacto": "medio",
+    "categoria": "exportacion",
+    "tags": [
+      "reintegros",
+      "recupero de IVA",
+      "compensación impositiva",
+      "ARCA",
+      "exportadores"
+    ],
+    "titulo": "Compensación de impuestos con reintegros de exportación y recupero de IVA",
+    "resumen": "A partir del 11 de enero, se permite utilizar créditos por beneficios de exportación y recupero de IVA para cancelar percepciones de IVA y Ganancias.",
+    "queSignifica": "Verifique con su departamento contable la disponibilidad de estos créditos fiscales para optimizar su flujo de caja. Se recomienda analizar la resolución vigente en el micrositio de ARCA antes de ejecutar cualquier compensación.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42904"
+    },
+    "publicadoEn": "2026-12-10T00:30:34.481Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-cronograma-de-disponibilidad-operativa-de-terminales-portuarias-para-los-feriado-4daaa1",
+    "slug": "cronograma-de-disponibilidad-operativa-de-terminales-portuarias-para-los-feriado",
+    "organismo": "Aduana",
+    "fecha": "2026-12-09",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "terminales portuarias",
+      "cronograma operativo",
+      "feriados",
+      "logística portuaria",
+      "despacho de aduana"
+    ],
+    "titulo": "Cronograma de disponibilidad operativa de terminales portuarias para los feriados de diciembre",
+    "resumen": "La comunicación detalla los horarios y guardias mínimas de las distintas terminales portuarias durante los feriados del 7 y 8 de diciembre.",
+    "queSignifica": "Se sugiere verificar con su terminal o depósito los horarios de atención para evitar demoras en turnos de retiro o ingreso. Revise la planificación de sus operaciones de carga o descarga para prever posibles inactividades.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42892"
+    },
+    "publicadoEn": "2026-12-04T18:36:31.912Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+  },
+  {
+    "id": "2026-12-12-cierre-institucional-del-centro-despachantes-de-aduana-por-feriados-1effa7",
+    "slug": "cierre-institucional-del-centro-despachantes-de-aduana-por-feriados",
+    "organismo": "Aduana",
+    "fecha": "2026-12-09",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "feriados",
+      "gestión aduanera",
+      "CDA",
+      "operatividad",
+      "despachante"
+    ],
+    "titulo": "Cierre institucional del Centro Despachantes de Aduana por feriados",
+    "resumen": "El CDA informa el cese de sus actividades administrativas durante los días 07 y 08 de diciembre de 2026 debido a los feriados correspondientes.",
+    "queSignifica": "Se recomienda prever la gestión de trámites administrativos que requieran asistencia de la institución antes de dichas fechas. Verifique con su despachante la planificación de sus operaciones ante la posible demora en la atención.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42898"
+    },
+    "publicadoEn": "2026-12-03T12:11:52.482Z",
+    "actualizadoEn": "2026-12-12T03:01:28.685Z"
   },
   {
     "id": "2026-12-11-nuevo-procedimiento-para-el-recupero-de-iva-en-operaciones-de-exportacion-35d21c",
@@ -120,126 +407,6 @@
     "normativaRef": "Comunicación \"A\" 8517/2026",
     "publicadoEn": "2026-12-10T00:30:02.735Z",
     "actualizadoEn": "2026-12-11T03:00:10.272Z"
-  },
-  {
-    "id": "2026-12-10-convocatoria-a-mesa-de-trabajo-del-centro-despachantes-de-aduana-ee6016",
-    "slug": "convocatoria-a-mesa-de-trabajo-del-centro-despachantes-de-aduana",
-    "organismo": "Aduana",
-    "fecha": "2026-12-09",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "capacitacion",
-      "comercio exterior",
-      "mesa de trabajo",
-      "gestion aduanera"
-    ],
-    "titulo": "Convocatoria a Mesa de Trabajo del Centro Despachantes de Aduana",
-    "resumen": "El CDA convoca a sus asociados a participar de una mesa de trabajo para tratar temas de actualidad sectorial.",
-    "queSignifica": "Se recomienda revisar el cronograma y temario del encuentro para evaluar si resulta pertinente la participación del equipo técnico.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42878"
-    },
-    "publicadoEn": "2026-11-24T20:28:30.182Z",
-    "actualizadoEn": "2026-12-10T00:30:52.240Z"
-  },
-  {
-    "id": "2026-12-10-nuevas-medidas-de-control-y-fiscalizacion-aduanera-en-estados-unidos-a2e929",
-    "slug": "nuevas-medidas-de-control-y-fiscalizacion-aduanera-en-estados-unidos",
-    "organismo": "Aduana",
-    "fecha": "2026-12-09",
-    "impacto": "medio",
-    "categoria": "importacion",
-    "tags": [
-      "controles aduaneros",
-      "cumplimiento",
-      "costos logísticos",
-      "fiscalización",
-      "seguridad en cadena de suministro"
-    ],
-    "titulo": "Nuevas medidas de control y fiscalización aduanera en Estados Unidos",
-    "resumen": "Estados Unidos incrementó sus exigencias de control y fiscalización para el ingreso de mercaderías, impactando directamente en la operatividad de los importadores.",
-    "queSignifica": "Se recomienda revisar la documentación de soporte y los procesos de compliance ante las nuevas exigencias aduaneras estadounidenses para evitar demoras o sobrecostos logísticos. Verifique junto a su agente de carga si su operativa actual cumple con los estándares requeridos.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42903"
-    },
-    "publicadoEn": "2026-12-10T00:30:25.742Z",
-    "actualizadoEn": "2026-12-10T00:30:52.240Z"
-  },
-  {
-    "id": "2026-12-10-uso-de-beneficios-de-exportacion-para-pagar-impuestos-desde-el-11-de-enero-256194",
-    "slug": "uso-de-beneficios-de-exportacion-para-pagar-impuestos-desde-el-11-de-enero",
-    "organismo": "Aduana",
-    "fecha": "2026-12-09",
-    "impacto": "medio",
-    "categoria": "exportacion",
-    "tags": [
-      "reintegros",
-      "recupero de IVA",
-      "beneficios de exportación",
-      "ARCA",
-      "impositiva"
-    ],
-    "titulo": "Uso de beneficios de exportación para pagar impuestos desde el 11 de enero",
-    "resumen": "A partir del 11 de enero, los exportadores podrán aplicar sus reintegros y recuperos de IVA para cancelar percepciones de IVA y Ganancias en operaciones de importación.",
-    "queSignifica": "Debe verificar con su departamento contable o asesor impositivo la disponibilidad de sus saldos a favor. Se sugiere validar la operatividad del sistema en ARCA antes de programar pagos de tributos aduaneros.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42904"
-    },
-    "publicadoEn": "2026-12-10T00:30:34.481Z",
-    "actualizadoEn": "2026-12-10T00:30:52.240Z"
-  },
-  {
-    "id": "2026-12-10-cronograma-operativo-de-terminales-portuarias-para-los-feriados-de-diciembre-9e86f9",
-    "slug": "cronograma-operativo-de-terminales-portuarias-para-los-feriados-de-diciembre",
-    "organismo": "Aduana",
-    "fecha": "2026-12-09",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "terminales portuarias",
-      "cronograma",
-      "operatividad",
-      "feriados",
-      "comercio exterior"
-    ],
-    "titulo": "Cronograma operativo de terminales portuarias para los feriados de diciembre",
-    "resumen": "Se informa la disponibilidad operativa de las terminales portuarias durante los feriados del 7 y 8 de diciembre. El objetivo es coordinar las tareas de recepción y entrega de mercadería.",
-    "queSignifica": "Se sugiere verificar la disponibilidad específica de la terminal y depósito fiscal asignado a su operación. Es recomendable confirmar con su transportista para evitar sobrecostos por demoras o estadías imprevistas.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42892"
-    },
-    "publicadoEn": "2026-12-04T18:36:31.912Z",
-    "actualizadoEn": "2026-12-10T00:30:52.240Z"
-  },
-  {
-    "id": "2026-12-10-cese-de-actividades-del-cda-por-feriados-del-7-y-8-de-diciembre-de-2026-14a6e5",
-    "slug": "cese-de-actividades-del-cda-por-feriados-del-7-y-8-de-diciembre-de-2026",
-    "organismo": "Aduana",
-    "fecha": "2026-12-09",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "feriados",
-      "operativa aduanera",
-      "CDA",
-      "plazos",
-      "gestion administrativa"
-    ],
-    "titulo": "Cese de actividades del CDA por feriados del 7 y 8 de diciembre de 2026",
-    "resumen": "El Centro Despachantes de Aduana comunica el cierre de sus oficinas administrativas durante las jornadas del 7 y 8 de diciembre de 2026.",
-    "queSignifica": "Se recomienda revisar la agenda de vencimientos y trámites administrativos ante la institución, previendo que no habrá atención presencial ni operativa en dichas fechas.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42898"
-    },
-    "publicadoEn": "2026-12-03T12:11:52.482Z",
-    "actualizadoEn": "2026-12-10T00:30:52.240Z"
   },
   {
     "id": "2026-12-07-alerta-de-anmat-sobre-deteccion-de-unidades-falsificadas-del-producto-botox-26aab1",
@@ -453,28 +620,6 @@
     "actualizadoEn": "2026-12-04T18:38:01.531Z"
   },
   {
-    "id": "2026-12-04-convocatoria-a-misa-en-memoria-de-gustavo-daniel-lopez-c47bf4",
-    "slug": "convocatoria-a-misa-en-memoria-de-gustavo-daniel-lopez",
-    "organismo": "Aduana",
-    "fecha": "2026-12-02",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "institucional",
-      "comunidad",
-      "cda"
-    ],
-    "titulo": "Convocatoria a misa en memoria de Gustavo Daniel López",
-    "resumen": "El Centro Despachantes de Aduana invita a sus asociados a un acto religioso en memoria de su ex presidente.",
-    "queSignifica": "Es una comunicación de carácter institucional y social. No requiere ninguna acción operativa ni de gestión administrativa por parte de los profesionales del comercio exterior.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42896"
-    },
-    "publicadoEn": "2026-12-03T12:12:02.756Z",
-    "actualizadoEn": "2026-12-04T18:38:01.531Z"
-  },
-  {
     "id": "2026-12-04-paritarias-acuerdo-aeda-paritarias-20262027-e19dcb",
     "slug": "paritarias-acuerdo-aeda-paritarias-20262027",
     "organismo": "CDA",
@@ -672,100 +817,6 @@
     },
     "normativaRef": "Comunicación \"A\" 8513/2026",
     "publicadoEn": "2026-11-30T23:02:40.333Z",
-    "actualizadoEn": "2026-11-30T23:03:35.488Z"
-  },
-  {
-    "id": "2026-11-30-informe-sobre-la-asamblea-general-ordinaria-del-centro-despachantes-de-aduana-14afa7",
-    "slug": "informe-sobre-la-asamblea-general-ordinaria-del-centro-despachantes-de-aduana",
-    "organismo": "Aduana",
-    "fecha": "2026-11-27",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "institucional",
-      "CDA",
-      "gremial",
-      "comercio exterior",
-      "despachantes"
-    ],
-    "titulo": "Informe sobre la Asamblea General Ordinaria del Centro Despachantes de Aduana",
-    "resumen": "Se realizó la Asamblea General Ordinaria institucional en la sede del Centro Despachantes de Aduana para tratar temas internos de la entidad.",
-    "queSignifica": "Se trata de un evento institucional sin impacto operativo para el comercio exterior; se recomienda mantenerse informado sobre las minutas de la asamblea para conocer la agenda gremial del sector.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42888"
-    },
-    "publicadoEn": "2026-11-30T23:03:14.080Z",
-    "actualizadoEn": "2026-11-30T23:03:35.488Z"
-  },
-  {
-    "id": "2026-11-30-habilitacion-de-preinscripcion-online-para-la-asamblea-general-ordinaria-del-cda-f58e33",
-    "slug": "habilitacion-de-preinscripcion-online-para-la-asamblea-general-ordinaria-del-cda",
-    "organismo": "Aduana",
-    "fecha": "2026-11-27",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "Asamblea",
-      "Gestion Institucional"
-    ],
-    "titulo": "Habilitación de preinscripción online para la Asamblea General Ordinaria del CDA",
-    "resumen": "El Centro Despachantes de Aduana informa la apertura del proceso de preinscripción digital para su próxima Asamblea General Ordinaria.",
-    "queSignifica": "Los socios habilitados deben verificar si tienen intención de participar en la asamblea y realizar el trámite online. Se recomienda revisar el cronograma institucional para asegurar el cumplimiento de las formalidades correspondientes.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42836"
-    },
-    "publicadoEn": "2026-10-28T16:24:18.917Z",
-    "actualizadoEn": "2026-11-30T23:03:35.488Z"
-  },
-  {
-    "id": "2026-11-30-nueva-terminal-de-cargas-habilitada-por-senasa-en-santa-elena-entre-rios-05b374",
-    "slug": "nueva-terminal-de-cargas-habilitada-por-senasa-en-santa-elena-entre-rios",
-    "organismo": "SENASA",
-    "fecha": "2026-11-27",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "SENASA",
-      "Exportación",
-      "Logística",
-      "Habilitación",
-      "Origen vegetal"
-    ],
-    "titulo": "Nueva terminal de cargas habilitada por SENASA en Santa Elena, Entre Ríos",
-    "resumen": "El SENASA habilitó un nuevo establecimiento en Santa Elena, Entre Ríos, para operar en la exportación de productos de origen vegetal tras verificar el cumplimiento de requisitos operativos.",
-    "queSignifica": "Los exportadores del sector vegetal deben revisar si esta nueva terminal optimiza su cadena logística. Se sugiere verificar con sus agentes de carga la disponibilidad de servicios en este nodo para sus futuras operaciones.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/se-registro-una-nueva-terminal-de-cargas-en-entre-rios-para-la-exportacion-de-productos-de"
-    },
-    "publicadoEn": "2026-11-27T19:17:40.723Z",
-    "actualizadoEn": "2026-11-30T23:03:35.488Z"
-  },
-  {
-    "id": "2026-11-30-retiro-preventivo-de-nueve-lotes-de-gobbifol-por-parte-de-anmat-d481de",
-    "slug": "retiro-preventivo-de-nueve-lotes-de-gobbifol-por-parte-de-anmat",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-11-27",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "RETIRO DE MERCADO",
-      "CONTROL SANITARIO",
-      "PRODUCTO FARMACEUTICO",
-      "GESTION DE RIESGO"
-    ],
-    "titulo": "Retiro preventivo de nueve lotes de GOBBIFOL por parte de ANMAT",
-    "resumen": "La ANMAT dispuso el retiro del mercado de nueve lotes del producto GOBBIFOL debido a posibles desvíos de calidad. La medida exige el cese inmediato de la comercialización y distribución de los lotes afectados.",
-    "queSignifica": "Debe verificar si cuenta con stock o despachos en curso de los lotes alcanzados por la medida para evitar su comercialización. Se recomienda auditar el inventario y contactar al departamento de asuntos regulatorios o al laboratorio fabricante para coordinar el retiro.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/retiro-del-mercado-de-nueve-lotes-de-gobbifol"
-    },
-    "publicadoEn": "2026-11-27T19:17:55.680Z",
     "actualizadoEn": "2026-11-30T23:03:35.488Z"
   }
 ]
