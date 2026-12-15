@@ -1,27 +1,147 @@
 [
   {
-    "id": "2026-12-12-actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc-da5458",
-    "slug": "actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc",
+    "id": "2026-12-15-actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra-bc1035",
+    "slug": "actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra",
     "organismo": "BCRA",
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-15",
     "impacto": "medio",
     "categoria": "normativa",
     "tags": [
       "MULC",
       "tipo de cambio",
-      "operaciones cambiarias",
+      "mercado de cambios",
       "divisas",
-      "comercio exterior"
+      "valuacion"
     ],
-    "titulo": "Actualización de la cotización oficial del dólar en el MULC",
-    "resumen": "El BCRA establece el tipo de cambio oficial del día para las operaciones cursadas a través del Mercado Único y Libre de Cambios.",
-    "queSignifica": "El operador debe verificar esta cotización para el cálculo de costos, valoraciones aduaneras y liquidación de divisas. Se recomienda validar el tipo de cambio aplicado en las carpetas de seguimiento de pagos y cobros ante su entidad bancaria.",
+    "titulo": "Actualización del tipo de cambio oficial de referencia del BCRA",
+    "resumen": "Se informa el valor del dólar oficial en el Mercado Único y Libre de Cambios (MULC) para la fecha indicada.",
+    "queSignifica": "Se sugiere verificar este tipo de cambio para la correcta valorización de las declaraciones aduaneras y el cálculo de costos operativos. Revise la coincidencia con el valor aplicado en sus operaciones cambiarias vigentes.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-12T03:01:28.685Z"
+    "actualizadoEn": "2026-12-15T07:15:53.587Z"
+  },
+  {
+    "id": "2026-12-15-actualizacion-de-normas-cambiarias-para-acceso-al-mulc-5cca57",
+    "slug": "actualizacion-de-normas-cambiarias-para-acceso-al-mulc",
+    "organismo": "BCRA",
+    "fecha": "2026-12-14",
+    "impacto": "alto",
+    "categoria": "normativa",
+    "tags": [
+      "MULC",
+      "Acceso al Mercado de Cambios",
+      "Pagos al exterior",
+      "BCRA",
+      "Regulaciones cambiarias"
+    ],
+    "titulo": "Actualización de normas cambiarias para acceso al MULC",
+    "resumen": "La comunicación establece nuevas pautas y requisitos operativos para el acceso al Mercado Único y Libre de Cambios. Define condiciones técnicas para la liquidación y cursado de pagos por operaciones de comercio exterior.",
+    "queSignifica": "Debe verificar si la nueva normativa afecta sus giros pendientes de pago o liquidación de divisas. Se recomienda analizar exhaustivamente los plazos y declaraciones juradas vigentes con su entidad bancaria antes de cursar cualquier operación.",
+    "fuente": {
+      "nombre": "Boletín Oficial de la República Argentina",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351769/20261214"
+    },
+    "normativaRef": "Comunicación \"A\" 8519/2026",
+    "publicadoEn": "2026-12-15T07:15:01.830Z",
+    "actualizadoEn": "2026-12-15T07:15:53.587Z"
+  },
+  {
+    "id": "2026-12-15-disponibilidad-de-ejemplares-bibliograficos-en-la-sede-del-centro-despachantes-d-5901ba",
+    "slug": "disponibilidad-de-ejemplares-bibliograficos-en-la-sede-del-centro-despachantes-d",
+    "organismo": "Aduana",
+    "fecha": "2026-12-14",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "institucional",
+      "CDA",
+      "publicaciones",
+      "comercio exterior"
+    ],
+    "titulo": "Disponibilidad de ejemplares bibliográficos en la sede del Centro Despachantes de Aduana",
+    "resumen": "El CDA comunica a sus asociados la puesta a la venta de material bibliográfico en su sede central.",
+    "queSignifica": "Es una noticia de carácter institucional sin efectos operativos ni aduaneros. Se sugiere revisar los canales oficiales del CDA si tiene interés en adquirir dicho material.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42882"
+    },
+    "publicadoEn": "2026-11-25T19:42:23.597Z",
+    "actualizadoEn": "2026-12-15T07:15:53.587Z"
+  },
+  {
+    "id": "2026-12-15-convocatoria-a-misa-en-memoria-del-past-president-gustavo-daniel-lopez-03af34",
+    "slug": "convocatoria-a-misa-en-memoria-del-past-president-gustavo-daniel-lopez",
+    "organismo": "Aduana",
+    "fecha": "2026-12-14",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "institucional",
+      "comunicado",
+      "cda",
+      "gremial",
+      "profesional"
+    ],
+    "titulo": "Convocatoria a misa en memoria del Past President Gustavo Daniel López",
+    "resumen": "El Centro Despachantes de Aduana informa sobre la celebración de una misa en honor a un exdirectivo de la institución.",
+    "queSignifica": "Esta información es de carácter institucional y no impacta en la operatividad aduanera, por lo cual no requiere acciones de gestión de comercio exterior.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42896"
+    },
+    "publicadoEn": "2026-12-03T12:12:02.756Z",
+    "actualizadoEn": "2026-12-15T07:15:53.587Z"
+  },
+  {
+    "id": "2026-12-15-exportacion-de-proteina-de-soja-texturizada-a-guatemala-con-aval-de-senasa-6b367c",
+    "slug": "exportacion-de-proteina-de-soja-texturizada-a-guatemala-con-aval-de-senasa",
+    "organismo": "SENASA",
+    "fecha": "2026-12-14",
+    "impacto": "bajo",
+    "categoria": "exportacion",
+    "tags": [
+      "SENASA",
+      "exportacion",
+      "proteina de soja",
+      "fitosanitario",
+      "certificacion"
+    ],
+    "titulo": "Exportación de proteína de soja texturizada a Guatemala con aval de SENASA",
+    "resumen": "SENASA certificó el cumplimiento de los requisitos sanitarios, de rotulado y de higiene para la exportación de más de 22 toneladas de proteína de soja texturizada hacia Guatemala.",
+    "queSignifica": "Es una noticia de carácter informativo sobre un flujo comercial exitoso. Se sugiere verificar siempre los protocolos sanitarios vigentes en el sistema del SENASA antes de iniciar cualquier proceso de exportación a este destino.",
+    "fuente": {
+      "nombre": "SENASA Comunica",
+      "url": "https://www.argentina.gob.ar/noticias/entre-rios-se-certifico-exportacion-guatemala-de-mas-de-22-toneladas-de-proteina-de-soja"
+    },
+    "publicadoEn": "2026-12-15T07:15:22.989Z",
+    "actualizadoEn": "2026-12-15T07:15:53.587Z"
+  },
+  {
+    "id": "2026-12-15-inmovilizacion-preventiva-de-lotes-de-medicamentos-por-desvio-de-calidad-9da98a",
+    "slug": "inmovilizacion-preventiva-de-lotes-de-medicamentos-por-desvio-de-calidad",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-14",
+    "impacto": "alto",
+    "categoria": "importacion",
+    "tags": [
+      "ANMAT",
+      "productos farmacéuticos",
+      "control sanitario",
+      "gestión de riesgo",
+      "despacho a plaza"
+    ],
+    "titulo": "Inmovilización preventiva de lotes de medicamentos por desvío de calidad",
+    "resumen": "La ANMAT ordena el bloqueo preventivo y retiro del mercado de lotes específicos de medicamentos ante presuntas irregularidades en sus estándares de calidad.",
+    "queSignifica": "Verifique si su stock o mercadería en proceso de despacho coincide con los números de lote afectados publicados en el comunicado oficial. Suspenda preventivamente cualquier trámite de nacionalización o comercialización de las partidas involucradas hasta obtener aclaración de la autoridad sanitaria.",
+    "fuente": {
+      "nombre": "ANMAT – Alertas",
+      "url": "https://www.argentina.gob.ar/noticias/inmovilizacion-de-lotes-de-medicamentos-por-presunto-desvio-de-calidad"
+    },
+    "publicadoEn": "2026-12-15T07:15:47.612Z",
+    "actualizadoEn": "2026-12-15T07:15:53.587Z"
   },
   {
     "id": "2026-12-12-actualizacion-de-normas-sobre-acceso-al-mercado-de-cambios-2e3d5b",
@@ -117,29 +237,6 @@
       "url": "https://www.argentina.gob.ar/noticias/cooperacion-internacional-para-el-fortalecimiento-del-modelo-apicola-en-la-region"
     },
     "publicadoEn": "2026-12-12T03:01:23.873Z",
-    "actualizadoEn": "2026-12-12T03:01:28.685Z"
-  },
-  {
-    "id": "2026-12-12-comunicado-institucional-misa-en-memoria-del-ex-presidente-gustavo-daniel-lopez-6327c6",
-    "slug": "comunicado-institucional-misa-en-memoria-del-ex-presidente-gustavo-daniel-lopez",
-    "organismo": "Aduana",
-    "fecha": "2026-12-10",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "institucional",
-      "gremial",
-      "comunicado",
-      "cda"
-    ],
-    "titulo": "Comunicado institucional: Misa en memoria del ex presidente Gustavo Daniel López",
-    "resumen": "El Centro Despachantes de Aduana convoca a una misa conmemorativa por el fallecimiento de un ex presidente de la institución.",
-    "queSignifica": "Se trata de un comunicado de carácter institucional sin impacto operativo. Se sugiere desestimar para la gestión aduanera de operaciones comerciales.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42896"
-    },
-    "publicadoEn": "2026-12-03T12:12:02.756Z",
     "actualizadoEn": "2026-12-12T03:01:28.685Z"
   },
   {
@@ -662,29 +759,6 @@
     "actualizadoEn": "2026-12-04T18:38:01.531Z"
   },
   {
-    "id": "2026-12-04-venta-de-ejemplares-de-una-novela-sobre-la-profesion-en-la-sede-del-cda-f1dc40",
-    "slug": "venta-de-ejemplares-de-una-novela-sobre-la-profesion-en-la-sede-del-cda",
-    "organismo": "Aduana",
-    "fecha": "2026-12-01",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "institucional",
-      "cda",
-      "capacitación profesional",
-      "novedad gremial"
-    ],
-    "titulo": "Venta de ejemplares de una novela sobre la profesión en la sede del CDA",
-    "resumen": "El Centro Despachantes de Aduana informa la disponibilidad de venta de una obra literaria en su sede central.",
-    "queSignifica": "Esta información es de carácter institucional y no impacta en la operatividad aduanera; no requiere realizar ninguna acción vinculada a operaciones de comercio exterior.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42882"
-    },
-    "publicadoEn": "2026-11-25T19:42:23.597Z",
-    "actualizadoEn": "2026-12-04T18:38:01.531Z"
-  },
-  {
     "id": "2026-12-04-informe-de-crecimiento-del-7-en-exportaciones-de-citricos-campana-2025-c387be",
     "slug": "informe-de-crecimiento-del-7-en-exportaciones-de-citricos-campana-2025",
     "organismo": "SENASA",
@@ -707,116 +781,5 @@
     },
     "publicadoEn": "2026-12-02T07:31:02.043Z",
     "actualizadoEn": "2026-12-04T18:38:01.531Z"
-  },
-  {
-    "id": "2026-12-03-ya-esta-disponible-la-version-digital-de-la-revista-comerc-ee0095",
-    "slug": "ya-esta-disponible-la-version-digital-de-la-revista-comerc",
-    "organismo": "CDA",
-    "fecha": "2026-11-30",
-    "impacto": "bajo",
-    "categoria": "importacion",
-    "tags": [],
-    "titulo": "Ya está disponible la versión digital de la Revista Comerc",
-    "resumen": "El Centro Despachantes de Aduana (CDA) informa a sus asociados que ya se encuentra disponible la edición Nº 912 de la Revista Comercio Ext...",
-    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42815"
-    },
-    "publicadoEn": "2026-11-30T23:02:53.579Z",
-    "actualizadoEn": "2026-12-03T12:13:10.374Z"
-  },
-  {
-    "id": "2026-12-03-capacitacion-control-valoracion-tributacion-y-riesgo-p-50cbc4",
-    "slug": "capacitacion-control-valoracion-tributacion-y-riesgo-p",
-    "organismo": "CDA",
-    "fecha": "2026-11-30",
-    "impacto": "bajo",
-    "categoria": "importacion",
-    "tags": [],
-    "titulo": "Capacitación: Control, valoración, tributación y riesgo p",
-    "resumen": "El Centro Despachantes de Aduana (CDA) informa a sus asociados sobre una nueva propuesta de capacitación organizada por SUPARA y la Asociac...",
-    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42879"
-    },
-    "publicadoEn": "2026-11-24T20:28:12.572Z",
-    "actualizadoEn": "2026-12-03T12:13:10.374Z"
-  },
-  {
-    "id": "2026-11-30-prorroga-de-vigencia-para-la-solvencia-economica-de-operadores-de-comercio-exter-7c2f41",
-    "slug": "prorroga-de-vigencia-para-la-solvencia-economica-de-operadores-de-comercio-exter",
-    "organismo": "ARCA",
-    "fecha": "2026-11-30",
-    "impacto": "medio",
-    "categoria": "normativa",
-    "tags": [
-      "garantía de actuación",
-      "solvencia económica",
-      "operadores de comercio exterior",
-      "ARCA",
-      "régimen de garantías"
-    ],
-    "titulo": "Prórroga de vigencia para la solvencia económica de operadores de comercio exterior",
-    "resumen": "La normativa extiende el plazo de validez de la solvencia económica acreditada mediante garantía de actuación para los operadores del comercio exterior. Esto asegura la continuidad administrativa de los sujetos alcanzados ante el organismo.",
-    "queSignifica": "Debe revisar el estado de su garantía de actuación en el sistema informático para verificar si su plazo de vigencia ha sido extendido automáticamente. Se sugiere consultar con su asesor legal o despachante para confirmar si esta prórroga alcanza específicamente a su situación particular.",
-    "fuente": {
-      "nombre": "Boletín Oficial de la República Argentina",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351041/20261130"
-    },
-    "normativaRef": "Resolución General 5930/2026",
-    "publicadoEn": "2026-11-30T23:02:29.539Z",
-    "actualizadoEn": "2026-11-30T23:03:35.488Z"
-  },
-  {
-    "id": "2026-11-30-actualizacion-de-normas-operativas-del-bcra-para-el-acceso-al-mercado-de-cambios-137368",
-    "slug": "actualizacion-de-normas-operativas-del-bcra-para-el-acceso-al-mercado-de-cambios",
-    "organismo": "BCRA",
-    "fecha": "2026-11-30",
-    "impacto": "alto",
-    "categoria": "normativa",
-    "tags": [
-      "MULC",
-      "Acceso al Mercado de Cambios",
-      "BCRA",
-      "Giros al exterior",
-      "Cumplimiento cambiario"
-    ],
-    "titulo": "Actualización de normas operativas del BCRA para el acceso al Mercado de Cambios",
-    "resumen": "La norma establece modificaciones en los requisitos y condiciones para el acceso al mercado de cambios respecto a las operaciones de comercio exterior. Define nuevos controles y exigencias documentales para cursar pagos al exterior.",
-    "queSignifica": "Es necesario revisar exhaustivamente el cumplimiento de las nuevas condiciones impuestas para el giro de divisas antes de realizar cualquier operación. Se recomienda validar con su entidad bancaria si la operatoria actual se ve alcanzada por los nuevos plazos o requisitos técnicos.",
-    "fuente": {
-      "nombre": "Boletín Oficial de la República Argentina",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351048/20261130"
-    },
-    "normativaRef": "Comunicación \"A\" 8512/2026",
-    "publicadoEn": "2026-11-30T23:02:34.699Z",
-    "actualizadoEn": "2026-11-30T23:03:35.488Z"
-  },
-  {
-    "id": "2026-11-30-actualizacion-de-normas-de-acceso-al-mercado-de-cambios-del-bcra-10f63a",
-    "slug": "actualizacion-de-normas-de-acceso-al-mercado-de-cambios-del-bcra",
-    "organismo": "BCRA",
-    "fecha": "2026-11-30",
-    "impacto": "alto",
-    "categoria": "normativa",
-    "tags": [
-      "MULC",
-      "BCRA",
-      "Cambios",
-      "Acceso al Mercado",
-      "Regulaciones Cambiarias"
-    ],
-    "titulo": "Actualización de normas de acceso al mercado de cambios del BCRA",
-    "resumen": "La Comunicación A 8513/2026 introduce modificaciones en la normativa que rige el acceso al mercado de cambios para operaciones de comercio exterior. Esta disposición actualiza las condiciones y requisitos vigentes para la liquidación y pago de divisas.",
-    "queSignifica": "Es necesario verificar de inmediato si los formularios o declaraciones juradas actuales requieren ajustes conforme a la nueva redacción normativa. Se sugiere consultar con su entidad bancaria para validar la continuidad de los giros pendientes y evitar potenciales bloqueos operativos.",
-    "fuente": {
-      "nombre": "Boletín Oficial de la República Argentina",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351049/20261130"
-    },
-    "normativaRef": "Comunicación \"A\" 8513/2026",
-    "publicadoEn": "2026-11-30T23:02:40.333Z",
-    "actualizadoEn": "2026-11-30T23:03:35.488Z"
   }
 ]
