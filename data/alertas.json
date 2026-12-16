@@ -1,52 +1,124 @@
 [
   {
-    "id": "2026-12-15-actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra-bc1035",
-    "slug": "actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra",
+    "id": "2026-12-16-actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc-18e522",
+    "slug": "actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc",
     "organismo": "BCRA",
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
     "impacto": "medio",
     "categoria": "normativa",
     "tags": [
       "MULC",
       "tipo de cambio",
-      "mercado de cambios",
       "divisas",
-      "valuacion"
+      "BCRA",
+      "comercio exterior"
     ],
-    "titulo": "Actualización del tipo de cambio oficial de referencia del BCRA",
-    "resumen": "Se informa el valor del dólar oficial en el Mercado Único y Libre de Cambios (MULC) para la fecha indicada.",
-    "queSignifica": "Se sugiere verificar este tipo de cambio para la correcta valorización de las declaraciones aduaneras y el cálculo de costos operativos. Revise la coincidencia con el valor aplicado en sus operaciones cambiarias vigentes.",
+    "titulo": "Actualización de la cotización oficial del dólar en el MULC",
+    "resumen": "El BCRA ha fijado el tipo de cambio oficial de referencia del mercado único y libre de cambios para la fecha indicada.",
+    "queSignifica": "Se debe verificar este valor para realizar los cálculos de costos en pesos de las operaciones cambiarias pendientes. Se sugiere consultar con su entidad bancaria para confirmar la cotización específica aplicable a cada operación.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-15T07:15:53.587Z"
+    "actualizadoEn": "2026-12-16T04:38:35.009Z"
   },
   {
-    "id": "2026-12-15-actualizacion-de-normas-cambiarias-para-acceso-al-mulc-5cca57",
-    "slug": "actualizacion-de-normas-cambiarias-para-acceso-al-mulc",
+    "id": "2026-12-16-prohibicion-de-importacion-y-comercializacion-de-peptidos-retatrutida-y-tirzepat-6aa027",
+    "slug": "prohibicion-de-importacion-y-comercializacion-de-peptidos-retatrutida-y-tirzepat",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-15",
+    "impacto": "alto",
+    "categoria": "importacion",
+    "tags": [
+      "ANMAT",
+      "intervención sanitaria",
+      "trámites de importación",
+      "prohibición de comercialización",
+      "control de mercaderías"
+    ],
+    "titulo": "Prohibición de importación y comercialización de péptidos, retatrutida y tirzepatida sin registro",
+    "resumen": "La ANMAT prohibió la importación, distribución y venta de productos identificados como péptidos, retatrutida y tirzepatida que carezcan de la debida autorización sanitaria. La medida alcanza a todo el territorio nacional ante la falta de registros que avalen su calidad y seguridad.",
+    "queSignifica": "Verifique si las posiciones arancelarias de sus mercaderías involucran estos principios activos para evitar bloqueos en Aduana. Se recomienda realizar una consulta técnica ante ANMAT previo al embarque para asegurar que los productos cuenten con la autorización vigente.",
+    "fuente": {
+      "nombre": "ANMAT – Alertas",
+      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-identificados-como-peptidos-retatrutida-y-tirzepatida-que-no"
+    },
+    "publicadoEn": "2026-12-16T04:38:23.250Z",
+    "actualizadoEn": "2026-12-16T04:38:35.009Z"
+  },
+  {
+    "id": "2026-12-16-actualizacion-de-normas-de-acceso-al-mulc-del-bcra-f277c8",
+    "slug": "actualizacion-de-normas-de-acceso-al-mulc-del-bcra",
     "organismo": "BCRA",
     "fecha": "2026-12-14",
     "impacto": "alto",
     "categoria": "normativa",
     "tags": [
+      "BCRA",
       "MULC",
       "Acceso al Mercado de Cambios",
-      "Pagos al exterior",
-      "BCRA",
-      "Regulaciones cambiarias"
+      "Pagos al Exterior",
+      "Regulaciones Cambiarias"
     ],
-    "titulo": "Actualización de normas cambiarias para acceso al MULC",
-    "resumen": "La comunicación establece nuevas pautas y requisitos operativos para el acceso al Mercado Único y Libre de Cambios. Define condiciones técnicas para la liquidación y cursado de pagos por operaciones de comercio exterior.",
-    "queSignifica": "Debe verificar si la nueva normativa afecta sus giros pendientes de pago o liquidación de divisas. Se recomienda analizar exhaustivamente los plazos y declaraciones juradas vigentes con su entidad bancaria antes de cursar cualquier operación.",
+    "titulo": "Actualización de normas de acceso al MULC del BCRA",
+    "resumen": "La Comunicación A 8519 establece modificaciones operativas en el acceso al Mercado Único y Libre de Cambios para operaciones de comercio exterior. La norma ajusta los requisitos formales para la liquidación y el pago de divisas en las operaciones internacionales.",
+    "queSignifica": "Es necesario verificar con el departamento contable y la entidad bancaria si las operaciones vigentes cumplen con los nuevos plazos y documentación exigida. Se recomienda revisar los estados de cuenta y los legajos de seguimiento para asegurar la correcta alineación con las nuevas exigencias cambiarias.",
     "fuente": {
       "nombre": "Boletín Oficial de la República Argentina",
       "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351769/20261214"
     },
     "normativaRef": "Comunicación \"A\" 8519/2026",
     "publicadoEn": "2026-12-15T07:15:01.830Z",
-    "actualizadoEn": "2026-12-15T07:15:53.587Z"
+    "actualizadoEn": "2026-12-16T04:38:35.009Z"
+  },
+  {
+    "id": "2026-12-16-certificacion-de-exportacion-de-proteina-de-soja-a-guatemala-ce5c06",
+    "slug": "certificacion-de-exportacion-de-proteina-de-soja-a-guatemala",
+    "organismo": "SENASA",
+    "fecha": "2026-12-14",
+    "impacto": "bajo",
+    "categoria": "exportacion",
+    "tags": [
+      "SENASA",
+      "Fitocertificado",
+      "Exportación",
+      "Protocolo sanitario",
+      "Proteína de soja"
+    ],
+    "titulo": "Certificación de exportación de proteína de soja a Guatemala",
+    "resumen": "SENASA certificó el cumplimiento de las exigencias sanitarias y de rotulado para exportar proteína de soja a Guatemala.",
+    "queSignifica": "Es un reporte informativo sobre el cumplimiento de protocolos vigentes. Se recomienda verificar los requisitos fitosanitarios específicos para cada mercado de destino en el sistema del SENASA antes de programar la carga.",
+    "fuente": {
+      "nombre": "SENASA Comunica",
+      "url": "https://www.argentina.gob.ar/noticias/entre-rios-se-certifico-exportacion-guatemala-de-mas-de-22-toneladas-de-proteina-de-soja"
+    },
+    "publicadoEn": "2026-12-15T07:15:22.989Z",
+    "actualizadoEn": "2026-12-16T04:38:35.009Z"
+  },
+  {
+    "id": "2026-12-16-inmovilizacion-preventiva-de-lotes-de-medicamentos-por-problemas-de-calidad-088f77",
+    "slug": "inmovilizacion-preventiva-de-lotes-de-medicamentos-por-problemas-de-calidad",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-14",
+    "impacto": "alto",
+    "categoria": "importacion",
+    "tags": [
+      "ANMAT",
+      "droguerías",
+      "despacho",
+      "fiscalización",
+      "bloqueo operativo"
+    ],
+    "titulo": "Inmovilización preventiva de lotes de medicamentos por problemas de calidad",
+    "resumen": "La ANMAT ordena la inmovilización de lotes específicos de medicamentos ante la detección de desvíos en los estándares de calidad. La medida prohíbe preventivamente su comercialización y uso en todo el territorio nacional.",
+    "queSignifica": "Debe verificar inmediatamente el stock y las posiciones arancelarias alcanzadas mediante el número de lote afectado para evitar despachos a plaza. Se recomienda auditar el inventario y consultar el listado oficial publicado en la web de ANMAT para prevenir bloqueos en la liberación aduanera.",
+    "fuente": {
+      "nombre": "ANMAT – Alertas",
+      "url": "https://www.argentina.gob.ar/noticias/inmovilizacion-de-lotes-de-medicamentos-por-presunto-desvio-de-calidad"
+    },
+    "publicadoEn": "2026-12-15T07:15:47.612Z",
+    "actualizadoEn": "2026-12-16T04:38:35.009Z"
   },
   {
     "id": "2026-12-15-disponibilidad-de-ejemplares-bibliograficos-en-la-sede-del-centro-despachantes-d-5901ba",
@@ -93,54 +165,6 @@
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42896"
     },
     "publicadoEn": "2026-12-03T12:12:02.756Z",
-    "actualizadoEn": "2026-12-15T07:15:53.587Z"
-  },
-  {
-    "id": "2026-12-15-exportacion-de-proteina-de-soja-texturizada-a-guatemala-con-aval-de-senasa-6b367c",
-    "slug": "exportacion-de-proteina-de-soja-texturizada-a-guatemala-con-aval-de-senasa",
-    "organismo": "SENASA",
-    "fecha": "2026-12-14",
-    "impacto": "bajo",
-    "categoria": "exportacion",
-    "tags": [
-      "SENASA",
-      "exportacion",
-      "proteina de soja",
-      "fitosanitario",
-      "certificacion"
-    ],
-    "titulo": "Exportación de proteína de soja texturizada a Guatemala con aval de SENASA",
-    "resumen": "SENASA certificó el cumplimiento de los requisitos sanitarios, de rotulado y de higiene para la exportación de más de 22 toneladas de proteína de soja texturizada hacia Guatemala.",
-    "queSignifica": "Es una noticia de carácter informativo sobre un flujo comercial exitoso. Se sugiere verificar siempre los protocolos sanitarios vigentes en el sistema del SENASA antes de iniciar cualquier proceso de exportación a este destino.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/entre-rios-se-certifico-exportacion-guatemala-de-mas-de-22-toneladas-de-proteina-de-soja"
-    },
-    "publicadoEn": "2026-12-15T07:15:22.989Z",
-    "actualizadoEn": "2026-12-15T07:15:53.587Z"
-  },
-  {
-    "id": "2026-12-15-inmovilizacion-preventiva-de-lotes-de-medicamentos-por-desvio-de-calidad-9da98a",
-    "slug": "inmovilizacion-preventiva-de-lotes-de-medicamentos-por-desvio-de-calidad",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-14",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "productos farmacéuticos",
-      "control sanitario",
-      "gestión de riesgo",
-      "despacho a plaza"
-    ],
-    "titulo": "Inmovilización preventiva de lotes de medicamentos por desvío de calidad",
-    "resumen": "La ANMAT ordena el bloqueo preventivo y retiro del mercado de lotes específicos de medicamentos ante presuntas irregularidades en sus estándares de calidad.",
-    "queSignifica": "Verifique si su stock o mercadería en proceso de despacho coincide con los números de lote afectados publicados en el comunicado oficial. Suspenda preventivamente cualquier trámite de nacionalización o comercialización de las partidas involucradas hasta obtener aclaración de la autoridad sanitaria.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/inmovilizacion-de-lotes-de-medicamentos-por-presunto-desvio-de-calidad"
-    },
-    "publicadoEn": "2026-12-15T07:15:47.612Z",
     "actualizadoEn": "2026-12-15T07:15:53.587Z"
   },
   {
@@ -714,72 +738,6 @@
     },
     "normativaRef": "Comunicación \"A\" 8516/2026",
     "publicadoEn": "2026-12-03T12:11:47.399Z",
-    "actualizadoEn": "2026-12-04T18:38:01.531Z"
-  },
-  {
-    "id": "2026-12-04-paritarias-acuerdo-aeda-paritarias-20262027-e19dcb",
-    "slug": "paritarias-acuerdo-aeda-paritarias-20262027",
-    "organismo": "CDA",
-    "fecha": "2026-12-01",
-    "impacto": "bajo",
-    "categoria": "importacion",
-    "tags": [],
-    "titulo": "Paritarias: Acuerdo AEDA - Paritarias 2026/2027",
-    "resumen": "El Centro Despachantes de Aduana (CDA) les informa a sus asociados que se celebró un acuerdo de partes referido a paritarias 2026/2027 con ...",
-    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42893"
-    },
-    "publicadoEn": "2026-12-02T07:29:42.924Z",
-    "actualizadoEn": "2026-12-04T18:38:01.531Z"
-  },
-  {
-    "id": "2026-12-04-instalacion-de-nuevas-terminales-de-consulta-y-gestion-en-el-cda-715f60",
-    "slug": "instalacion-de-nuevas-terminales-de-consulta-y-gestion-en-el-cda",
-    "organismo": "Aduana",
-    "fecha": "2026-12-01",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "CDA",
-      "gestión operativa",
-      "infraestructura",
-      "servicios",
-      "SIM"
-    ],
-    "titulo": "Instalación de nuevas terminales de consulta y gestión en el CDA",
-    "resumen": "El Centro Despachantes de Aduana incorporó nuevas cabinas con equipos informáticos para uso de sus asociados en sus instalaciones.",
-    "queSignifica": "Se trata de una mejora en la infraestructura operativa para el despachante; se sugiere verificar la disponibilidad y los turnos de uso en caso de requerir acceso a los sistemas desde dichas terminales.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42866"
-    },
-    "publicadoEn": "2026-11-18T18:32:32.493Z",
-    "actualizadoEn": "2026-12-04T18:38:01.531Z"
-  },
-  {
-    "id": "2026-12-04-informe-de-crecimiento-del-7-en-exportaciones-de-citricos-campana-2025-c387be",
-    "slug": "informe-de-crecimiento-del-7-en-exportaciones-de-citricos-campana-2025",
-    "organismo": "SENASA",
-    "fecha": "2026-12-01",
-    "impacto": "bajo",
-    "categoria": "exportacion",
-    "tags": [
-      "cítricos",
-      "fitosanitario",
-      "SENASA",
-      "Corenea",
-      "Corenoa"
-    ],
-    "titulo": "Informe de crecimiento del 7% en exportaciones de cítricos (Campaña 2025)",
-    "resumen": "El SENASA presentó un informe técnico detallando un incremento del 7% en el volumen exportado de cítricos durante la campaña 2025. Los datos fueron consolidados en encuentros de los comités fitosanitarios regionales del Noreste y Noroeste.",
-    "queSignifica": "Esta información es de carácter estadístico y no altera procedimientos aduaneros vigentes. Se recomienda a los exportadores verificar la actualización de protocolos fitosanitarios específicos para sus mercados de destino.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/la-exportacion-de-citricos-argentinos-aumento-un-7-respecto-de-la-campana-2025"
-    },
-    "publicadoEn": "2026-12-02T07:31:02.043Z",
     "actualizadoEn": "2026-12-04T18:38:01.531Z"
   }
 ]
