@@ -1,31 +1,126 @@
 [
   {
-    "id": "2026-12-16-actualizacion-del-tipo-de-cambio-oficial-del-bcra-al-16-12-2026-ce0f7d",
-    "slug": "actualizacion-del-tipo-de-cambio-oficial-del-bcra-al-16-12-2026",
+    "id": "2026-12-17-actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc-bbba67",
+    "slug": "actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc",
     "organismo": "BCRA",
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
       "MULC",
-      "tipo de cambio",
-      "divisas",
+      "Tipo de Cambio",
       "BCRA",
-      "cotización"
+      "Finanzas",
+      "Comercio Exterior"
     ],
-    "titulo": "Actualización del tipo de cambio oficial del BCRA al 16-12-2026",
-    "resumen": "Se publica la cotización oficial de referencia del dólar estadounidense en el Mercado Único y Libre de Cambios para la fecha indicada. El valor informado es de 1031.64 pesos por unidad.",
-    "queSignifica": "Utilice esta referencia para el cálculo de costos operativos, liquidaciones de divisas o presupuestos de comercio exterior. Se sugiere validar que este valor sea el aplicable según la normativa cambiaria vigente para su operación específica.",
+    "titulo": "Actualización de la cotización oficial del dólar en el MULC",
+    "resumen": "Se informa el valor de referencia del tipo de cambio oficial publicado por el BCRA para la fecha indicada. Este dato es utilizado para la valoración contable y fiscal de las operaciones de comercio exterior.",
+    "queSignifica": "Verifique este valor al realizar sus cálculos de costos, liquidaciones de divisas o presentación de DJAI/SIRA si corresponde. Se recomienda validar la cotización vigente al momento del registro de la operación en el sistema informático.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
   },
   {
-    "id": "2026-12-16-vinculacion-obligatoria-de-facturas-electronicas-con-permisos-de-embarque-63c4e2",
-    "slug": "vinculacion-obligatoria-de-facturas-electronicas-con-permisos-de-embarque",
+    "id": "2026-12-17-actualizacion-de-normas-sobre-acceso-al-mercado-de-cambios-para-operaciones-de-c-eca9f3",
+    "slug": "actualizacion-de-normas-sobre-acceso-al-mercado-de-cambios-para-operaciones-de-c",
+    "organismo": "BCRA",
+    "fecha": "2026-12-17",
+    "impacto": "alto",
+    "categoria": "normativa",
+    "tags": [
+      "BCRA",
+      "MULC",
+      "Acceso al Mercado de Cambios",
+      "Pago de Importaciones",
+      "Normativa Cambiaria"
+    ],
+    "titulo": "Actualización de normas sobre acceso al mercado de cambios para operaciones de comercio exterior",
+    "resumen": "La comunicación establece nuevas pautas y requisitos para el acceso al Mercado Único y Libre de Cambios (MULC) para operaciones de comercio exterior. Define condiciones específicas para la liquidación de divisas y el cumplimiento de plazos para el pago de importaciones.",
+    "queSignifica": "Debe verificar si su operatoria actual queda alcanzada por los nuevos plazos o requisitos documentales exigidos para el acceso a divisas. Se sugiere consultar con su entidad bancaria para validar la conformidad de sus operaciones pendientes de pago.",
+    "fuente": {
+      "nombre": "Boletín Oficial de la República Argentina",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351978/20261217"
+    },
+    "normativaRef": "Comunicación \"A\" 8522/2026",
+    "publicadoEn": "2026-12-17T16:11:59.965Z",
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
+  },
+  {
+    "id": "2026-12-17-convocatoria-a-misa-en-memoria-de-gustavo-daniel-lopez-017822",
+    "slug": "convocatoria-a-misa-en-memoria-de-gustavo-daniel-lopez",
+    "organismo": "Aduana",
+    "fecha": "2026-12-17",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "institucional",
+      "gremial",
+      "cda"
+    ],
+    "titulo": "Convocatoria a misa en memoria de Gustavo Daniel López",
+    "resumen": "El Centro Despachantes de Aduana convoca a sus asociados a una misa en memoria de un ex presidente de la institución.",
+    "queSignifica": "Se trata de un comunicado de carácter institucional sin impacto operativo ni técnico para la gestión de operaciones de comercio exterior.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42896"
+    },
+    "publicadoEn": "2026-12-03T12:12:02.756Z",
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
+  },
+  {
+    "id": "2026-12-17-prohibicion-de-comercializacion-y-uso-de-productos-cosmeticos-marcas-anza-y-azba-0a09b0",
+    "slug": "prohibicion-de-comercializacion-y-uso-de-productos-cosmeticos-marcas-anza-y-azba",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-17",
+    "impacto": "alto",
+    "categoria": "importacion",
+    "tags": [
+      "ANMAT",
+      "productos cosméticos",
+      "prohibición",
+      "comercialización",
+      "seguridad sanitaria"
+    ],
+    "titulo": "Prohibición de comercialización y uso de productos cosméticos marcas ANZA y AZBA",
+    "resumen": "La ANMAT prohibió la comercialización, distribución y uso de todos los productos cosméticos rotulados bajo las marcas ANZA y AZBA por carecer de registros sanitarios. La medida se fundamenta en la falta de garantía de seguridad y eficacia de dichos artículos para la salud pública.",
+    "queSignifica": "El importador debe verificar si posee stock o embarques en curso de estas marcas y suspender su comercialización inmediata. Se recomienda auditar el inventario y consultar con el departamento de Asuntos Regulatorios para asegurar el cumplimiento ante posibles inspecciones o bloqueos en aduana.",
+    "fuente": {
+      "nombre": "ANMAT – Alertas",
+      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-cosmeticos-de-las-marcas-anza-y-azba"
+    },
+    "publicadoEn": "2026-12-17T16:13:11.738Z",
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
+  },
+  {
+    "id": "2026-12-17-anmat-prohibe-la-comercializacion-y-uso-del-destapacanerias-econor-520ae3",
+    "slug": "anmat-prohibe-la-comercializacion-y-uso-del-destapacanerias-econor",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-17",
+    "impacto": "alto",
+    "categoria": "importacion",
+    "tags": [
+      "ANMAT",
+      "prohibición",
+      "seguridad de producto",
+      "trámites aduaneros",
+      "comercialización"
+    ],
+    "titulo": "ANMAT prohíbe la comercialización y uso del destapacañerías ECONOR",
+    "resumen": "La normativa establece la prohibición del uso, distribución y comercialización del producto destapacañerías marca ECONOR en todo el territorio nacional. La medida se fundamenta en la falta de registro sanitario ante las autoridades correspondientes.",
+    "queSignifica": "Los importadores y operadores deben revisar sus stocks actuales para verificar si poseen mercadería de esta marca y, en tal caso, abstenerse de ingresarla a plaza o comercializarla. Se recomienda consultar el listado de productos prohibidos en el sistema de gestión aduanera para prevenir bloqueos en futuras declaraciones.",
+    "fuente": {
+      "nombre": "ANMAT – Alertas",
+      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-el-destapa-canerias-de-la-marca-econor"
+    },
+    "publicadoEn": "2026-12-17T16:13:17.855Z",
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
+  },
+  {
+    "id": "2026-12-17-implementacion-de-vinculacion-obligatoria-entre-facturas-electronicas-y-permisos-adfa30",
+    "slug": "implementacion-de-vinculacion-obligatoria-entre-facturas-electronicas-y-permisos",
     "organismo": "Aduana",
     "fecha": "2026-12-16",
     "impacto": "medio",
@@ -33,46 +128,46 @@
     "tags": [
       "SICNEA",
       "Factura Electrónica",
-      "Permiso de Embarque",
-      "ARCA",
-      "Control Aduanero"
+      "SIM",
+      "Procedimiento Aduanero",
+      "AFIP"
     ],
-    "titulo": "Vinculación obligatoria de facturas electrónicas con permisos de embarque",
-    "resumen": "Se establece la obligatoriedad de vincular los comprobantes electrónicos de venta con sus respectivos permisos de embarque a través del sistema SICNEA.",
-    "queSignifica": "Debe revisar la correcta asociación de sus facturas electrónicas en el sistema para evitar inconsistencias documentales. Se recomienda verificar con su despachante que los procesos de vinculación estén alineados con los nuevos requerimientos informáticos de ARCA.",
+    "titulo": "Implementación de vinculación obligatoria entre facturas electrónicas y permisos aduaneros",
+    "resumen": "Se establece un nuevo procedimiento para vincular las facturas electrónicas directamente con los permisos de embarque o destinaciones de importación mediante el sistema SICNEA.",
+    "queSignifica": "Debe revisar la correcta asociación de los comprobantes electrónicos en sus operaciones para evitar inconsistencias sistémicas. Se recomienda verificar con su despachante que el flujo de vinculación cumpla con los nuevos requisitos informáticos para asegurar la continuidad del despacho.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42917"
     },
     "publicadoEn": "2026-12-16T19:45:39.687Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
   },
   {
-    "id": "2026-12-16-actualizacion-de-infraestructura-y-cabinas-de-atencion-en-el-cda-f1993c",
-    "slug": "actualizacion-de-infraestructura-y-cabinas-de-atencion-en-el-cda",
+    "id": "2026-12-17-disponibilidad-de-nuevas-cabinas-publicas-para-despachantes-en-el-cda-fa57fb",
+    "slug": "disponibilidad-de-nuevas-cabinas-publicas-para-despachantes-en-el-cda",
     "organismo": "Aduana",
     "fecha": "2026-12-16",
     "impacto": "bajo",
     "categoria": "logistica",
     "tags": [
       "CDA",
-      "gestión operativa",
+      "servicios",
       "infraestructura",
-      "despachante de aduanas",
-      "servicios"
+      "despachante",
+      "operativa"
     ],
-    "titulo": "Actualización de infraestructura y cabinas de atención en el CDA",
-    "resumen": "El CDA informa sobre la renovación y disponibilidad de máquinas de autogestión y cabinas para uso de sus asociados en sus instalaciones.",
-    "queSignifica": "Se trata de una novedad institucional de carácter administrativo. Se sugiere verificar la disponibilidad de estos recursos si requiere realizar gestiones presenciales o soporte técnico en la sede del Centro.",
+    "titulo": "Disponibilidad de nuevas cabinas públicas para despachantes en el CDA",
+    "resumen": "El CDA informó la instalación de nuevas cabinas equipadas para facilitar la gestión operativa de sus asociados en sede.",
+    "queSignifica": "Se recomienda a los profesionales verificar la disponibilidad y los turnos de estas cabinas si requieren soporte técnico o acceso a sistemas en las oficinas del Centro.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42866"
     },
     "publicadoEn": "2026-12-16T19:45:48.121Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
   },
   {
-    "id": "2026-12-16-beneficios-por-pago-anticipado-de-la-cuota-social-del-cda-c0c60f",
+    "id": "2026-12-17-beneficios-por-pago-anticipado-de-la-cuota-social-del-cda-c733f7",
     "slug": "beneficios-por-pago-anticipado-de-la-cuota-social-del-cda",
     "organismo": "Aduana",
     "fecha": "2026-12-16",
@@ -80,22 +175,23 @@
     "categoria": "normativa",
     "tags": [
       "CDA",
+      "asociados",
       "cuota social",
       "gestión administrativa",
-      "despachante de aduana"
+      "despachante"
     ],
     "titulo": "Beneficios por pago anticipado de la cuota social del CDA",
-    "resumen": "El CDA ofrece descuentos a sus asociados que opten por el pago anual o semestral de la cuota social.",
-    "queSignifica": "El asociado debe evaluar la conveniencia financiera de realizar el pago anticipado para aprovechar el beneficio propuesto por la entidad.",
+    "resumen": "El CDA ofrece descuentos económicos a sus asociados que opten por realizar el pago anual o semestral de su cuota social.",
+    "queSignifica": "Esta medida es de carácter administrativo y no afecta la operatividad aduanera. Se sugiere revisar la comunicación oficial si desea evaluar la conveniencia financiera de esta modalidad de pago.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42908"
     },
     "publicadoEn": "2026-12-12T03:00:06.902Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
   },
   {
-    "id": "2026-12-16-cese-de-actividades-administrativas-en-el-cda-el-15-de-diciembre-8c15a2",
+    "id": "2026-12-17-cese-de-actividades-administrativas-en-el-cda-el-15-de-diciembre-30fd82",
     "slug": "cese-de-actividades-administrativas-en-el-cda-el-15-de-diciembre",
     "organismo": "Aduana",
     "fecha": "2026-12-16",
@@ -104,23 +200,47 @@
     "tags": [
       "CDA",
       "gestión administrativa",
-      "despachante de aduanas",
-      "operativa aduanera",
-      "horarios"
+      "operatividad",
+      "comercio exterior",
+      "despachante de aduana"
     ],
     "titulo": "Cese de actividades administrativas en el CDA el 15 de diciembre",
-    "resumen": "El Centro Despachantes de Aduana informa que no brindará atención al público en su sede durante la fecha indicada.",
-    "queSignifica": "Se recomienda revisar la agenda de trámites institucionales presenciales para evitar demoras y verificar si los servicios digitales del CDA mantienen su operatividad habitual durante dicho cierre.",
+    "resumen": "El Centro Despachantes de Aduana informa que su sede permanecerá cerrada durante la jornada del 15 de diciembre.",
+    "queSignifica": "Se recomienda revisar el calendario de gestiones administrativas y prever posibles demoras en trámites internos del gremio. Sugerimos adelantar cualquier consulta o trámite ante la institución con anterioridad a dicha fecha.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42899"
     },
     "publicadoEn": "2026-12-12T03:00:02.013Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
   },
   {
-    "id": "2026-12-16-prohibicion-de-comercializacion-y-uso-de-productos-cosmeticos-marca-ragnar-60257e",
-    "slug": "prohibicion-de-comercializacion-y-uso-de-productos-cosmeticos-marca-ragnar",
+    "id": "2026-12-17-controles-de-senasa-al-transporte-de-carga-agropecuaria-en-la-pampa-y-san-luis-637de3",
+    "slug": "controles-de-senasa-al-transporte-de-carga-agropecuaria-en-la-pampa-y-san-luis",
+    "organismo": "SENASA",
+    "fecha": "2026-12-16",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "senasa",
+      "transporte",
+      "agroalimentos",
+      "fiscalizacion",
+      "logistica"
+    ],
+    "titulo": "Controles de SENASA al transporte de carga agropecuaria en La Pampa y San Luis",
+    "resumen": "El SENASA intensifica operativos de control en rutas para verificar el cumplimiento de las normativas zoofitosanitarias en el transporte de mercaderías agropecuarias. Esta medida busca resguardar la sanidad animal y vegetal en el tránsito federal.",
+    "queSignifica": "Se sugiere verificar que toda la documentación de respaldo, certificados sanitarios y habilitaciones del transporte se encuentren vigentes y en regla. Asegúrese de contar con la debida trazabilidad de la carga para evitar demoras ante posibles controles aleatorios en dichas provincias.",
+    "fuente": {
+      "nombre": "SENASA Comunica",
+      "url": "https://www.argentina.gob.ar/noticias/verificacion-transporte-de-agroalimentos-vegetales-y-ganado-en-pie-en-rutas-de-la-pampa-y"
+    },
+    "publicadoEn": "2026-12-17T16:13:00.699Z",
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
+  },
+  {
+    "id": "2026-12-17-anmat-prohibe-la-comercializacion-y-uso-de-productos-cosmeticos-marca-ragnar-ecfcfd",
+    "slug": "anmat-prohibe-la-comercializacion-y-uso-de-productos-cosmeticos-marca-ragnar",
     "organismo": "ANMAT / INAL",
     "fecha": "2026-12-16",
     "impacto": "alto",
@@ -129,21 +249,21 @@
       "ANMAT",
       "prohibición",
       "cosméticos",
-      "control de mercadería",
-      "seguridad sanitaria"
+      "seguridad sanitaria",
+      "gestión SIMI/SIRA"
     ],
-    "titulo": "Prohibición de comercialización y uso de productos cosméticos marca RAGNAR",
-    "resumen": "La ANMAT prohibió la comercialización, distribución y uso de diversos productos cosméticos de la marca RAGNAR por irregularidades en su registro y habilitación. La medida alcanza a todo el territorio nacional.",
-    "queSignifica": "Si usted importa o comercializa productos de esta marca, verifique inmediatamente su inventario y cese cualquier operación de venta o despacho hasta obtener aclaraciones oficiales. Se recomienda revisar el listado completo de lotes afectados en la disposición para asegurar el cumplimiento regulatorio.",
+    "titulo": "ANMAT prohíbe la comercialización y uso de productos cosméticos marca RAGNAR",
+    "resumen": "La autoridad sanitaria dispuso la prohibición de uso, comercialización y distribución de diversos productos cosméticos de la marca RAGNAR por falta de registro y autorizaciones sanitarias. La medida se extiende a todo el territorio nacional para proteger la salud pública.",
+    "queSignifica": "Verifique si su stock o mercadería en curso de despacho incluye artículos de esta marca y consulte con el servicio jurídico o técnico para evitar multas o incautaciones. Se recomienda suspender cualquier operación comercial relacionada hasta asegurar el cumplimiento normativo vigente.",
     "fuente": {
       "nombre": "ANMAT – Alertas",
       "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-distintos-productos-cosmeticos-de-la-marca-ragnar"
     },
     "publicadoEn": "2026-12-16T19:46:39.998Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
   },
   {
-    "id": "2026-12-16-prohibicion-de-comercializacion-y-uso-de-productos-medicos-marcas-aquilo-y-game--03a046",
+    "id": "2026-12-17-prohibicion-de-comercializacion-y-uso-de-productos-medicos-marcas-aquilo-y-game--11640a",
     "slug": "prohibicion-de-comercializacion-y-uso-de-productos-medicos-marcas-aquilo-y-game-",
     "organismo": "ANMAT / INAL",
     "fecha": "2026-12-16",
@@ -153,42 +273,89 @@
       "ANMAT",
       "productos médicos",
       "prohibición",
-      "despacho",
-      "control sanitario"
+      "comercialización",
+      "despacho de aduana"
     ],
     "titulo": "Prohibición de comercialización y uso de productos médicos marcas Aquilo y Game Ready",
-    "resumen": "La ANMAT ha dispuesto la prohibición de comercialización, distribución y uso en todo el territorio nacional de los productos médicos marca Aquilo y Game Ready. La medida responde a la falta de registro sanitario y la imposibilidad de garantizar las condiciones de seguridad y eficacia de los mismos.",
-    "queSignifica": "Se recomienda a los importadores revisar sus inventarios y stock en depósito aduanero para identificar productos de estas marcas. Se aconseja suspender cualquier trámite de destinación de importación pendiente y consultar con el área de asuntos regulatorios para evaluar la situación ante el organismo.",
+    "resumen": "La ANMAT prohíbe el uso, comercialización y distribución de todos los productos médicos identificados bajo las marcas Aquilo y Game Ready. La medida responde a la falta de registros sanitarios que autoricen su ingreso y venta en el mercado argentino.",
+    "queSignifica": "El importador debe verificar preventivamente sus stocks y la base de datos de productos médicos autorizados para evitar sanciones o retenciones en Aduana. Se recomienda auditar la documentación técnica de cualquier bien de salud en tránsito para confirmar que no se trate de los artículos alcanzados por esta restricción.",
     "fuente": {
       "nombre": "ANMAT – Alertas",
       "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-medicos-de-las-marcas-aquilo-y-game-ready"
     },
     "publicadoEn": "2026-12-16T19:46:45.293Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
   },
   {
-    "id": "2026-12-16-prohibicion-de-importacion-y-comercializacion-de-peptidos-sin-registro-sanitario-cb77d7",
-    "slug": "prohibicion-de-importacion-y-comercializacion-de-peptidos-sin-registro-sanitario",
+    "id": "2026-12-17-prohibicion-de-importacion-y-venta-de-peptidos-retatrutida-y-tirzepatida-sin-aut-fbb81e",
+    "slug": "prohibicion-de-importacion-y-venta-de-peptidos-retatrutida-y-tirzepatida-sin-aut",
     "organismo": "ANMAT / INAL",
     "fecha": "2026-12-15",
     "impacto": "alto",
     "categoria": "importacion",
     "tags": [
       "ANMAT",
-      "productos médicos",
-      "trámites SIM",
-      "prohibición de importación",
-      "fiscalización"
+      "prohibición",
+      "sustancias controladas",
+      "cumplimiento sanitario",
+      "barrera técnica"
     ],
-    "titulo": "Prohibición de importación y comercialización de péptidos sin registro sanitario",
-    "resumen": "La ANMAT prohíbe el uso, comercialización y distribución de retatrutida y tirzepatida sin autorización.",
-    "queSignifica": "El importador debe verificar que cualquier producto médico cuente con su registro vigente ante ANMAT. Se recomienda auditar la posición arancelaria y el origen de las mercaderías para evitar rechazos en destinaciones.",
+    "titulo": "Prohibición de importación y venta de péptidos, retatrutida y tirzepatida sin autorización",
+    "resumen": "La ANMAT prohíbe la comercialización, distribución y uso de productos que contengan péptidos, retatrutida o tirzepatida sin el debido registro sanitario.",
+    "queSignifica": "Es necesario verificar que cualquier producto médico o principio activo bajo estas denominaciones cuente con la autorización vigente ante ANMAT. Se sugiere revisar la base de datos de registros sanitarios antes de gestionar cualquier destinación de importación para evitar bloqueos en el canal de selectividad.",
     "fuente": {
       "nombre": "ANMAT – Alertas",
       "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-identificados-como-peptidos-retatrutida-y-tirzepatida-que-no"
     },
     "publicadoEn": "2026-12-16T04:38:23.250Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
+  },
+  {
+    "id": "2026-12-17-disponibilidad-de-material-editorial-en-la-sede-del-cda-a067cc",
+    "slug": "disponibilidad-de-material-editorial-en-la-sede-del-cda",
+    "organismo": "Aduana",
+    "fecha": "2026-12-14",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "institucional",
+      "cda",
+      "publicaciones",
+      "capacitación"
+    ],
+    "titulo": "Disponibilidad de material editorial en la sede del CDA",
+    "resumen": "El Centro Despachantes de Aduana informa sobre la puesta a la venta de ejemplares institucionales en su sede central.",
+    "queSignifica": "Esta comunicación es de carácter institucional y no afecta la operatoria aduanera. Se sugiere verificar los canales oficiales del CDA si tiene interés en adquirir material bibliográfico o técnico disponible.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42882"
+    },
+    "publicadoEn": "2026-11-25T19:42:23.597Z",
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
+  },
+  {
+    "id": "2026-12-17-exportacion-exitosa-de-proteina-de-soja-a-guatemala-bajo-normas-senasa-9575ed",
+    "slug": "exportacion-exitosa-de-proteina-de-soja-a-guatemala-bajo-normas-senasa",
+    "organismo": "SENASA",
+    "fecha": "2026-12-14",
+    "impacto": "bajo",
+    "categoria": "exportacion",
+    "tags": [
+      "SENASA",
+      "Fitosanitario",
+      "Certificado de Exportación",
+      "Proteína de soja",
+      "Logística internacional"
+    ],
+    "titulo": "Exportación exitosa de proteína de soja a Guatemala bajo normas SENASA",
+    "resumen": "El SENASA certificó la exportación de 22 toneladas de proteína de soja texturizada hacia Guatemala, validando la integridad del embalaje y las condiciones del transporte.",
+    "queSignifica": "Es un reporte de caso exitoso. El exportador debe verificar siempre la vigencia de los protocolos sanitarios y los requisitos específicos del país de destino en el sistema del SENASA antes de cada embarque.",
+    "fuente": {
+      "nombre": "SENASA Comunica",
+      "url": "https://www.argentina.gob.ar/noticias/entre-rios-se-certifico-exportacion-guatemala-de-mas-de-22-toneladas-de-proteina-de-soja"
+    },
+    "publicadoEn": "2026-12-15T07:15:22.989Z",
+    "actualizadoEn": "2026-12-17T16:13:54.500Z"
   },
   {
     "id": "2026-12-16-actualizacion-de-normas-sobre-acceso-al-mercado-de-cambios-5b1718",
@@ -213,74 +380,6 @@
     },
     "normativaRef": "Comunicación \"A\" 8519/2026",
     "publicadoEn": "2026-12-12T02:59:56.810Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
-  },
-  {
-    "id": "2026-12-16-disponibilidad-de-libros-institucionales-en-la-sede-del-cda-2f07f5",
-    "slug": "disponibilidad-de-libros-institucionales-en-la-sede-del-cda",
-    "organismo": "Aduana",
-    "fecha": "2026-12-14",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "institucional",
-      "novedades gremiales"
-    ],
-    "titulo": "Disponibilidad de libros institucionales en la sede del CDA",
-    "resumen": "El Centro Despachantes de Aduana comunica la disponibilidad para la venta de ejemplares institucionales en su sede central.",
-    "queSignifica": "Esta comunicación es de carácter informativo e institucional. Se recomienda consultar los canales oficiales del CDA si desea adquirir dicho material bibliográfico.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42882"
-    },
-    "publicadoEn": "2026-11-25T19:42:23.597Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
-  },
-  {
-    "id": "2026-12-16-convocatoria-a-misa-en-memoria-del-ex-presidente-del-cda-gustavo-daniel-lopez-f0fa20",
-    "slug": "convocatoria-a-misa-en-memoria-del-ex-presidente-del-cda-gustavo-daniel-lopez",
-    "organismo": "Aduana",
-    "fecha": "2026-12-14",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "institucional",
-      "gremial",
-      "cda"
-    ],
-    "titulo": "Convocatoria a misa en memoria del ex presidente del CDA Gustavo Daniel López",
-    "resumen": "El Centro Despachantes de Aduana convoca a sus asociados a un acto religioso en memoria del ex dirigente de la institución.",
-    "queSignifica": "Esta comunicación tiene carácter estrictamente institucional y no afecta procedimientos aduaneros ni gestiones operativas de comercio exterior.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42896"
-    },
-    "publicadoEn": "2026-12-03T12:12:02.756Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
-  },
-  {
-    "id": "2026-12-16-exportacion-de-proteina-de-soja-texturizada-a-guatemala-certificada-por-senasa-835e8d",
-    "slug": "exportacion-de-proteina-de-soja-texturizada-a-guatemala-certificada-por-senasa",
-    "organismo": "SENASA",
-    "fecha": "2026-12-14",
-    "impacto": "bajo",
-    "categoria": "exportacion",
-    "tags": [
-      "SENASA",
-      "Fitocontrol",
-      "Exportación",
-      "Certificado Sanitario",
-      "Logística internacional"
-    ],
-    "titulo": "Exportación de proteína de soja texturizada a Guatemala certificada por SENASA",
-    "resumen": "SENASA validó las condiciones sanitarias, el rotulado y la estiba de un embarque de 22 toneladas de proteína de soja hacia Guatemala.",
-    "queSignifica": "Es un reporte de rutina. Se sugiere revisar que la normativa de destino no haya sufrido modificaciones técnicas y confirmar que la documentación de embarque coincida estrictamente con los requisitos del certificado fitosanitario emitido.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/entre-rios-se-certifico-exportacion-guatemala-de-mas-de-22-toneladas-de-proteina-de-soja"
-    },
-    "publicadoEn": "2026-12-15T07:15:22.989Z",
     "actualizadoEn": "2026-12-16T19:47:11.985Z"
   },
   {
@@ -780,55 +879,5 @@
     },
     "publicadoEn": "2026-12-03T12:13:05.984Z",
     "actualizadoEn": "2026-12-03T12:13:10.374Z"
-  },
-  {
-    "id": "2026-12-04-actualizacion-de-las-normas-cambiarias-para-el-acceso-al-mercado-de-cambios-dc631d",
-    "slug": "actualizacion-de-las-normas-cambiarias-para-el-acceso-al-mercado-de-cambios",
-    "organismo": "BCRA",
-    "fecha": "2026-12-02",
-    "impacto": "alto",
-    "categoria": "normativa",
-    "tags": [
-      "MULC",
-      "Acceso al Mercado de Cambios",
-      "BCRA",
-      "Regimen Cambiario",
-      "Comunicacion A 8515"
-    ],
-    "titulo": "Actualización de las normas cambiarias para el acceso al Mercado de Cambios",
-    "resumen": "La Comunicación A 8515 establece modificaciones operativas y regulatorias sobre el acceso al mercado de cambios para operaciones de comercio exterior. Define nuevos requisitos y plazos aplicables a la liquidación y pago de operaciones cursadas a través del MULC.",
-    "queSignifica": "Debe revisar inmediatamente si los plazos y condiciones de sus operaciones vigentes se ven afectados por estas nuevas exigencias cambiarias. Se recomienda validar con su entidad financiera la documentación respaldatoria necesaria antes de cursar futuros pagos o cobros.",
-    "fuente": {
-      "nombre": "Boletín Oficial de la República Argentina",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351254/20261202"
-    },
-    "normativaRef": "Comunicación \"A\" 8515/2026",
-    "publicadoEn": "2026-12-03T12:11:41.554Z",
-    "actualizadoEn": "2026-12-04T18:38:01.531Z"
-  },
-  {
-    "id": "2026-12-04-actualizacion-de-normativa-cambiaria-para-acceso-al-mercado-de-cambios-8eec62",
-    "slug": "actualizacion-de-normativa-cambiaria-para-acceso-al-mercado-de-cambios",
-    "organismo": "BCRA",
-    "fecha": "2026-12-02",
-    "impacto": "alto",
-    "categoria": "normativa",
-    "tags": [
-      "MULC",
-      "Acceso al Mercado de Cambios",
-      "BCRA",
-      "Pagos al exterior",
-      "Comunicación A 8516"
-    ],
-    "titulo": "Actualización de normativa cambiaria para acceso al mercado de cambios",
-    "resumen": "La Comunicación A 8516 establece nuevos lineamientos y condiciones para el acceso de los operadores al mercado libre de cambios. La norma ajusta los requisitos de cumplimiento para la liquidación y el pago de operaciones de comercio exterior.",
-    "queSignifica": "Debe verificar junto a su entidad financiera si las operaciones de pago pendientes cumplen con los nuevos requisitos documentales y plazos exigidos. Se sugiere auditar el perfil cambiario de la empresa y consultar con su oficial de cuenta antes de cursar nuevas transferencias.",
-    "fuente": {
-      "nombre": "Boletín Oficial de la República Argentina",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351255/20261202"
-    },
-    "normativaRef": "Comunicación \"A\" 8516/2026",
-    "publicadoEn": "2026-12-03T12:11:47.399Z",
-    "actualizadoEn": "2026-12-04T18:38:01.531Z"
   }
 ]
