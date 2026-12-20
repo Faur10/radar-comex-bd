@@ -1,5 +1,48 @@
 [
   {
+    "id": "2026-12-18-indec-comercio-noviembre-bd",
+    "slug": "indec-comercio-noviembre",
+    "organismo": "INDEC",
+    "fecha": "2026-12-18",
+    "impacto": "medio",
+    "categoria": "normativa",
+    "tags": [
+      "Estadísticas",
+      "INDEC"
+    ],
+    "titulo": "Noviembre: superávit comercial argentino de USD 3.259 millones",
+    "resumen": "El INDEC estimó exportaciones por USD 9.202 millones e importaciones por USD 5.943 millones. El intercambio total creció 10,3% interanual.",
+    "queSignifica": "Son cifras agregadas para seguir la evolución del comercio. No implican cambios en requisitos aduaneros ni cambiarios.",
+    "fuente": {
+      "nombre": "INDEC – Intercambio comercial argentino",
+      "url": "https://www.indec.gob.ar/ftp/ica_digital/ica_d_12_264501AB5F85/"
+    },
+    "publicadoEn": "2026-12-20T02:20:38.687Z",
+    "actualizadoEn": "2026-12-20T02:20:38.687Z"
+  },
+  {
+    "id": "2026-12-18-vietnam-nuevos-frigorificos-bd",
+    "slug": "vietnam-nuevos-frigorificos",
+    "organismo": "SENASA",
+    "fecha": "2026-12-18",
+    "impacto": "medio",
+    "categoria": "exportacion",
+    "tags": [
+      "Vietnam",
+      "Carne bovina",
+      "Carne aviar"
+    ],
+    "titulo": "Vietnam habilitó cuatro nuevas plantas frigoríficas argentinas",
+    "resumen": "La autoridad vietnamita habilitó cuatro establecimientos argentinos y autorizó productos adicionales para otras cinco plantas ya habilitadas, para exportaciones de carne aviar y bovina.",
+    "queSignifica": "Antes de cotizar un embarque, confirmá que estén habilitados el establecimiento y el producto específico. La medida no habilita a todo el sector.",
+    "fuente": {
+      "nombre": "Secretaría de Agricultura, Ganadería y Pesca",
+      "url": "https://www.argentina.gob.ar/noticias/vietnam-habilito-nuevos-frigorificos-argentinos-para-exportar-carne-aviar-y-bovina"
+    },
+    "publicadoEn": "2026-12-20T02:20:38.687Z",
+    "actualizadoEn": "2026-12-20T02:20:38.687Z"
+  },
+  {
     "id": "2026-12-18-cotizacion-oficial-del-dolar-en-el-mulc-al-17-de-diciembre-de-2026-bd6ea7",
     "slug": "cotizacion-oficial-del-dolar-en-el-mulc-al-17-de-diciembre-de-2026",
     "organismo": "BCRA",
@@ -21,56 +64,6 @@
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-18-normativa-cambiaria-del-bcra-sobre-acceso-al-mercado-de-cambios-8875b9",
-    "slug": "normativa-cambiaria-del-bcra-sobre-acceso-al-mercado-de-cambios",
-    "organismo": "BCRA",
-    "fecha": "2026-12-18",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "MULC",
-      "Acceso al Mercado de Cambios",
-      "Pagos al exterior",
-      "BCRA",
-      "Operaciones cambiarias"
-    ],
-    "titulo": "Normativa cambiaria del BCRA sobre acceso al mercado de cambios",
-    "resumen": "La Comunicación establece nuevas condiciones o precisiones para el acceso al mercado libre de cambios para pagos de obligaciones comerciales.",
-    "queSignifica": "Es necesario verificar si la normativa afecta el encuadre cambiario de sus operaciones pendientes de pago. Se recomienda consultar con su entidad bancaria o asesor financiero para determinar si su empresa debe realizar ajustes en la documentación respaldatoria o los plazos de giro.",
-    "fuente": {
-      "nombre": "Boletín Oficial de la República Argentina",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352039/20261218"
-    },
-    "normativaRef": "Comunicación \"A\" 8523/2026",
-    "publicadoEn": "2026-12-18T16:01:16.192Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-18-actualizacion-de-normas-sobre-acceso-al-mercado-de-cambios-para-operaciones-de-c-5d09e9",
-    "slug": "actualizacion-de-normas-sobre-acceso-al-mercado-de-cambios-para-operaciones-de-c",
-    "organismo": "BCRA",
-    "fecha": "2026-12-17",
-    "impacto": "alto",
-    "categoria": "normativa",
-    "tags": [
-      "MULC",
-      "BCRA",
-      "Acceso al Mercado de Cambios",
-      "Pagos al Exterior",
-      "Operaciones Cambiarias"
-    ],
-    "titulo": "Actualización de normas sobre acceso al mercado de cambios para operaciones de comercio exterior",
-    "resumen": "La normativa establece nuevas condiciones y requisitos para el acceso al Mercado Único y Libre de Cambios para el pago de operaciones comerciales. Determina criterios operativos para la liquidación de divisas y el cumplimiento de las declaraciones cambiarias vigentes.",
-    "queSignifica": "Se recomienda revisar el alcance de la norma sobre las operaciones en curso para validar si se cumplen los nuevos requisitos documentales y plazos exigidos. Es necesario coordinar con la entidad bancaria interviniente para asegurar el cumplimiento de las validaciones sistémicas antes de cursar los pagos.",
-    "fuente": {
-      "nombre": "Boletín Oficial de la República Argentina",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351978/20261217"
-    },
-    "normativaRef": "Comunicación \"A\" 8522/2026",
-    "publicadoEn": "2026-12-17T16:11:59.965Z",
     "actualizadoEn": "2026-12-18T16:03:12.521Z"
   },
   {
@@ -166,6 +159,51 @@
     },
     "publicadoEn": "2026-12-17T16:13:17.855Z",
     "actualizadoEn": "2026-12-18T16:03:12.521Z"
+  },
+  {
+    "id": "2026-12-16-torres-eolicas-china-bd",
+    "slug": "torres-eolicas-china",
+    "organismo": "Ministerio de Economía",
+    "fecha": "2026-12-16",
+    "impacto": "medio",
+    "categoria": "importacion",
+    "tags": [
+      "Antidumping",
+      "China",
+      "Torres eólicas"
+    ],
+    "titulo": "Torres eólicas de China: sigue la investigación sin medidas provisionales",
+    "resumen": "La Resolución 529/2026 continúa la investigación por presunto dumping sobre determinadas torres eólicas industriales de acero y sus partes, originarias de China. En esta etapa no aplica medidas antidumping provisionales.",
+    "queSignifica": "Si tu operación puede estar alcanzada, cotejá descripción y origen con el artículo 1 y seguí la resolución final. Esta etapa no impone un derecho provisional.",
+    "fuente": {
+      "nombre": "Ministerio de Economía – Resolución 529/2026",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/norma-433408/texto"
+    },
+    "normativaRef": "Resolución 529/2026",
+    "publicadoEn": "2026-12-20T02:20:38.687Z",
+    "actualizadoEn": "2026-12-20T02:20:38.687Z"
+  },
+  {
+    "id": "2026-12-16-record-agroindustria-bd",
+    "slug": "record-agroindustria",
+    "organismo": "Secretaría de Agricultura",
+    "fecha": "2026-12-16",
+    "impacto": "medio",
+    "categoria": "exportacion",
+    "tags": [
+      "Agroindustria",
+      "Aceites",
+      "Exportaciones"
+    ],
+    "titulo": "138 productos agroindustriales alcanzaron récords de exportación",
+    "resumen": "Agricultura informó que esos productos sumaron USD 18.802 millones entre enero y octubre de 2026. Entre ellos figuran aceite de soja, aceite y semillas de girasol y carne bovina.",
+    "queSignifica": "Es un dato para orientar el análisis comercial. El récord es en valor exportado: no implica necesariamente más volumen ni nuevas habilitaciones.",
+    "fuente": {
+      "nombre": "Secretaría de Agricultura, Ganadería y Pesca",
+      "url": "https://www.argentina.gob.ar/noticias/138-productos-agroindustriales-sumaron-usd18802-millones-en-los-primeros-10-meses-del-ano"
+    },
+    "publicadoEn": "2026-12-20T02:20:38.687Z",
+    "actualizadoEn": "2026-12-20T02:20:38.687Z"
   },
   {
     "id": "2026-12-18-implementacion-de-vinculacion-obligatoria-entre-facturas-electronicas-y-permisos-130f69",
@@ -403,31 +441,6 @@
     },
     "publicadoEn": "2026-12-15T07:15:22.989Z",
     "actualizadoEn": "2026-12-17T16:13:54.500Z"
-  },
-  {
-    "id": "2026-12-16-actualizacion-de-normas-sobre-acceso-al-mercado-de-cambios-5b1718",
-    "slug": "actualizacion-de-normas-sobre-acceso-al-mercado-de-cambios",
-    "organismo": "BCRA",
-    "fecha": "2026-12-14",
-    "impacto": "alto",
-    "categoria": "normativa",
-    "tags": [
-      "MULC",
-      "BCRA",
-      "Giros al exterior",
-      "Acceso a divisas",
-      "Comercio exterior"
-    ],
-    "titulo": "Actualización de normas sobre acceso al mercado de cambios",
-    "resumen": "La Comunicación establece nuevas condiciones y requisitos para el acceso al mercado de cambios para operaciones de comercio exterior. Define criterios específicos para la liquidación de divisas y el cumplimiento de plazos cambiarios.",
-    "queSignifica": "Debe revisar el cumplimiento de las nuevas pautas cambiarias y su impacto en las operaciones de pago o cobro en curso. Se recomienda validar con su entidad bancaria la aplicación particular de esta norma a sus operaciones pendientes.",
-    "fuente": {
-      "nombre": "Boletín Oficial de la República Argentina",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351769/20261214"
-    },
-    "normativaRef": "Comunicación \"A\" 8519/2026",
-    "publicadoEn": "2026-12-12T02:59:56.810Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
   },
   {
     "id": "2026-12-16-inmovilizacion-preventiva-de-lotes-de-medicamentos-por-presunto-desvio-de-calida-dff70a",
@@ -739,31 +752,6 @@
     },
     "normativaRef": "Resolución General 5932/2026",
     "publicadoEn": "2026-12-10T00:29:57.595Z",
-    "actualizadoEn": "2026-12-11T03:00:10.272Z"
-  },
-  {
-    "id": "2026-12-11-actualizacion-de-normas-cambiarias-para-acceso-al-mercado-de-cambios-430096",
-    "slug": "actualizacion-de-normas-cambiarias-para-acceso-al-mercado-de-cambios",
-    "organismo": "BCRA",
-    "fecha": "2026-12-09",
-    "impacto": "alto",
-    "categoria": "normativa",
-    "tags": [
-      "MULC",
-      "BCRA",
-      "Acceso al Mercado de Cambios",
-      "Pagos al exterior",
-      "Comunicación A 8517"
-    ],
-    "titulo": "Actualización de normas cambiarias para acceso al mercado de cambios",
-    "resumen": "La comunicación establece nuevas pautas operativas para el acceso al mercado libre de cambios por parte de los agentes económicos. Modifica las condiciones y requisitos vigentes para la liquidación de divisas y el acceso a los fondos para el pago de obligaciones comerciales.",
-    "queSignifica": "Debe revisar la estructura de sus operaciones pendientes y las declaraciones juradas asociadas, ya que las nuevas condiciones podrían afectar el cronograma de pagos. Se sugiere consultar con su entidad bancaria para verificar si las operaciones en curso requieren documentación complementaria para dar curso al pago.",
-    "fuente": {
-      "nombre": "Boletín Oficial de la República Argentina",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351524/20261209"
-    },
-    "normativaRef": "Comunicación \"A\" 8517/2026",
-    "publicadoEn": "2026-12-10T00:30:02.735Z",
     "actualizadoEn": "2026-12-11T03:00:10.272Z"
   },
   {
