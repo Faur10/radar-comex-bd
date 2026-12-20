@@ -8,6 +8,13 @@ import { Alerta } from './types.js';
 // siempre muestre un panorama útil y no solo "lo de hoy".
 const DIAS_RETENCION = 14;
 
+// No volver a incorporar los cuatro avisos retirados del Radar.
+function esAvisoRetirado(a: Alerta): boolean {
+  if (/^https?:\/\/(?:www\.)?boletinoficial\.gob\.ar\/detalleAviso\/primera\/(351524|351769|351978|352039)(?:[/?#]|$)/i.test(a.fuente?.url ?? '')) return true;
+  const ref = (a.normativaRef ?? '').normalize('NFD').replace(/[\u0300-\u036f"'“”]/g, '').trim();
+  return /^BCRA$/i.test(a.organismo) && /^comunicacion\s+a\s+(8517|8519|8522|8523)\s*\/\s*2026$/i.test(ref);
+}
+
 function titleHash(titulo: string): string {
   const normalized = titulo.toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 120);
   return createHash('sha256').update(normalized).digest('hex').slice(0, 16);
@@ -52,6 +59,7 @@ export function buildRollingAlertas(existing: Alerta[], incoming: Alerta[]): Ale
 
   // Primero las incoming (más recientes)
   for (const a of incoming) {
+    if (esAvisoRetirado(a)) continue;
     const keys = dedupKeys(a);
     if (keys.some(k => seen.has(k))) continue;
 
@@ -71,6 +79,6 @@ export function buildRollingAlertas(existing: Alerta[], incoming: Alerta[]): Ale
   }
 
   return out
-    .filter(a => dentroDeRetencion(a, cutoff))
+    .filter(a => !esAvisoRetirado(a) && dentroDeRetencion(a, cutoff))
     .sort((a, b) => b.fecha.localeCompare(a.fecha));
 }
