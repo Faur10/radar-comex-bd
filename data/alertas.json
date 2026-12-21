@@ -803,9 +803,9 @@
       "Crédito Fiscal",
       "ARCA"
     ],
-    "titulo": "Nuevo procedimiento para el recupero de IVA en operaciones de exportación",
-    "resumen": "La normativa establece las pautas procedimentales para solicitar el recupero del IVA facturado atribuible a operaciones de exportación. Actualiza los mecanismos de gestión ante el organismo de recaudación.",
-    "queSignifica": "Es necesario verificar los nuevos requisitos formales y plazos exigidos para la presentación de solicitudes. Se recomienda revisar el estado de los saldos de libre disponibilidad y ajustar la documentación de respaldo según la nueva resolución.",
+    "titulo": "ARCA: devoluciones de IVA de exportación podrán aplicarse a importaciones definitivas",
+    "resumen": "Desde el 11 de enero de 2027, los exportadores podrán solicitar en el Sistema Informático MALVINA (SIM) que devoluciones de IVA de exportación ya autorizadas se apliquen al IVA y a las percepciones de IVA y Ganancias de importaciones definitivas para consumo.",
+    "queSignifica": "Es una opción para usar devoluciones ya autorizadas, no un nuevo trámite para pedirlas. La aplicación está sujeta a las condiciones, los porcentajes y el procedimiento de la RG 3962 y su modificatoria.",
     "fuente": {
       "nombre": "Boletín Oficial de la República Argentina",
       "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351495/20261209"
