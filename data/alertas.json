@@ -1,5 +1,89 @@
 [
   {
+    "id": "2026-12-21-actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra-f509df",
+    "slug": "actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra",
+    "organismo": "BCRA",
+    "fecha": "2026-12-21",
+    "impacto": "medio",
+    "categoria": "normativa",
+    "tags": [
+      "MULC",
+      "tipo de cambio",
+      "divisas",
+      "BCRA",
+      "comex"
+    ],
+    "titulo": "Actualización del tipo de cambio oficial de referencia del BCRA",
+    "resumen": "El BCRA establece el valor del tipo de cambio oficial para el mercado único y libre de cambios (MULC) al 21 de diciembre de 2026 en 1056.57 pesos por dólar.",
+    "queSignifica": "Debe verificar este valor para la liquidación de operaciones cambiarias y el costeo de sus despachos. Se sugiere revisar que este tipo de cambio sea el aplicado en su última liquidación bancaria para evitar inconsistencias.",
+    "fuente": {
+      "nombre": "BCRA – Estadísticas Cambiarias",
+      "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
+    },
+    "publicadoEn": "2026-06-28T15:11:17.497Z",
+    "actualizadoEn": "2026-12-21T19:39:08.416Z"
+  },
+  {
+    "id": "2026-12-21-cese-de-actividades-fiestas-2026-6cd966",
+    "slug": "cese-de-actividades-fiestas-2026",
+    "organismo": "CDA",
+    "fecha": "2026-12-18",
+    "impacto": "bajo",
+    "categoria": "importacion",
+    "tags": [],
+    "titulo": "Cese de actividades - Fiestas 2026",
+    "resumen": "Con motivo de las celebraciones de Navidad y Año Nuevo, el Centro Despachantes de Aduana (CDA) informa a sus asociados que los días 24, 25...",
+    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42919"
+    },
+    "publicadoEn": "2026-12-21T19:38:37.312Z",
+    "actualizadoEn": "2026-12-21T19:39:08.416Z"
+  },
+  {
+    "id": "2026-12-21-cronograma-operativo-de-terminales-portuarias-para-las-fiestas-de-fin-de-ano-202-369349",
+    "slug": "cronograma-operativo-de-terminales-portuarias-para-las-fiestas-de-fin-de-ano-202",
+    "organismo": "Aduana",
+    "fecha": "2026-12-18",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "terminales portuarias",
+      "operativa aduanera",
+      "logística",
+      "cronogramas",
+      "puertos"
+    ],
+    "titulo": "Cronograma operativo de terminales portuarias para las fiestas de fin de año 2026",
+    "resumen": "La normativa detalla los horarios y guardias disponibles en las distintas terminales portuarias durante los feriados. Es un comunicado informativo sobre la disponibilidad de los servicios en las fechas festivas.",
+    "queSignifica": "Se recomienda consultar el cronograma específico de la terminal donde opere para anticipar retiros o embarques. Es prudente verificar con el depósito fiscal o la terminal cualquier restricción de movimiento para evitar demoras operativas.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42913"
+    },
+    "publicadoEn": "2026-12-21T19:38:49.336Z",
+    "actualizadoEn": "2026-12-21T19:39:08.416Z"
+  },
+  {
+    "id": "2026-12-21-indec-intercambio-comercial-argentino-noviembre-2026-8cc1c6",
+    "slug": "indec-intercambio-comercial-argentino-noviembre-2026",
+    "organismo": "CDA",
+    "fecha": "2026-12-18",
+    "impacto": "bajo",
+    "categoria": "importacion",
+    "tags": [],
+    "titulo": "INDEC - Intercambio Comercial Argentino noviembre 2026",
+    "resumen": "El Centro Despachantes de Aduana les acerca a sus asociados los informes técnicos sobre el Índice de precios y cantidades del comercio ext...",
+    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42920"
+    },
+    "publicadoEn": "2026-12-21T19:38:56.379Z",
+    "actualizadoEn": "2026-12-21T19:39:08.416Z"
+  },
+  {
     "id": "2026-12-18-indec-comercio-noviembre-bd",
     "slug": "indec-comercio-noviembre",
     "organismo": "INDEC",
@@ -41,30 +125,6 @@
     },
     "publicadoEn": "2026-12-20T02:20:38.687Z",
     "actualizadoEn": "2026-12-20T02:20:38.687Z"
-  },
-  {
-    "id": "2026-12-18-cotizacion-oficial-del-dolar-en-el-mulc-al-17-de-diciembre-de-2026-bd6ea7",
-    "slug": "cotizacion-oficial-del-dolar-en-el-mulc-al-17-de-diciembre-de-2026",
-    "organismo": "BCRA",
-    "fecha": "2026-12-18",
-    "impacto": "medio",
-    "categoria": "normativa",
-    "tags": [
-      "MULC",
-      "tipo de cambio",
-      "divisas",
-      "operaciones cambiarias",
-      "BCRA"
-    ],
-    "titulo": "Cotización oficial del dólar en el MULC al 17 de diciembre de 2026",
-    "resumen": "Se informa el valor oficial de referencia para el dólar estadounidense en el Mercado Único y Libre de Cambios para la fecha indicada. Este valor es utilizado como base para la liquidación de divisas y pagos de operaciones de comercio exterior.",
-    "queSignifica": "Verifique este valor para la correcta valuación de costos de sus operaciones de importación o exportación pendientes. Se sugiere consultar con su entidad bancaria para confirmar la cotización específica aplicada a su transacción antes de realizar cualquier liquidación o pago.",
-    "fuente": {
-      "nombre": "BCRA – Estadísticas Cambiarias",
-      "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
-    },
-    "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
   },
   {
     "id": "2026-12-18-aviso-de-misa-en-memoria-del-past-president-gustavo-daniel-lopez-d19722",
@@ -753,29 +813,5 @@
     "normativaRef": "Resolución General 5932/2026",
     "publicadoEn": "2026-12-10T00:29:57.595Z",
     "actualizadoEn": "2026-12-11T03:00:10.272Z"
-  },
-  {
-    "id": "2026-12-07-alerta-de-anmat-sobre-deteccion-de-unidades-falsificadas-del-producto-botox-26aab1",
-    "slug": "alerta-de-anmat-sobre-deteccion-de-unidades-falsificadas-del-producto-botox",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-04",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "productos médicos",
-      "falsificación",
-      "control de calidad",
-      "seguridad aduanera"
-    ],
-    "titulo": "Alerta de ANMAT sobre detección de unidades falsificadas del producto BOTOX",
-    "resumen": "La ANMAT ha emitido una alerta oficial debido a la circulación de unidades falsificadas del producto BOTOX (Toxina Botulínica tipo A). Se advierte que estos productos carecen de garantías de seguridad, eficacia y calidad.",
-    "queSignifica": "Se recomienda a los importadores y agentes de carga extremar la verificación de la trazabilidad y legitimidad de los lotes de productos médicos. Sugerimos validar la documentación de origen con los distribuidores oficiales antes de cualquier trámite de nacionalización.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/anmat-advierte-nuevamente-sobre-botoxr-falsificado"
-    },
-    "publicadoEn": "2026-12-07T23:30:17.890Z",
-    "actualizadoEn": "2026-12-07T23:30:25.254Z"
   }
 ]
