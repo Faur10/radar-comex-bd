@@ -1,9 +1,9 @@
 [
   {
-    "id": "2026-12-21-actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra-f509df",
-    "slug": "actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra",
+    "id": "2026-12-22-actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc-63d0b1",
+    "slug": "actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc",
     "organismo": "BCRA",
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-22",
     "impacto": "medio",
     "categoria": "normativa",
     "tags": [
@@ -11,17 +11,41 @@
       "tipo de cambio",
       "divisas",
       "BCRA",
-      "comex"
+      "operaciones cambiarias"
     ],
-    "titulo": "Actualización del tipo de cambio oficial de referencia del BCRA",
-    "resumen": "El BCRA establece el valor del tipo de cambio oficial para el mercado único y libre de cambios (MULC) al 21 de diciembre de 2026 en 1056.57 pesos por dólar.",
-    "queSignifica": "Debe verificar este valor para la liquidación de operaciones cambiarias y el costeo de sus despachos. Se sugiere revisar que este tipo de cambio sea el aplicado en su última liquidación bancaria para evitar inconsistencias.",
+    "titulo": "Actualización de la cotización oficial del dólar en el MULC",
+    "resumen": "Se establece el tipo de cambio oficial del BCRA para operaciones en el Mercado Único y Libre de Cambios (MULC) vigente al 21 de diciembre de 2026.",
+    "queSignifica": "Debe verificar este valor al momento de realizar la liquidación de divisas de exportación o el pago de importaciones. Se recomienda revisar que su sistema de gestión contable refleje esta cotización para evitar diferencias en los cierres cambiarios.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-21T19:39:08.416Z"
+    "actualizadoEn": "2026-12-22T17:21:00.967Z"
+  },
+  {
+    "id": "2026-12-22-actualizacion-de-infraestructura-y-equipos-de-consulta-en-el-centro-despachantes-af6ee4",
+    "slug": "actualizacion-de-infraestructura-y-equipos-de-consulta-en-el-centro-despachantes",
+    "organismo": "Aduana",
+    "fecha": "2026-12-22",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "CDA",
+      "infraestructura",
+      "despachante",
+      "logística operativa",
+      "servicios"
+    ],
+    "titulo": "Actualización de infraestructura y equipos de consulta en el Centro Despachantes de Aduana",
+    "resumen": "El CDA informó la renovación y ampliación de las cabinas públicas disponibles en sus instalaciones para uso de sus asociados.",
+    "queSignifica": "Es una mejora en la infraestructura física de la institución; se sugiere a los asociados verificar la disponibilidad de los equipos si requieren realizar trámites o consultas presenciales en la sede.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42866"
+    },
+    "publicadoEn": "2026-12-16T19:45:48.121Z",
+    "actualizadoEn": "2026-12-22T17:21:00.967Z"
   },
   {
     "id": "2026-12-21-cese-de-actividades-fiestas-2026-6cd966",
@@ -287,30 +311,6 @@
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42917"
     },
     "publicadoEn": "2026-12-16T19:45:39.687Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-18-ampliacion-de-servicios-nuevas-cabinas-publicas-en-el-centro-despachantes-de-adu-a7f5e0",
-    "slug": "ampliacion-de-servicios-nuevas-cabinas-publicas-en-el-centro-despachantes-de-adu",
-    "organismo": "Aduana",
-    "fecha": "2026-12-16",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "CDA",
-      "gestión operativa",
-      "infraestructura",
-      "servicios",
-      "asistentes"
-    ],
-    "titulo": "Ampliación de servicios: nuevas cabinas públicas en el Centro Despachantes de Aduana",
-    "resumen": "El CDA ha instalado nuevas cabinas públicas en sus oficinas para facilitar las gestiones operativas de sus asociados. Se trata de una mejora en la infraestructura física disponible para los profesionales del sector.",
-    "queSignifica": "Los despachantes pueden considerar el uso de este espacio físico para realizar gestiones en caso de encontrarse en las inmediaciones del CDA. Se recomienda verificar los horarios de atención y disponibilidad de los equipos antes de planificar su utilización.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42866"
-    },
-    "publicadoEn": "2026-12-16T19:45:48.121Z",
     "actualizadoEn": "2026-12-18T16:03:12.521Z"
   },
   {
