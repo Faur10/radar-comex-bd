@@ -1,27 +1,51 @@
 [
   {
-    "id": "2026-12-24-actualizacion-del-tipo-de-cambio-oficial-mulc-al-24-de-diciembre-de-2026-c496ed",
-    "slug": "actualizacion-del-tipo-de-cambio-oficial-mulc-al-24-de-diciembre-de-2026",
+    "id": "2026-12-25-actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc-al-24-de-diciembre-d-f3faf0",
+    "slug": "actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc-al-24-de-diciembre-d",
     "organismo": "BCRA",
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-25",
     "impacto": "medio",
     "categoria": "normativa",
     "tags": [
       "MULC",
       "tipo de cambio",
       "divisas",
-      "BCRA",
-      "operaciones cambiarias"
+      "pagos al exterior",
+      "cobros de exportaciones"
     ],
-    "titulo": "Actualización del tipo de cambio oficial (MULC) al 24 de diciembre de 2026",
-    "resumen": "El BCRA ha fijado el tipo de cambio de referencia para el Mercado Único y Libre de Cambios en 1065.04 pesos por dólar estadounidense. Este valor rige para las liquidaciones y pagos de operaciones de comercio exterior en dicha fecha.",
-    "queSignifica": "Verifique este valor al momento de realizar sus liquidaciones de divisas o giros al exterior para asegurar la correcta valuación de sus operaciones. Se sugiere consultar con su entidad bancaria para confirmar la aplicación de este tipo de cambio en su operatoria específica.",
+    "titulo": "Actualización de la cotización oficial del dólar en el MULC al 24 de diciembre de 2026",
+    "resumen": "Se establece el tipo de cambio oficial de referencia para las operaciones cursadas a través del Mercado Único y Libre de Cambios. Este valor rige para la liquidación de divisas y el acceso al mercado de cambios.",
+    "queSignifica": "Debe verificar este valor para realizar las proyecciones de costos de sus operaciones, el cálculo de derechos y la liquidación de sus divisas. Sugiero revisar que el sistema de gestión contable se encuentre actualizado con esta cotización para evitar errores en las declaraciones cambiarias.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-24T17:03:25.730Z"
+    "actualizadoEn": "2026-12-25T17:04:16.985Z"
+  },
+  {
+    "id": "2026-12-25-continuidad-operativa-de-servicios-senasa-durante-las-fiestas-c3c7ac",
+    "slug": "continuidad-operativa-de-servicios-senasa-durante-las-fiestas",
+    "organismo": "SENASA",
+    "fecha": "2026-12-23",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "SENASA",
+      "controles sanitarios",
+      "operativa aduanera",
+      "servicios esenciales",
+      "logística"
+    ],
+    "titulo": "Continuidad operativa de servicios SENASA durante las fiestas",
+    "resumen": "El SENASA garantiza la operatividad de sus servicios esenciales durante los días festivos de fin de año.",
+    "queSignifica": "Se recomienda consultar los cronogramas de atención en las oficinas locales para coordinar inspecciones y la emisión de certificados sanitarios, evitando demoras en el despacho.",
+    "fuente": {
+      "nombre": "SENASA Comunica",
+      "url": "https://www.argentina.gob.ar/noticias/funcionamiento-de-los-servicios-y-controles-sanitarios-durante-las-fiestas-de-fin-de-ano"
+    },
+    "publicadoEn": "2026-12-24T17:03:15.682Z",
+    "actualizadoEn": "2026-12-25T17:04:16.985Z"
   },
   {
     "id": "2026-12-24-exolgan-modificaciones-en-la-identificacion-de-patentes-pa-65d4ba",
@@ -42,28 +66,24 @@
     "actualizadoEn": "2026-12-24T17:03:25.730Z"
   },
   {
-    "id": "2026-12-24-continuidad-de-los-servicios-operativos-del-senasa-en-las-fiestas-de-fin-de-ano-d088d7",
-    "slug": "continuidad-de-los-servicios-operativos-del-senasa-en-las-fiestas-de-fin-de-ano",
+    "id": "2026-12-25-inicio-de-vacaciones-impulso-a-la-integracion-en-la-frontera-gualeguaychu-fray-b-0caded",
+    "slug": "inicio-de-vacaciones-impulso-a-la-integracion-en-la-frontera-gualeguaychu-fray-b",
     "organismo": "SENASA",
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-22",
     "impacto": "bajo",
     "categoria": "logistica",
     "tags": [
-      "SENASA",
-      "controles sanitarios",
-      "operativa aduanera",
-      "comercio exterior",
-      "servicios esenciales"
+      "SENASA"
     ],
-    "titulo": "Continuidad de los servicios operativos del SENASA en las fiestas de fin de año",
-    "resumen": "El SENASA garantiza la operatividad de sus servicios esenciales durante las próximas festividades para mantener los controles zoofitosanitarios vigentes. No se establecen cambios en los procedimientos de fiscalización ni en las normativas vigentes.",
-    "queSignifica": "Se recomienda consultar con su agente de SENASA o terminal de carga para confirmar la disponibilidad de turnos de inspección durante días feriados. Es prudente anticipar trámites para evitar posibles demoras en la emisión de certificados sanitarios.",
+    "titulo": "Inicio de vacaciones: Impulso a la integración en la frontera Gualeguaychú-Fray Bentos",
+    "resumen": "En un encuentro con Uruguay de organismos públicos, SENASA participó activamente en comisiones orientadas a agilizar el tránsito, el comercio exterior y el turismo.",
+    "queSignifica": "Consultá si esta normativa exige nuevas certificaciones, registros o modifica los plazos logísticos en la cadena de importación/exportación.",
     "fuente": {
       "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/funcionamiento-de-los-servicios-y-controles-sanitarios-durante-las-fiestas-de-fin-de-ano"
+      "url": "https://www.argentina.gob.ar/noticias/inicio-de-vacaciones-impulso-la-integracion-en-la-frontera-gualeguaychu-fray-bentos"
     },
-    "publicadoEn": "2026-12-24T17:03:15.682Z",
-    "actualizadoEn": "2026-12-24T17:03:25.730Z"
+    "publicadoEn": "2026-12-23T16:58:52.177Z",
+    "actualizadoEn": "2026-12-25T17:04:16.985Z"
   },
   {
     "id": "2026-12-24-actualizacion-de-las-cabinas-de-gestion-para-despachantes-en-el-cda-27680e",
@@ -87,30 +107,6 @@
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42866"
     },
     "publicadoEn": "2026-12-16T19:45:48.121Z",
-    "actualizadoEn": "2026-12-24T17:03:25.730Z"
-  },
-  {
-    "id": "2026-12-24-coordinacion-binacional-para-agilizar-el-transito-en-el-paso-gualeguaychu-fray-b-ed529b",
-    "slug": "coordinacion-binacional-para-agilizar-el-transito-en-el-paso-gualeguaychu-fray-b",
-    "organismo": "SENASA",
-    "fecha": "2026-12-22",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "paso fronterizo",
-      "facilitación de comercio",
-      "control sanitario",
-      "tránsito aduanero",
-      "SENASA"
-    ],
-    "titulo": "Coordinación binacional para agilizar el tránsito en el paso Gualeguaychú-Fray Bentos",
-    "resumen": "SENASA participó en mesas de trabajo con autoridades uruguayas para optimizar los procesos de control en el paso fronterizo. El objetivo es mejorar la fluidez del comercio exterior y el flujo turístico durante la temporada estival.",
-    "queSignifica": "Es una instancia informativa sin cambios operativos vigentes. Se sugiere monitorear posibles anuncios sobre nuevos procedimientos en los sistemas de carga y control sanitario del paso.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/inicio-de-vacaciones-impulso-la-integracion-en-la-frontera-gualeguaychu-fray-bentos"
-    },
-    "publicadoEn": "2026-12-23T16:58:52.177Z",
     "actualizadoEn": "2026-12-24T17:03:25.730Z"
   },
   {
@@ -638,125 +634,5 @@
     },
     "publicadoEn": "2026-12-12T03:01:23.873Z",
     "actualizadoEn": "2026-12-12T03:01:28.685Z"
-  },
-  {
-    "id": "2026-12-12-participacion-del-cda-en-el-evento-de-fin-de-ano-de-supara-d4001f",
-    "slug": "participacion-del-cda-en-el-evento-de-fin-de-ano-de-supara",
-    "organismo": "Aduana",
-    "fecha": "2026-12-10",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "institucional",
-      "gremial",
-      "comercio exterior",
-      "aduanas",
-      "relaciones institucionales"
-    ],
-    "titulo": "Participación del CDA en el evento de fin de año de SUPARA",
-    "resumen": "Nota informativa sobre la presencia institucional del CDA en los festejos organizados por SUPARA.",
-    "queSignifica": "Esta información es de carácter meramente institucional y no genera cambios en la operativa aduanera. Se recomienda continuar con las tareas de despacho habituales sin considerar esta novedad para los procesos de comercio exterior.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42909"
-    },
-    "publicadoEn": "2026-12-12T03:00:17.198Z",
-    "actualizadoEn": "2026-12-12T03:01:28.685Z"
-  },
-  {
-    "id": "2026-12-12-espacio-cultural-y-artistico-en-el-centro-despachantes-de-aduana-b0b3d1",
-    "slug": "espacio-cultural-y-artistico-en-el-centro-despachantes-de-aduana",
-    "organismo": "Aduana",
-    "fecha": "2026-12-10",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "comunidad",
-      "eventos",
-      "capacitacion",
-      "despachante",
-      "comercio exterior"
-    ],
-    "titulo": "Espacio cultural y artístico en el Centro Despachantes de Aduana",
-    "resumen": "El CDA organiza una actividad recreativa y cultural destinada a los profesionales del sector.",
-    "queSignifica": "Se trata de una invitación institucional sin implicancias operativas. Se sugiere revisar la agenda de eventos del CDA si desea participar de la actividad.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42885"
-    },
-    "publicadoEn": "2026-12-12T03:00:26.325Z",
-    "actualizadoEn": "2026-12-12T03:01:28.685Z"
-  },
-  {
-    "id": "2026-12-12-invitacion-a-mesa-de-trabajo-del-centro-despachantes-de-aduana-34b48e",
-    "slug": "invitacion-a-mesa-de-trabajo-del-centro-despachantes-de-aduana",
-    "organismo": "Aduana",
-    "fecha": "2026-12-10",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "capacitación",
-      "gestión aduanera",
-      "actualidad normativa",
-      "comercio exterior"
-    ],
-    "titulo": "Invitación a Mesa de Trabajo del Centro Despachantes de Aduana",
-    "resumen": "El CDA convoca a sus asociados a participar de un espacio de debate sobre la actualidad del sector. La actividad tiene carácter informativo y de representación gremial.",
-    "queSignifica": "Se sugiere a los asociados consultar el cronograma y temario del encuentro para evaluar si los temas a tratar son de interés particular para su gestión profesional.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42878"
-    },
-    "publicadoEn": "2026-11-24T20:28:30.182Z",
-    "actualizadoEn": "2026-12-12T03:01:28.685Z"
-  },
-  {
-    "id": "2026-12-12-anmat-prohibe-el-transito-interjurisdiccional-a-drogueria-galbro-22e54c",
-    "slug": "anmat-prohibe-el-transito-interjurisdiccional-a-drogueria-galbro",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-10",
-    "impacto": "alto",
-    "categoria": "logistica",
-    "tags": [
-      "ANMAT",
-      "productos médicos",
-      "habilitación interjurisdiccional",
-      "comercio exterior",
-      "cumplimiento"
-    ],
-    "titulo": "ANMAT prohíbe el tránsito interjurisdiccional a Droguería Galbro",
-    "resumen": "La disposición prohíbe a Droguería Galbro realizar el tránsito interjurisdiccional de productos médicos en todo el territorio nacional.",
-    "queSignifica": "Se recomienda a los importadores verificar si poseen operaciones en curso o contratos de distribución vigentes con este proveedor. Es fundamental auditar la documentación y habilitaciones de sus socios logísticos y distribuidores para evitar inconvenientes en el despacho y liberación de mercadería.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-drogueria-galbro-realizar-transito-interjurisdiccional-de-productos-medicos"
-    },
-    "publicadoEn": "2026-12-11T02:59:58.263Z",
-    "actualizadoEn": "2026-12-12T03:01:28.685Z"
-  },
-  {
-    "id": "2026-12-11-anmat-prohibe-la-comercializacion-de-quemadores-de-grasa-sin-identificacion-ofic-754b6d",
-    "slug": "anmat-prohibe-la-comercializacion-de-quemadores-de-grasa-sin-identificacion-ofic",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-10",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "prohibición",
-      "productos médicos",
-      "SIMI",
-      "cumplimiento normativo"
-    ],
-    "titulo": "ANMAT prohíbe la comercialización de quemadores de grasa sin identificación oficial",
-    "resumen": "La norma prohíbe el uso, comercialización y distribución en todo el país de productos quemadores de grasa que carecen de datos identificatorios y registros sanitarios obligatorios. Esta medida busca prevenir riesgos a la salud pública derivados de productos no autorizados.",
-    "queSignifica": "Verifique con su departamento técnico o responsable ante ANMAT que sus mercaderías cuenten con el debido registro sanitario y etiquetado. Absténgase de gestionar despachos de productos que no posean trazabilidad, ya que podrían ser objeto de interdicción en aduana.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-comercializados-como-quemadores-de-grasa-sin-datos-de"
-    },
-    "publicadoEn": "2026-12-11T02:59:50.904Z",
-    "actualizadoEn": "2026-12-11T03:00:10.272Z"
   }
 ]
