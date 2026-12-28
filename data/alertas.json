@@ -1,27 +1,124 @@
 [
   {
-    "id": "2026-12-25-actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc-al-24-de-diciembre-d-f3faf0",
-    "slug": "actualizacion-de-la-cotizacion-oficial-del-dolar-en-el-mulc-al-24-de-diciembre-d",
+    "id": "2026-12-28-actualizacion-de-la-cotizacion-del-dolar-oficial-mulc-al-28-12-2026-60c4fb",
+    "slug": "actualizacion-de-la-cotizacion-del-dolar-oficial-mulc-al-28-12-2026",
     "organismo": "BCRA",
-    "fecha": "2026-12-25",
+    "fecha": "2026-12-28",
     "impacto": "medio",
     "categoria": "normativa",
     "tags": [
       "MULC",
-      "tipo de cambio",
-      "divisas",
-      "pagos al exterior",
-      "cobros de exportaciones"
+      "Tipo de cambio",
+      "Liquidación de divisas",
+      "Pago de importaciones",
+      "Cobro de exportaciones"
     ],
-    "titulo": "Actualización de la cotización oficial del dólar en el MULC al 24 de diciembre de 2026",
-    "resumen": "Se establece el tipo de cambio oficial de referencia para las operaciones cursadas a través del Mercado Único y Libre de Cambios. Este valor rige para la liquidación de divisas y el acceso al mercado de cambios.",
-    "queSignifica": "Debe verificar este valor para realizar las proyecciones de costos de sus operaciones, el cálculo de derechos y la liquidación de sus divisas. Sugiero revisar que el sistema de gestión contable se encuentre actualizado con esta cotización para evitar errores en las declaraciones cambiarias.",
+    "titulo": "Actualización de la cotización del dólar oficial (MULC) al 28-12-2026",
+    "resumen": "El BCRA ha fijado el tipo de cambio oficial de referencia para las operaciones en el Mercado Único y Libre de Cambios para la fecha indicada.",
+    "queSignifica": "Debe verificar esta cotización para el cálculo de costos de nacionalización o liquidación de divisas de sus operaciones. Se recomienda validar la aplicación de este valor con su entidad bancaria interviniente antes de cursar cualquier transferencia.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-25T17:04:16.985Z"
+    "actualizadoEn": "2026-12-28T20:31:59.041Z"
+  },
+  {
+    "id": "2026-12-28-actualizacion-de-regimenes-de-percepcion-de-iva-y-ganancias-en-operaciones-de-im-954518",
+    "slug": "actualizacion-de-regimenes-de-percepcion-de-iva-y-ganancias-en-operaciones-de-im",
+    "organismo": "ARCA",
+    "fecha": "2026-12-28",
+    "impacto": "medio",
+    "categoria": "importacion",
+    "tags": [
+      "percepciones",
+      "IVA",
+      "Ganancias",
+      "despacho a plaza",
+      "tributos aduaneros"
+    ],
+    "titulo": "Actualización de regímenes de percepción de IVA y Ganancias en operaciones de importación",
+    "resumen": "La norma ajusta el marco normativo de las percepciones impositivas aplicables al momento de la oficialización de destinaciones de importación para consumo.",
+    "queSignifica": "El importador debe revisar los nuevos parámetros de alícuotas y exclusiones para el cálculo de los pagos a cuenta. Se sugiere verificar el impacto en el flujo financiero de la operación antes de la oficialización en el sistema Malvina.",
+    "fuente": {
+      "nombre": "Boletín Oficial de la República Argentina",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352402/20261228"
+    },
+    "normativaRef": "Resolución General 5943/2026",
+    "publicadoEn": "2026-12-28T20:31:36.272Z",
+    "actualizadoEn": "2026-12-28T20:31:59.041Z"
+  },
+  {
+    "id": "2026-12-28-actualizacion-anual-obligatoria-de-datos-y-cumplimiento-normativo-ante-anmat-32e14c",
+    "slug": "actualizacion-anual-obligatoria-de-datos-y-cumplimiento-normativo-ante-anmat",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-28",
+    "impacto": "medio",
+    "categoria": "normativa",
+    "tags": [
+      "ANMAT",
+      "Registro",
+      "Fiscalización",
+      "Comercio Exterior",
+      "Cumplimiento"
+    ],
+    "titulo": "Actualización anual obligatoria de datos y cumplimiento normativo ante ANMAT",
+    "resumen": "La norma establece un régimen de actualización anual mediante declaración jurada para que los establecimientos acrediten el cumplimiento de sus obligaciones vigentes ante ANMAT.",
+    "queSignifica": "Debe revisar el estado de sus habilitaciones y registros vigentes ante el organismo. Se sugiere auditar la documentación técnica para asegurar que la declaración jurada anual sea consistente con las normas aplicables a su actividad.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42930"
+    },
+    "publicadoEn": "2026-12-28T20:31:41.334Z",
+    "actualizadoEn": "2026-12-28T20:31:59.041Z"
+  },
+  {
+    "id": "2026-12-28-cambios-en-la-identificacion-de-patentes-para-el-ingreso-a-la-terminal-exolgan-2dc21a",
+    "slug": "cambios-en-la-identificacion-de-patentes-para-el-ingreso-a-la-terminal-exolgan",
+    "organismo": "Aduana",
+    "fecha": "2026-12-28",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "EXOLGAN",
+      "terminal portuaria",
+      "logística",
+      "patentes",
+      "gestión de carga"
+    ],
+    "titulo": "Cambios en la identificación de patentes para el ingreso a la terminal EXOLGAN",
+    "resumen": "La terminal portuaria EXOLGAN ha comunicado nuevas directrices sobre el proceso de identificación de patentes de vehículos en sus instalaciones. Esta medida busca optimizar el control de acceso y la logística interna en la terminal.",
+    "queSignifica": "Se recomienda verificar los nuevos procedimientos operativos comunicados por la terminal para evitar demoras en el ingreso de camiones. Sugerimos consultar con su operador logístico o transportista para asegurar la correcta adecuación a estos requisitos.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42925"
+    },
+    "publicadoEn": "2026-12-23T16:58:36.065Z",
+    "actualizadoEn": "2026-12-28T20:31:59.041Z"
+  },
+  {
+    "id": "2026-12-28-verificacion-de-programas-de-preembarque-de-fruta-a-eeuu-en-rio-negro-y-neuquen-630847",
+    "slug": "verificacion-de-programas-de-preembarque-de-fruta-a-eeuu-en-rio-negro-y-neuquen",
+    "organismo": "SENASA",
+    "fecha": "2026-12-28",
+    "impacto": "bajo",
+    "categoria": "exportacion",
+    "tags": [
+      "fitosanitario",
+      "preembarque",
+      "frutas",
+      "protocolo",
+      "inspeccion"
+    ],
+    "titulo": "Verificación de programas de preembarque de fruta a EE.UU. en Río Negro y Neuquén",
+    "resumen": "Autoridades de EE.UU. y SENASA supervisaron los sitios de inspección y empaque para validar los protocolos fitosanitarios vigentes para la exportación de frutas.",
+    "queSignifica": "Los exportadores del sector frutícola deben revisar que sus procesos en empaque y sitios de inspección cumplan con los estándares auditados por el APHIS-USDA. Se sugiere verificar el estado de sus registros y habilitaciones vigentes para evitar demoras en las certificaciones fitosanitarias.",
+    "fuente": {
+      "nombre": "SENASA Comunica",
+      "url": "https://www.argentina.gob.ar/noticias/autoridades-fitosanitarias-de-eeuu-verificaron-con-senasa-el-programa-de-preembarque-para"
+    },
+    "publicadoEn": "2026-12-28T20:31:53.893Z",
+    "actualizadoEn": "2026-12-28T20:31:59.041Z"
   },
   {
     "id": "2026-12-25-continuidad-operativa-de-servicios-senasa-durante-las-fiestas-c3c7ac",
@@ -46,24 +143,6 @@
     },
     "publicadoEn": "2026-12-24T17:03:15.682Z",
     "actualizadoEn": "2026-12-25T17:04:16.985Z"
-  },
-  {
-    "id": "2026-12-24-exolgan-modificaciones-en-la-identificacion-de-patentes-pa-65d4ba",
-    "slug": "exolgan-modificaciones-en-la-identificacion-de-patentes-pa",
-    "organismo": "CDA",
-    "fecha": "2026-12-23",
-    "impacto": "bajo",
-    "categoria": "importacion",
-    "tags": [],
-    "titulo": "EXOLGAN: Modificaciones en la identificación de patentes pa",
-    "resumen": "El Centro Despachantes de Aduana (CDA) informa a sus asociados que, de acuerdo con lo comunicado por la terminal portuaria EXOLGAN, a partir...",
-    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42925"
-    },
-    "publicadoEn": "2026-12-23T16:58:36.065Z",
-    "actualizadoEn": "2026-12-24T17:03:25.730Z"
   },
   {
     "id": "2026-12-25-inicio-de-vacaciones-impulso-a-la-integracion-en-la-frontera-gualeguaychu-fray-b-0caded",
@@ -611,28 +690,5 @@
     },
     "publicadoEn": "2026-12-16T19:47:06.780Z",
     "actualizadoEn": "2026-12-16T19:47:11.985Z"
-  },
-  {
-    "id": "2026-12-12-cooperacion-tecnica-internacional-entre-inti-y-latu-para-el-sector-apicola-6ffdc5",
-    "slug": "cooperacion-tecnica-internacional-entre-inti-y-latu-para-el-sector-apicola",
-    "organismo": "INTI",
-    "fecha": "2026-12-11",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "apicultura",
-      "cooperación internacional",
-      "normas técnicas",
-      "INTI"
-    ],
-    "titulo": "Cooperación técnica internacional entre INTI y LATU para el sector apícola",
-    "resumen": "Se trata de un proyecto de cooperación triangular para fortalecer el modelo apícola regional con participación de especialistas del INTI y LATU en España.",
-    "queSignifica": "Es una noticia de carácter institucional sin impacto operativo inmediato en el despacho. Se sugiere monitorear si el INTI publica futuras actualizaciones en reglamentos técnicos o exigencias para la exportación de productos apícolas.",
-    "fuente": {
-      "nombre": "INTI – Noticias",
-      "url": "https://www.argentina.gob.ar/noticias/cooperacion-internacional-para-el-fortalecimiento-del-modelo-apicola-en-la-region"
-    },
-    "publicadoEn": "2026-12-12T03:01:23.873Z",
-    "actualizadoEn": "2026-12-12T03:01:28.685Z"
   }
 ]
