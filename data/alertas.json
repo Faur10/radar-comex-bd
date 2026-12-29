@@ -1,56 +1,128 @@
 [
   {
-    "id": "2026-12-28-actualizacion-de-la-cotizacion-del-dolar-oficial-mulc-al-28-12-2026-60c4fb",
-    "slug": "actualizacion-de-la-cotizacion-del-dolar-oficial-mulc-al-28-12-2026",
+    "id": "2026-12-29-actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra-43807f",
+    "slug": "actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra",
     "organismo": "BCRA",
-    "fecha": "2026-12-28",
+    "fecha": "2026-12-29",
     "impacto": "medio",
     "categoria": "normativa",
     "tags": [
       "MULC",
-      "Tipo de cambio",
-      "Liquidación de divisas",
-      "Pago de importaciones",
-      "Cobro de exportaciones"
+      "tipo de cambio",
+      "divisas",
+      "operaciones cambiarias",
+      "BCRA"
     ],
-    "titulo": "Actualización de la cotización del dólar oficial (MULC) al 28-12-2026",
-    "resumen": "El BCRA ha fijado el tipo de cambio oficial de referencia para las operaciones en el Mercado Único y Libre de Cambios para la fecha indicada.",
-    "queSignifica": "Debe verificar esta cotización para el cálculo de costos de nacionalización o liquidación de divisas de sus operaciones. Se recomienda validar la aplicación de este valor con su entidad bancaria interviniente antes de cursar cualquier transferencia.",
+    "titulo": "Actualización del tipo de cambio oficial de referencia del BCRA",
+    "resumen": "Se establece el tipo de cambio oficial para operaciones cursadas a través del Mercado Único y Libre de Cambios (MULC) para la fecha indicada.",
+    "queSignifica": "El operador debe verificar este valor para realizar los cálculos de costos de nacionalización o liquidación de divisas. Se recomienda revisar la tabla oficial del BCRA al momento del registro de la operación para confirmar la tasa aplicable.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-28T20:31:59.041Z"
+    "actualizadoEn": "2026-12-29T17:40:10.880Z"
   },
   {
-    "id": "2026-12-28-actualizacion-de-regimenes-de-percepcion-de-iva-y-ganancias-en-operaciones-de-im-954518",
-    "slug": "actualizacion-de-regimenes-de-percepcion-de-iva-y-ganancias-en-operaciones-de-im",
+    "id": "2026-12-29-cronograma-de-operatividad-de-terminales-portuarias-para-las-fiestas-2026-d3ba01",
+    "slug": "cronograma-de-operatividad-de-terminales-portuarias-para-las-fiestas-2026",
+    "organismo": "Aduana",
+    "fecha": "2026-12-29",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "terminales portuarias",
+      "operativa aduanera",
+      "logística",
+      "cronograma",
+      "puertos"
+    ],
+    "titulo": "Cronograma de operatividad de terminales portuarias para las Fiestas 2026",
+    "resumen": "El CDA publica los horarios de atención y disponibilidad operativa de las terminales portuarias durante las fechas festivas del año 2026. La información permite coordinar los movimientos de carga y evitar demoras no programadas.",
+    "queSignifica": "Se sugiere verificar los horarios específicos de la terminal donde opera su carga para anticipar posibles demoras. Revise la disponibilidad de los servicios portuarios antes de programar cualquier retiro o ingreso de mercadería durante dichas fechas.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42913"
+    },
+    "publicadoEn": "2026-12-21T19:38:49.336Z",
+    "actualizadoEn": "2026-12-29T17:40:10.880Z"
+  },
+  {
+    "id": "2026-12-29-cese-de-actividades-del-centro-despachantes-de-aduana-por-festividades-de-fin-de-59bd06",
+    "slug": "cese-de-actividades-del-centro-despachantes-de-aduana-por-festividades-de-fin-de",
+    "organismo": "Aduana",
+    "fecha": "2026-12-29",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "cierre operativo",
+      "gestiones aduaneras",
+      "cronograma",
+      "despacho de aduana",
+      "plazos"
+    ],
+    "titulo": "Cese de actividades del Centro Despachantes de Aduana por festividades de fin de año",
+    "resumen": "El CDA informa la suspensión de actividades administrativas con motivo de las celebraciones de Navidad y Año Nuevo. Esta comunicación es de carácter institucional para la organización interna del sector.",
+    "queSignifica": "Se sugiere revisar el cronograma de atención de sus proveedores logísticos y terminales portuarias para evitar demoras en las operaciones de despacho durante el periodo mencionado. Se recomienda planificar con antelación el cierre de operaciones documentales.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42919"
+    },
+    "publicadoEn": "2026-12-21T19:38:37.312Z",
+    "actualizadoEn": "2026-12-29T17:40:10.880Z"
+  },
+  {
+    "id": "2026-12-29-beneficios-por-pago-anticipado-de-la-cuota-social-del-cda-68dcad",
+    "slug": "beneficios-por-pago-anticipado-de-la-cuota-social-del-cda",
+    "organismo": "Aduana",
+    "fecha": "2026-12-29",
+    "impacto": "bajo",
+    "categoria": "normativa",
+    "tags": [
+      "CDA",
+      "cuota social",
+      "despachante de aduana",
+      "beneficio arancelario",
+      "gestión administrativa"
+    ],
+    "titulo": "Beneficios por pago anticipado de la cuota social del CDA",
+    "resumen": "El Centro Despachantes de Aduana comunica opciones de pago anual o semestral con beneficios económicos para sus asociados.",
+    "queSignifica": "Esta medida es de carácter institucional y no afecta la operativa aduanera. Se sugiere verificar el impacto contable en caso de optar por el pago anticipado para la gestión de costos de la matrícula profesional.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42908"
+    },
+    "publicadoEn": "2026-12-12T03:00:06.902Z",
+    "actualizadoEn": "2026-12-29T17:40:10.880Z"
+  },
+  {
+    "id": "2026-12-29-actualizacion-de-percepciones-de-ganancias-e-iva-en-operaciones-de-importacion-b5f444",
+    "slug": "actualizacion-de-percepciones-de-ganancias-e-iva-en-operaciones-de-importacion",
     "organismo": "ARCA",
     "fecha": "2026-12-28",
     "impacto": "medio",
     "categoria": "importacion",
     "tags": [
       "percepciones",
+      "impuesto a las ganancias",
       "IVA",
-      "Ganancias",
-      "despacho a plaza",
-      "tributos aduaneros"
+      "despacho de importación",
+      "regimen tributario"
     ],
-    "titulo": "Actualización de regímenes de percepción de IVA y Ganancias en operaciones de importación",
-    "resumen": "La norma ajusta el marco normativo de las percepciones impositivas aplicables al momento de la oficialización de destinaciones de importación para consumo.",
-    "queSignifica": "El importador debe revisar los nuevos parámetros de alícuotas y exclusiones para el cálculo de los pagos a cuenta. Se sugiere verificar el impacto en el flujo financiero de la operación antes de la oficialización en el sistema Malvina.",
+    "titulo": "Actualización de percepciones de Ganancias e IVA en operaciones de importación",
+    "resumen": "La norma adecua los regímenes de percepción aplicables a las importaciones definitivas de bienes, ajustando las alícuotas y condiciones de recaudación impositiva. Se integran los regímenes vigentes bajo la nueva estructura del organismo ARCA.",
+    "queSignifica": "El importador debe verificar las nuevas alícuotas de percepción aplicables a su posición arancelaria y revisar el impacto en el costo financiero de cada destinación. Se recomienda consultar con su departamento contable para actualizar los flujos de fondos proyectados para el pago de tributos aduaneros.",
     "fuente": {
       "nombre": "Boletín Oficial de la República Argentina",
       "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352402/20261228"
     },
     "normativaRef": "Resolución General 5943/2026",
     "publicadoEn": "2026-12-28T20:31:36.272Z",
-    "actualizadoEn": "2026-12-28T20:31:59.041Z"
+    "actualizadoEn": "2026-12-29T17:40:10.880Z"
   },
   {
-    "id": "2026-12-28-actualizacion-anual-obligatoria-de-datos-y-cumplimiento-normativo-ante-anmat-32e14c",
-    "slug": "actualizacion-anual-obligatoria-de-datos-y-cumplimiento-normativo-ante-anmat",
+    "id": "2026-12-29-actualizacion-anual-obligatoria-de-datos-y-cumplimiento-ante-anmat-a8cd86",
+    "slug": "actualizacion-anual-obligatoria-de-datos-y-cumplimiento-ante-anmat",
     "organismo": "ANMAT / INAL",
     "fecha": "2026-12-28",
     "impacto": "medio",
@@ -59,66 +131,66 @@
       "ANMAT",
       "Registro",
       "Fiscalización",
-      "Comercio Exterior",
+      "Habilitación",
       "Cumplimiento"
     ],
-    "titulo": "Actualización anual obligatoria de datos y cumplimiento normativo ante ANMAT",
-    "resumen": "La norma establece un régimen de actualización anual mediante declaración jurada para que los establecimientos acrediten el cumplimiento de sus obligaciones vigentes ante ANMAT.",
-    "queSignifica": "Debe revisar el estado de sus habilitaciones y registros vigentes ante el organismo. Se sugiere auditar la documentación técnica para asegurar que la declaración jurada anual sea consistente con las normas aplicables a su actividad.",
+    "titulo": "Actualización anual obligatoria de datos y cumplimiento ante ANMAT",
+    "resumen": "Se establece la obligatoriedad de presentar una declaración jurada anual para ratificar datos y el cumplimiento normativo de los establecimientos.",
+    "queSignifica": "Revise el estado de sus habilitaciones y los cronogramas de carga en la plataforma de ANMAT. Verifique que su estructura de gestión de calidad esté alineada con los requisitos actuales para evitar futuras suspensiones en el registro.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42930"
     },
     "publicadoEn": "2026-12-28T20:31:41.334Z",
-    "actualizadoEn": "2026-12-28T20:31:59.041Z"
+    "actualizadoEn": "2026-12-29T17:40:10.880Z"
   },
   {
-    "id": "2026-12-28-cambios-en-la-identificacion-de-patentes-para-el-ingreso-a-la-terminal-exolgan-2dc21a",
-    "slug": "cambios-en-la-identificacion-de-patentes-para-el-ingreso-a-la-terminal-exolgan",
+    "id": "2026-12-29-actualizacion-en-el-registro-de-patentes-para-el-ingreso-a-la-terminal-exolgan-f6407e",
+    "slug": "actualizacion-en-el-registro-de-patentes-para-el-ingreso-a-la-terminal-exolgan",
     "organismo": "Aduana",
     "fecha": "2026-12-28",
-    "impacto": "bajo",
+    "impacto": "medio",
     "categoria": "logistica",
     "tags": [
       "EXOLGAN",
-      "terminal portuaria",
-      "logística",
+      "logística portuaria",
       "patentes",
-      "gestión de carga"
+      "ingreso a terminal",
+      "sistema portuario"
     ],
-    "titulo": "Cambios en la identificación de patentes para el ingreso a la terminal EXOLGAN",
-    "resumen": "La terminal portuaria EXOLGAN ha comunicado nuevas directrices sobre el proceso de identificación de patentes de vehículos en sus instalaciones. Esta medida busca optimizar el control de acceso y la logística interna en la terminal.",
-    "queSignifica": "Se recomienda verificar los nuevos procedimientos operativos comunicados por la terminal para evitar demoras en el ingreso de camiones. Sugerimos consultar con su operador logístico o transportista para asegurar la correcta adecuación a estos requisitos.",
+    "titulo": "Actualización en el registro de patentes para el ingreso a la terminal EXOLGAN",
+    "resumen": "La terminal EXOLGAN modificó el procedimiento para la identificación y registro de patentes de vehículos de carga.",
+    "queSignifica": "Se recomienda revisar los nuevos lineamientos operativos de la terminal y coordinar con los transportistas la correcta carga de datos en el sistema para evitar demoras en el acceso a puerto.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42925"
     },
     "publicadoEn": "2026-12-23T16:58:36.065Z",
-    "actualizadoEn": "2026-12-28T20:31:59.041Z"
+    "actualizadoEn": "2026-12-29T17:40:10.880Z"
   },
   {
-    "id": "2026-12-28-verificacion-de-programas-de-preembarque-de-fruta-a-eeuu-en-rio-negro-y-neuquen-630847",
-    "slug": "verificacion-de-programas-de-preembarque-de-fruta-a-eeuu-en-rio-negro-y-neuquen",
+    "id": "2026-12-29-verificacion-del-programa-de-preembarque-de-frutas-a-eeuu-en-rio-negro-y-neuquen-cf0032",
+    "slug": "verificacion-del-programa-de-preembarque-de-frutas-a-eeuu-en-rio-negro-y-neuquen",
     "organismo": "SENASA",
     "fecha": "2026-12-28",
     "impacto": "bajo",
     "categoria": "exportacion",
     "tags": [
-      "fitosanitario",
       "preembarque",
       "frutas",
-      "protocolo",
-      "inspeccion"
+      "fitosanitario",
+      "SENASA",
+      "EEUU"
     ],
-    "titulo": "Verificación de programas de preembarque de fruta a EE.UU. en Río Negro y Neuquén",
-    "resumen": "Autoridades de EE.UU. y SENASA supervisaron los sitios de inspección y empaque para validar los protocolos fitosanitarios vigentes para la exportación de frutas.",
-    "queSignifica": "Los exportadores del sector frutícola deben revisar que sus procesos en empaque y sitios de inspección cumplan con los estándares auditados por el APHIS-USDA. Se sugiere verificar el estado de sus registros y habilitaciones vigentes para evitar demoras en las certificaciones fitosanitarias.",
+    "titulo": "Verificación del programa de preembarque de frutas a EE.UU. en Río Negro y Neuquén",
+    "resumen": "Autoridades de EE.UU. supervisaron los procesos de inspección y empaque de fruta fresca junto al SENASA. La actividad se enfoca en validar la continuidad y cumplimiento del programa fitosanitario vigente.",
+    "queSignifica": "Los exportadores del sector deben verificar con su oficina local del SENASA si sus instalaciones requieren ajustes según las recientes inspecciones. Se recomienda revisar los protocolos fitosanitarios específicos para este mercado antes de programar nuevos envíos.",
     "fuente": {
       "nombre": "SENASA Comunica",
       "url": "https://www.argentina.gob.ar/noticias/autoridades-fitosanitarias-de-eeuu-verificaron-con-senasa-el-programa-de-preembarque-para"
     },
     "publicadoEn": "2026-12-28T20:31:53.893Z",
-    "actualizadoEn": "2026-12-28T20:31:59.041Z"
+    "actualizadoEn": "2026-12-29T17:40:10.880Z"
   },
   {
     "id": "2026-12-25-continuidad-operativa-de-servicios-senasa-durante-las-fiestas-c3c7ac",
@@ -187,48 +259,6 @@
     },
     "publicadoEn": "2026-12-16T19:45:48.121Z",
     "actualizadoEn": "2026-12-24T17:03:25.730Z"
-  },
-  {
-    "id": "2026-12-21-cese-de-actividades-fiestas-2026-6cd966",
-    "slug": "cese-de-actividades-fiestas-2026",
-    "organismo": "CDA",
-    "fecha": "2026-12-18",
-    "impacto": "bajo",
-    "categoria": "importacion",
-    "tags": [],
-    "titulo": "Cese de actividades - Fiestas 2026",
-    "resumen": "Con motivo de las celebraciones de Navidad y Año Nuevo, el Centro Despachantes de Aduana (CDA) informa a sus asociados que los días 24, 25...",
-    "queSignifica": "Revisá si esta normativa afecta las importaciones en curso o las próximas operaciones. Consultá con tu despachante para evaluar el impacto en la destinación aduanera.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42919"
-    },
-    "publicadoEn": "2026-12-21T19:38:37.312Z",
-    "actualizadoEn": "2026-12-21T19:39:08.416Z"
-  },
-  {
-    "id": "2026-12-21-cronograma-operativo-de-terminales-portuarias-para-las-fiestas-de-fin-de-ano-202-369349",
-    "slug": "cronograma-operativo-de-terminales-portuarias-para-las-fiestas-de-fin-de-ano-202",
-    "organismo": "Aduana",
-    "fecha": "2026-12-18",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "terminales portuarias",
-      "operativa aduanera",
-      "logística",
-      "cronogramas",
-      "puertos"
-    ],
-    "titulo": "Cronograma operativo de terminales portuarias para las fiestas de fin de año 2026",
-    "resumen": "La normativa detalla los horarios y guardias disponibles en las distintas terminales portuarias durante los feriados. Es un comunicado informativo sobre la disponibilidad de los servicios en las fechas festivas.",
-    "queSignifica": "Se recomienda consultar el cronograma específico de la terminal donde opere para anticipar retiros o embarques. Es prudente verificar con el depósito fiscal o la terminal cualquier restricción de movimiento para evitar demoras operativas.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42913"
-    },
-    "publicadoEn": "2026-12-21T19:38:49.336Z",
-    "actualizadoEn": "2026-12-21T19:39:08.416Z"
   },
   {
     "id": "2026-12-21-indec-intercambio-comercial-argentino-noviembre-2026-8cc1c6",
@@ -455,30 +485,6 @@
     "actualizadoEn": "2026-12-18T16:03:12.521Z"
   },
   {
-    "id": "2026-12-18-beneficios-por-pago-anticipado-de-cuota-social-del-cda-f7b0eb",
-    "slug": "beneficios-por-pago-anticipado-de-cuota-social-del-cda",
-    "organismo": "Aduana",
-    "fecha": "2026-12-16",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "CDA",
-      "cuota social",
-      "asociados",
-      "gastos administrativos",
-      "gestión gremial"
-    ],
-    "titulo": "Beneficios por pago anticipado de cuota social del CDA",
-    "resumen": "El Centro Despachantes de Aduana comunica opciones de pago anual o semestral con beneficios económicos para sus asociados.",
-    "queSignifica": "Esta medida es de carácter institucional y no afecta la operativa aduanera. Se sugiere revisar la comunicación oficial del CDA si desea optimizar sus costos administrativos mensuales.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42908"
-    },
-    "publicadoEn": "2026-12-12T03:00:06.902Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
     "id": "2026-12-18-cese-de-actividades-administrativas-en-el-cda-el-15-de-diciembre-96ff34",
     "slug": "cese-de-actividades-administrativas-en-el-cda-el-15-de-diciembre",
     "organismo": "Aduana",
@@ -595,100 +601,5 @@
     },
     "publicadoEn": "2026-12-16T04:38:23.250Z",
     "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-17-disponibilidad-de-material-editorial-en-la-sede-del-cda-a067cc",
-    "slug": "disponibilidad-de-material-editorial-en-la-sede-del-cda",
-    "organismo": "Aduana",
-    "fecha": "2026-12-14",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "institucional",
-      "cda",
-      "publicaciones",
-      "capacitación"
-    ],
-    "titulo": "Disponibilidad de material editorial en la sede del CDA",
-    "resumen": "El Centro Despachantes de Aduana informa sobre la puesta a la venta de ejemplares institucionales en su sede central.",
-    "queSignifica": "Esta comunicación es de carácter institucional y no afecta la operatoria aduanera. Se sugiere verificar los canales oficiales del CDA si tiene interés en adquirir material bibliográfico o técnico disponible.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42882"
-    },
-    "publicadoEn": "2026-11-25T19:42:23.597Z",
-    "actualizadoEn": "2026-12-17T16:13:54.500Z"
-  },
-  {
-    "id": "2026-12-17-exportacion-exitosa-de-proteina-de-soja-a-guatemala-bajo-normas-senasa-9575ed",
-    "slug": "exportacion-exitosa-de-proteina-de-soja-a-guatemala-bajo-normas-senasa",
-    "organismo": "SENASA",
-    "fecha": "2026-12-14",
-    "impacto": "bajo",
-    "categoria": "exportacion",
-    "tags": [
-      "SENASA",
-      "Fitosanitario",
-      "Certificado de Exportación",
-      "Proteína de soja",
-      "Logística internacional"
-    ],
-    "titulo": "Exportación exitosa de proteína de soja a Guatemala bajo normas SENASA",
-    "resumen": "El SENASA certificó la exportación de 22 toneladas de proteína de soja texturizada hacia Guatemala, validando la integridad del embalaje y las condiciones del transporte.",
-    "queSignifica": "Es un reporte de caso exitoso. El exportador debe verificar siempre la vigencia de los protocolos sanitarios y los requisitos específicos del país de destino en el sistema del SENASA antes de cada embarque.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/entre-rios-se-certifico-exportacion-guatemala-de-mas-de-22-toneladas-de-proteina-de-soja"
-    },
-    "publicadoEn": "2026-12-15T07:15:22.989Z",
-    "actualizadoEn": "2026-12-17T16:13:54.500Z"
-  },
-  {
-    "id": "2026-12-16-inmovilizacion-preventiva-de-lotes-de-medicamentos-por-presunto-desvio-de-calida-dff70a",
-    "slug": "inmovilizacion-preventiva-de-lotes-de-medicamentos-por-presunto-desvio-de-calida",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-14",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "despacho a plaza",
-      "control sanitario",
-      "medicamentos",
-      "seguridad regulatoria"
-    ],
-    "titulo": "Inmovilización preventiva de lotes de medicamentos por presunto desvío de calidad",
-    "resumen": "La ANMAT ha ordenado la inmovilización preventiva de lotes específicos de productos farmacéuticos debido a irregularidades detectadas en sus parámetros de calidad. Esta medida busca evitar la comercialización y distribución de unidades que no cumplen con los estándares sanitarios exigidos.",
-    "queSignifica": "El importador debe verificar si posee stock de los lotes alcanzados en sus depósitos habilitados o en proceso de despacho. Se recomienda suspender preventivamente cualquier gestión de comercialización o liberación a plaza de las unidades afectadas hasta confirmar el estado sanitario con el organismo.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/inmovilizacion-de-lotes-de-medicamentos-por-presunto-desvio-de-calidad"
-    },
-    "publicadoEn": "2026-12-15T07:15:47.612Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
-  },
-  {
-    "id": "2026-12-16-prohibicion-de-comercializacion-y-uso-del-alcohol-etilico-70-marca-sanicol-f20858",
-    "slug": "prohibicion-de-comercializacion-y-uso-del-alcohol-etilico-70-marca-sanicol",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-14",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "prohibición",
-      "seguridad sanitaria",
-      "productos médicos",
-      "fiscalización"
-    ],
-    "titulo": "Prohibición de comercialización y uso del alcohol etílico 70° marca SANICOL",
-    "resumen": "La ANMAT prohibió la comercialización, distribución y uso en todo el país del producto alcohol etílico 70° marca SANICOL por irregularidades en su registro y habilitación. La medida busca prevenir riesgos para la salud pública ante productos carentes de certificación sanitaria.",
-    "queSignifica": "Verifique si su stock o cartera de productos incluye esta marca para evitar su despacho o comercialización. Se recomienda realizar una auditoría interna de inventarios y asegurar que todos los artículos de este tipo cuenten con los registros vigentes ante el organismo antes de proceder con cualquier trámite aduanero.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-el-alcohol-etilico-70deg-de-la-marca-sanicol"
-    },
-    "publicadoEn": "2026-12-16T19:47:06.780Z",
-    "actualizadoEn": "2026-12-16T19:47:11.985Z"
   }
 ]
