@@ -1,0 +1,26 @@
+name: BD IG isolated render test 20261229
+on:
+  push:
+    branches: [bd-ig-test-20261229]
+    paths: ['bd-ig-test/input/*.json']
+permissions:
+  contents: write
+jobs:
+  render-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bd-ig-test-20261229
+      - name: Install renderer
+        run: python3 -m pip install --disable-pip-version-check Pillow==11.3.0
+      - name: Generate and validate synthetic flyer
+        run: python3 bd-ig-test/render.py
+      - name: Save test artifacts only
+        run: |
+          git config user.name "BD Render Test"
+          git config user.email "bd-render-test@users.noreply.github.com"
+          git add -- bd-ig-test/output/test.png bd-ig-test/output/evidence.json
+          git diff --cached --quiet || git commit -m "test: isolated synthetic PNG evidence"
+          git push origin HEAD:refs/heads/bd-ig-test-20261229
