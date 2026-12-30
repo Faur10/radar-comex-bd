@@ -1,0 +1,14 @@
+{
+  "width": 1080,
+  "height": 1350,
+  "mime": "image/png",
+  "bytes": 104285,
+  "sha256": "597cd2167da41dea1feb6abc58888c9efc49cfc49b68cd854744cc204272b7c2",
+  "source_url": "https://www.argentina.gob.ar/noticias/funcionamiento-de-los-servicios-y-controles-sanitarios-durante-las-fiestas-de-fin-de-ano",
+  "date": "2026-12-30",
+  "renderer": "Dot Cloud, Pillow 13.0.0",
+  "base_commit": "3a7cf68818a92210aee212b72b733e8a0a201ce8",
+  "github_actions_run": 52789797268,
+  "publication_authorized": false,
+  "note": "Prueba de contingencia de generación y entrega de archivo; no programar ni publicar."
+}
