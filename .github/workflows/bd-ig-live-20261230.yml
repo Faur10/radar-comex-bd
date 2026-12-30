@@ -1,0 +1,26 @@
+name: BD IG editorial render 20261230
+on:
+  push:
+    branches: [bd-ig-live-20261230]
+    paths: ['bd-ig-live/input/*.json']
+permissions:
+  contents: write
+jobs:
+  render-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bd-ig-live-20261230
+      - name: Install renderer
+        run: python3 -m pip install --disable-pip-version-check Pillow==11.3.0
+      - name: Generate and validate publication asset
+        run: python3 bd-ig-live/render.py
+      - name: Save editorial artifacts only
+        run: |
+          git config user.name "BD Editorial Render"
+          git config user.email "bd-render-test@users.noreply.github.com"
+          git add -- bd-ig-live/output/flyer.png bd-ig-live/output/evidence.json
+          git diff --cached --quiet || git commit -m "editorial: render single approved BD Trading post"
+          git push origin HEAD:refs/heads/bd-ig-live-20261230
