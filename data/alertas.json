@@ -1,78 +1,101 @@
 [
   {
-    "id": "2026-12-29-actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra-43807f",
-    "slug": "actualizacion-del-tipo-de-cambio-oficial-de-referencia-del-bcra",
+    "id": "2026-12-30-actualizacion-diaria-del-tipo-de-cambio-oficial-del-bcra-cfe2d4",
+    "slug": "actualizacion-diaria-del-tipo-de-cambio-oficial-del-bcra",
     "organismo": "BCRA",
-    "fecha": "2026-12-29",
-    "impacto": "medio",
+    "fecha": "2026-12-30",
+    "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
       "MULC",
       "tipo de cambio",
+      "BCRA",
       "divisas",
-      "operaciones cambiarias",
-      "BCRA"
+      "mercado de cambios"
     ],
-    "titulo": "Actualización del tipo de cambio oficial de referencia del BCRA",
-    "resumen": "Se establece el tipo de cambio oficial para operaciones cursadas a través del Mercado Único y Libre de Cambios (MULC) para la fecha indicada.",
-    "queSignifica": "El operador debe verificar este valor para realizar los cálculos de costos de nacionalización o liquidación de divisas. Se recomienda revisar la tabla oficial del BCRA al momento del registro de la operación para confirmar la tasa aplicable.",
+    "titulo": "Actualización diaria del tipo de cambio oficial del BCRA",
+    "resumen": "El BCRA informó el valor oficial del dólar en el Mercado Único y Libre de Cambios para la fecha especificada. Se trata de un dato de referencia para la liquidación y pago de operaciones de comercio exterior.",
+    "queSignifica": "Utilice este valor de referencia para sus proyecciones de costos y valuación de divisas. Se recomienda verificar la cotización oficial aplicada por su entidad bancaria interviniente al momento de concretar la liquidación o el pago.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-29T17:40:10.880Z"
+    "actualizadoEn": "2026-12-30T17:46:27.857Z"
   },
   {
-    "id": "2026-12-29-cronograma-de-operatividad-de-terminales-portuarias-para-las-fiestas-2026-d3ba01",
-    "slug": "cronograma-de-operatividad-de-terminales-portuarias-para-las-fiestas-2026",
+    "id": "2026-12-30-cronogramas-de-atencion-de-terminales-portuarias-para-las-fiestas-2026-27faed",
+    "slug": "cronogramas-de-atencion-de-terminales-portuarias-para-las-fiestas-2026",
     "organismo": "Aduana",
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "impacto": "bajo",
     "categoria": "logistica",
     "tags": [
       "terminales portuarias",
       "operativa aduanera",
-      "logística",
-      "cronograma",
-      "puertos"
+      "cronogramas",
+      "puertos",
+      "comercio exterior"
     ],
-    "titulo": "Cronograma de operatividad de terminales portuarias para las Fiestas 2026",
-    "resumen": "El CDA publica los horarios de atención y disponibilidad operativa de las terminales portuarias durante las fechas festivas del año 2026. La información permite coordinar los movimientos de carga y evitar demoras no programadas.",
-    "queSignifica": "Se sugiere verificar los horarios específicos de la terminal donde opera su carga para anticipar posibles demoras. Revise la disponibilidad de los servicios portuarios antes de programar cualquier retiro o ingreso de mercadería durante dichas fechas.",
+    "titulo": "Cronogramas de atención de terminales portuarias para las fiestas 2026",
+    "resumen": "La normativa informa los horarios y días de operación de las terminales durante las fiestas de 2026.",
+    "queSignifica": "Se recomienda consultar los cronogramas específicos de cada terminal para programar retiros o embarques, evitando incurrir en sobrecostos por demoras o servicios extraordinarios.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42913"
     },
     "publicadoEn": "2026-12-21T19:38:49.336Z",
-    "actualizadoEn": "2026-12-29T17:40:10.880Z"
+    "actualizadoEn": "2026-12-30T17:46:27.857Z"
   },
   {
-    "id": "2026-12-29-cese-de-actividades-del-centro-despachantes-de-aduana-por-festividades-de-fin-de-59bd06",
-    "slug": "cese-de-actividades-del-centro-despachantes-de-aduana-por-festividades-de-fin-de",
+    "id": "2026-12-30-nuevo-subtramite-sita-muela-disponible-via-sicnea-3f9a5f",
+    "slug": "nuevo-subtramite-sita-muela-disponible-via-sicnea",
+    "organismo": "Aduana",
+    "fecha": "2026-12-30",
+    "impacto": "medio",
+    "categoria": "normativa",
+    "tags": [
+      "SICNEA",
+      "SITA",
+      "MUELA",
+      "Despachante de Aduana",
+      "Gestión Aduanera"
+    ],
+    "titulo": "Nuevo subtrámite SITA - MUELA disponible vía SICNEA",
+    "resumen": "Se comunica la habilitación de un nuevo subtrámite a través de la plataforma SITA mediante SICNEA.",
+    "queSignifica": "Debe revisar en el sistema SITA si el nuevo subtrámite aplica a sus operaciones vigentes y consultar con su despachante la necesidad de gestionar presentaciones asociadas al entorno MUELA.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42934"
+    },
+    "publicadoEn": "2026-12-30T17:45:52.719Z",
+    "actualizadoEn": "2026-12-30T17:46:27.857Z"
+  },
+  {
+    "id": "2026-12-30-cese-de-actividades-del-centro-despachantes-de-aduana-por-festividades-2026-5d6df6",
+    "slug": "cese-de-actividades-del-centro-despachantes-de-aduana-por-festividades-2026",
     "organismo": "Aduana",
     "fecha": "2026-12-29",
     "impacto": "bajo",
     "categoria": "logistica",
     "tags": [
-      "cierre operativo",
-      "gestiones aduaneras",
-      "cronograma",
-      "despacho de aduana",
-      "plazos"
+      "operatividad aduanera",
+      "cierre de ejercicio",
+      "servicios aduaneros",
+      "despacho de aduana"
     ],
-    "titulo": "Cese de actividades del Centro Despachantes de Aduana por festividades de fin de año",
-    "resumen": "El CDA informa la suspensión de actividades administrativas con motivo de las celebraciones de Navidad y Año Nuevo. Esta comunicación es de carácter institucional para la organización interna del sector.",
-    "queSignifica": "Se sugiere revisar el cronograma de atención de sus proveedores logísticos y terminales portuarias para evitar demoras en las operaciones de despacho durante el periodo mencionado. Se recomienda planificar con antelación el cierre de operaciones documentales.",
+    "titulo": "Cese de actividades del Centro Despachantes de Aduana por festividades 2026",
+    "resumen": "El CDA informa el cronograma de inactividad operativa para las fechas de Navidad y Año Nuevo.",
+    "queSignifica": "Se sugiere verificar la disponibilidad de turnos y guardias en las terminales y depósitos fiscales para evitar demoras en el retiro o ingreso de mercadería durante los días de cierre.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42919"
     },
     "publicadoEn": "2026-12-21T19:38:37.312Z",
-    "actualizadoEn": "2026-12-29T17:40:10.880Z"
+    "actualizadoEn": "2026-12-30T17:46:27.857Z"
   },
   {
-    "id": "2026-12-29-beneficios-por-pago-anticipado-de-la-cuota-social-del-cda-68dcad",
+    "id": "2026-12-30-beneficios-por-pago-anticipado-de-la-cuota-social-del-cda-07325a",
     "slug": "beneficios-por-pago-anticipado-de-la-cuota-social-del-cda",
     "organismo": "Aduana",
     "fecha": "2026-12-29",
@@ -80,117 +103,141 @@
     "categoria": "normativa",
     "tags": [
       "CDA",
-      "cuota social",
-      "despachante de aduana",
-      "beneficio arancelario",
-      "gestión administrativa"
+      "asociados",
+      "gestión administrativa",
+      "costos",
+      "cuota social"
     ],
     "titulo": "Beneficios por pago anticipado de la cuota social del CDA",
-    "resumen": "El Centro Despachantes de Aduana comunica opciones de pago anual o semestral con beneficios económicos para sus asociados.",
-    "queSignifica": "Esta medida es de carácter institucional y no afecta la operativa aduanera. Se sugiere verificar el impacto contable en caso de optar por el pago anticipado para la gestión de costos de la matrícula profesional.",
+    "resumen": "El CDA ofrece descuentos económicos a sus asociados que opten por el pago anual o semestral de la cuota social.",
+    "queSignifica": "Se sugiere revisar las condiciones de los planes de pago disponibles para evaluar posibles ahorros en los costos administrativos de la membresía.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42908"
     },
     "publicadoEn": "2026-12-12T03:00:06.902Z",
-    "actualizadoEn": "2026-12-29T17:40:10.880Z"
+    "actualizadoEn": "2026-12-30T17:46:27.857Z"
   },
   {
-    "id": "2026-12-29-actualizacion-de-percepciones-de-ganancias-e-iva-en-operaciones-de-importacion-b5f444",
-    "slug": "actualizacion-de-percepciones-de-ganancias-e-iva-en-operaciones-de-importacion",
+    "id": "2026-12-30-retiro-del-mercado-de-crema-hidratante-auren-fps-30-por-decision-de-anmat-115b78",
+    "slug": "retiro-del-mercado-de-crema-hidratante-auren-fps-30-por-decision-de-anmat",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-29",
+    "impacto": "alto",
+    "categoria": "importacion",
+    "tags": [
+      "ANMAT",
+      "productos cosméticos",
+      "retiro de mercado",
+      "seguridad de producto",
+      "comercio exterior"
+    ],
+    "titulo": "Retiro del mercado de crema hidratante AUREN+ FPS 30 por decisión de ANMAT",
+    "resumen": "La ANMAT ha dispuesto el retiro preventivo del mercado de la crema hidratante marca AUREN+ FPS 30. La medida exige el cese de comercialización y distribución del producto mencionado.",
+    "queSignifica": "El importador debe verificar si cuenta con stock de este lote y suspender inmediatamente su despacho a plaza o venta. Se recomienda revisar el inventario y coordinar con el servicio de despacho el cumplimiento de las medidas de retiro dictadas por la autoridad sanitaria.",
+    "fuente": {
+      "nombre": "ANMAT – Alertas",
+      "url": "https://www.argentina.gob.ar/noticias/retiro-del-mercado-del-producto-crema-hidratante-de-dia-fps-30-marca-auren-0"
+    },
+    "publicadoEn": "2026-12-30T17:46:22.413Z",
+    "actualizadoEn": "2026-12-30T17:46:27.857Z"
+  },
+  {
+    "id": "2026-12-30-actualizacion-de-regimenes-de-percepcion-de-impuestos-en-importaciones-051e3b",
+    "slug": "actualizacion-de-regimenes-de-percepcion-de-impuestos-en-importaciones",
     "organismo": "ARCA",
     "fecha": "2026-12-28",
     "impacto": "medio",
     "categoria": "importacion",
     "tags": [
       "percepciones",
-      "impuesto a las ganancias",
       "IVA",
-      "despacho de importación",
-      "regimen tributario"
+      "Ganancias",
+      "SIM",
+      "ARCA"
     ],
-    "titulo": "Actualización de percepciones de Ganancias e IVA en operaciones de importación",
-    "resumen": "La norma adecua los regímenes de percepción aplicables a las importaciones definitivas de bienes, ajustando las alícuotas y condiciones de recaudación impositiva. Se integran los regímenes vigentes bajo la nueva estructura del organismo ARCA.",
-    "queSignifica": "El importador debe verificar las nuevas alícuotas de percepción aplicables a su posición arancelaria y revisar el impacto en el costo financiero de cada destinación. Se recomienda consultar con su departamento contable para actualizar los flujos de fondos proyectados para el pago de tributos aduaneros.",
+    "titulo": "Actualización de regímenes de percepción de impuestos en importaciones",
+    "resumen": "La norma ajusta los regímenes de percepción de IVA y Ganancias aplicables a las operaciones de importación de bienes.",
+    "queSignifica": "Debe revisar la actualización de las alícuotas de percepción en el sistema para proyectar correctamente los costos impositivos de sus próximos despachos. Se recomienda verificar con su agente de carga o sector contable si las operaciones en curso se ven afectadas por los nuevos cálculos.",
     "fuente": {
       "nombre": "Boletín Oficial de la República Argentina",
       "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352402/20261228"
     },
     "normativaRef": "Resolución General 5943/2026",
     "publicadoEn": "2026-12-28T20:31:36.272Z",
-    "actualizadoEn": "2026-12-29T17:40:10.880Z"
+    "actualizadoEn": "2026-12-30T17:46:27.857Z"
   },
   {
-    "id": "2026-12-29-actualizacion-anual-obligatoria-de-datos-y-cumplimiento-ante-anmat-a8cd86",
-    "slug": "actualizacion-anual-obligatoria-de-datos-y-cumplimiento-ante-anmat",
+    "id": "2026-12-30-implementacion-de-declaracion-jurada-anual-obligatoria-para-establecimientos-anm-e62ee9",
+    "slug": "implementacion-de-declaracion-jurada-anual-obligatoria-para-establecimientos-anm",
     "organismo": "ANMAT / INAL",
     "fecha": "2026-12-28",
     "impacto": "medio",
     "categoria": "normativa",
     "tags": [
       "ANMAT",
-      "Registro",
-      "Fiscalización",
-      "Habilitación",
-      "Cumplimiento"
+      "habilitaciones",
+      "cumplimiento",
+      "fiscalización",
+      "registros"
     ],
-    "titulo": "Actualización anual obligatoria de datos y cumplimiento ante ANMAT",
-    "resumen": "Se establece la obligatoriedad de presentar una declaración jurada anual para ratificar datos y el cumplimiento normativo de los establecimientos.",
-    "queSignifica": "Revise el estado de sus habilitaciones y los cronogramas de carga en la plataforma de ANMAT. Verifique que su estructura de gestión de calidad esté alineada con los requisitos actuales para evitar futuras suspensiones en el registro.",
+    "titulo": "Implementación de declaración jurada anual obligatoria para establecimientos ANMAT",
+    "resumen": "Se establece la obligación de actualizar anualmente los datos de los establecimientos y acreditar el cumplimiento de la normativa vigente mediante declaración jurada. Esta medida busca optimizar la trazabilidad y fiscalización del organismo.",
+    "queSignifica": "Debe revisar el estado de sus habilitaciones y asegurarse de contar con la documentación técnica actualizada para presentar la declaración jurada en los plazos que determine la autoridad. Se recomienda verificar los nuevos requerimientos en el portal de trámites a distancia para evitar inconsistencias en futuras operaciones.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42930"
     },
     "publicadoEn": "2026-12-28T20:31:41.334Z",
-    "actualizadoEn": "2026-12-29T17:40:10.880Z"
+    "actualizadoEn": "2026-12-30T17:46:27.857Z"
   },
   {
-    "id": "2026-12-29-actualizacion-en-el-registro-de-patentes-para-el-ingreso-a-la-terminal-exolgan-f6407e",
-    "slug": "actualizacion-en-el-registro-de-patentes-para-el-ingreso-a-la-terminal-exolgan",
+    "id": "2026-12-30-cambios-en-el-procedimiento-de-identificacion-de-patentes-en-exolgan-9ee4c1",
+    "slug": "cambios-en-el-procedimiento-de-identificacion-de-patentes-en-exolgan",
     "organismo": "Aduana",
     "fecha": "2026-12-28",
     "impacto": "medio",
     "categoria": "logistica",
     "tags": [
       "EXOLGAN",
-      "logística portuaria",
-      "patentes",
-      "ingreso a terminal",
-      "sistema portuario"
+      "terminal portuaria",
+      "puerto",
+      "logística",
+      "patentes"
     ],
-    "titulo": "Actualización en el registro de patentes para el ingreso a la terminal EXOLGAN",
-    "resumen": "La terminal EXOLGAN modificó el procedimiento para la identificación y registro de patentes de vehículos de carga.",
-    "queSignifica": "Se recomienda revisar los nuevos lineamientos operativos de la terminal y coordinar con los transportistas la correcta carga de datos en el sistema para evitar demoras en el acceso a puerto.",
+    "titulo": "Cambios en el procedimiento de identificación de patentes en EXOLGAN",
+    "resumen": "La terminal EXOLGAN ha implementado modificaciones operativas en el registro y validación de patentes vehiculares para el ingreso y egreso de carga.",
+    "queSignifica": "Se sugiere verificar con su transportista o personal operativo que los vehículos cuenten con la documentación y datos actualizados conforme a los nuevos requerimientos de la terminal para evitar demoras en el acceso.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42925"
     },
     "publicadoEn": "2026-12-23T16:58:36.065Z",
-    "actualizadoEn": "2026-12-29T17:40:10.880Z"
+    "actualizadoEn": "2026-12-30T17:46:27.857Z"
   },
   {
-    "id": "2026-12-29-verificacion-del-programa-de-preembarque-de-frutas-a-eeuu-en-rio-negro-y-neuquen-cf0032",
-    "slug": "verificacion-del-programa-de-preembarque-de-frutas-a-eeuu-en-rio-negro-y-neuquen",
+    "id": "2026-12-30-auditoria-de-eeuu-a-programas-de-preembarque-de-frutas-en-rio-negro-y-neuquen-000a0d",
+    "slug": "auditoria-de-eeuu-a-programas-de-preembarque-de-frutas-en-rio-negro-y-neuquen",
     "organismo": "SENASA",
     "fecha": "2026-12-28",
     "impacto": "bajo",
     "categoria": "exportacion",
     "tags": [
+      "fitosanitario",
       "preembarque",
       "frutas",
-      "fitosanitario",
-      "SENASA",
-      "EEUU"
+      "USDA",
+      "certificación"
     ],
-    "titulo": "Verificación del programa de preembarque de frutas a EE.UU. en Río Negro y Neuquén",
-    "resumen": "Autoridades de EE.UU. supervisaron los procesos de inspección y empaque de fruta fresca junto al SENASA. La actividad se enfoca en validar la continuidad y cumplimiento del programa fitosanitario vigente.",
-    "queSignifica": "Los exportadores del sector deben verificar con su oficina local del SENASA si sus instalaciones requieren ajustes según las recientes inspecciones. Se recomienda revisar los protocolos fitosanitarios específicos para este mercado antes de programar nuevos envíos.",
+    "titulo": "Auditoría de EE.UU. a programas de preembarque de frutas en Río Negro y Neuquén",
+    "resumen": "Autoridades fitosanitarias estadounidenses realizaron verificaciones conjuntas con SENASA en sitios de inspección y empaques.",
+    "queSignifica": "Los exportadores del sector frutícola deben revisar que sus protocolos de empaque y estándares fitosanitarios se mantengan alineados con las exigencias del programa de preembarque verificado, evitando posibles desviaciones en futuras inspecciones.",
     "fuente": {
       "nombre": "SENASA Comunica",
       "url": "https://www.argentina.gob.ar/noticias/autoridades-fitosanitarias-de-eeuu-verificaron-con-senasa-el-programa-de-preembarque-para"
     },
     "publicadoEn": "2026-12-28T20:31:53.893Z",
-    "actualizadoEn": "2026-12-29T17:40:10.880Z"
+    "actualizadoEn": "2026-12-30T17:46:27.857Z"
   },
   {
     "id": "2026-12-25-continuidad-operativa-de-servicios-senasa-durante-las-fiestas-c3c7ac",
@@ -576,30 +623,6 @@
       "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-medicos-de-las-marcas-aquilo-y-game-ready"
     },
     "publicadoEn": "2026-12-16T19:46:45.293Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-18-prohibicion-de-importacion-y-comercializacion-de-peptidos-retatrutida-y-tirzepat-700820",
-    "slug": "prohibicion-de-importacion-y-comercializacion-de-peptidos-retatrutida-y-tirzepat",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-15",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "prohibicion",
-      "productos farmaceuticos",
-      "control sanitario",
-      "despacho de aduana"
-    ],
-    "titulo": "Prohibición de importación y comercialización de péptidos, retatrutida y tirzepatida sin registro",
-    "resumen": "La ANMAT prohibió la importación, distribución y comercialización de productos rotulados como péptidos, retatrutida y tirzepatida que carezcan de registro sanitario vigente. La medida busca evitar la entrada de productos sin control de calidad, seguridad y eficacia.",
-    "queSignifica": "Se sugiere verificar rigurosamente que toda mercadería de esta naturaleza cuente con la debida inscripción en ANMAT antes de iniciar su trámite de importación. Ante cualquier sospecha de alcance sobre una posición arancelaria, consulte con el departamento técnico del laboratorio o con su asesor legal aduanero para evitar bloqueos en el sistema Malvina.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-identificados-como-peptidos-retatrutida-y-tirzepatida-que-no"
-    },
-    "publicadoEn": "2026-12-16T04:38:23.250Z",
     "actualizadoEn": "2026-12-18T16:03:12.521Z"
   }
 ]
