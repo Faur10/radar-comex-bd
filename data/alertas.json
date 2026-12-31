@@ -1,78 +1,102 @@
 [
   {
-    "id": "2026-12-30-actualizacion-diaria-del-tipo-de-cambio-oficial-del-bcra-cfe2d4",
-    "slug": "actualizacion-diaria-del-tipo-de-cambio-oficial-del-bcra",
+    "id": "2026-12-31-actualizacion-del-tipo-de-cambio-de-referencia-del-bcra-para-el-mulc-3e2755",
+    "slug": "actualizacion-del-tipo-de-cambio-de-referencia-del-bcra-para-el-mulc",
     "organismo": "BCRA",
-    "fecha": "2026-12-30",
-    "impacto": "bajo",
+    "fecha": "2026-12-31",
+    "impacto": "medio",
     "categoria": "normativa",
     "tags": [
       "MULC",
       "tipo de cambio",
-      "BCRA",
       "divisas",
-      "mercado de cambios"
+      "BCRA",
+      "valoracion"
     ],
-    "titulo": "Actualización diaria del tipo de cambio oficial del BCRA",
-    "resumen": "El BCRA informó el valor oficial del dólar en el Mercado Único y Libre de Cambios para la fecha especificada. Se trata de un dato de referencia para la liquidación y pago de operaciones de comercio exterior.",
-    "queSignifica": "Utilice este valor de referencia para sus proyecciones de costos y valuación de divisas. Se recomienda verificar la cotización oficial aplicada por su entidad bancaria interviniente al momento de concretar la liquidación o el pago.",
+    "titulo": "Actualización del tipo de cambio de referencia del BCRA para el MULC",
+    "resumen": "El BCRA establece el valor de referencia del dólar oficial para las operaciones cursadas a través del Mercado Único y Libre de Cambios.",
+    "queSignifica": "Se debe verificar este valor para la correcta valuación de costos en pesos y la liquidación de operaciones cambiarias. Se sugiere validar con el banco interviniente la aplicación de esta cotización para el pago de importaciones o cobro de exportaciones.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-30T17:46:27.857Z"
+    "actualizadoEn": "2026-12-31T17:40:43.557Z"
   },
   {
-    "id": "2026-12-30-cronogramas-de-atencion-de-terminales-portuarias-para-las-fiestas-2026-27faed",
-    "slug": "cronogramas-de-atencion-de-terminales-portuarias-para-las-fiestas-2026",
+    "id": "2026-12-31-cronograma-de-turnos-y-giros-de-verificadores-aduaneros-040127-al-100127-5371d6",
+    "slug": "cronograma-de-turnos-y-giros-de-verificadores-aduaneros-040127-al-100127",
     "organismo": "Aduana",
     "fecha": "2026-12-30",
     "impacto": "bajo",
     "categoria": "logistica",
     "tags": [
-      "terminales portuarias",
-      "operativa aduanera",
-      "cronogramas",
-      "puertos",
-      "comercio exterior"
+      "verificadores",
+      "aduana",
+      "operativa",
+      "despacho",
+      "control"
     ],
-    "titulo": "Cronogramas de atención de terminales portuarias para las fiestas 2026",
-    "resumen": "La normativa informa los horarios y días de operación de las terminales durante las fiestas de 2026.",
-    "queSignifica": "Se recomienda consultar los cronogramas específicos de cada terminal para programar retiros o embarques, evitando incurrir en sobrecostos por demoras o servicios extraordinarios.",
+    "titulo": "Cronograma de turnos y giros de verificadores aduaneros 04/01/27 al 10/01/27",
+    "resumen": "El CDA ha publicado la nómina y los turnos de los verificadores aduaneros vigentes para la segunda semana de enero de 2027. Esta información detalla la asignación de funcionarios por sección.",
+    "queSignifica": "Debe verificar la asignación de turno de su destinación según el cronograma para coordinar las inspecciones físicas. Se sugiere revisar la disponibilidad de los funcionarios en la sección correspondiente para evitar demoras en el despacho.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42935"
+    },
+    "publicadoEn": "2026-12-31T17:39:49.349Z",
+    "actualizadoEn": "2026-12-31T17:40:43.557Z"
+  },
+  {
+    "id": "2026-12-31-cronograma-de-atencion-en-terminales-portuarias-por-las-fiestas-2026-e0dc75",
+    "slug": "cronograma-de-atencion-en-terminales-portuarias-por-las-fiestas-2026",
+    "organismo": "Aduana",
+    "fecha": "2026-12-30",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "cronograma operativo",
+      "terminales portuarias",
+      "logística",
+      "gestión de carga",
+      "aduanas"
+    ],
+    "titulo": "Cronograma de atención en terminales portuarias por las Fiestas 2026",
+    "resumen": "El informe detalla los horarios y guardias operativas en las terminales portuarias durante los feriados de fin de año. El objetivo es coordinar la logística de las operaciones de comercio exterior en periodos de baja actividad.",
+    "queSignifica": "Se recomienda consultar los horarios específicos de cada terminal para evitar demoras en la liberación o ingreso de mercadería. Es prudente verificar con sus proveedores logísticos si existen restricciones particulares para programar los movimientos de carga con anticipación.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42913"
     },
     "publicadoEn": "2026-12-21T19:38:49.336Z",
-    "actualizadoEn": "2026-12-30T17:46:27.857Z"
+    "actualizadoEn": "2026-12-31T17:40:43.557Z"
   },
   {
-    "id": "2026-12-30-nuevo-subtramite-sita-muela-disponible-via-sicnea-3f9a5f",
-    "slug": "nuevo-subtramite-sita-muela-disponible-via-sicnea",
+    "id": "2026-12-31-nuevo-subtramite-sita-muela-en-el-sistema-sicnea-1fe120",
+    "slug": "nuevo-subtramite-sita-muela-en-el-sistema-sicnea",
     "organismo": "Aduana",
     "fecha": "2026-12-30",
-    "impacto": "medio",
+    "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
       "SICNEA",
       "SITA",
       "MUELA",
-      "Despachante de Aduana",
-      "Gestión Aduanera"
+      "Despachante de Aduanas",
+      "Gestión Documental"
     ],
-    "titulo": "Nuevo subtrámite SITA - MUELA disponible vía SICNEA",
-    "resumen": "Se comunica la habilitación de un nuevo subtrámite a través de la plataforma SITA mediante SICNEA.",
-    "queSignifica": "Debe revisar en el sistema SITA si el nuevo subtrámite aplica a sus operaciones vigentes y consultar con su despachante la necesidad de gestionar presentaciones asociadas al entorno MUELA.",
+    "titulo": "Nuevo subtrámite SITA - MUELA en el sistema SICNEA",
+    "resumen": "Se comunica la implementación de un nuevo subtrámite dentro del sistema SITA denominado MUELA para la gestión de comunicaciones en SICNEA.",
+    "queSignifica": "Se sugiere verificar las notificaciones en el buzón electrónico y consultar la guía de uso del sistema SITA para identificar si sus operaciones requieren el uso de este nuevo subtrámite para presentaciones futuras.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42934"
     },
     "publicadoEn": "2026-12-30T17:45:52.719Z",
-    "actualizadoEn": "2026-12-30T17:46:27.857Z"
+    "actualizadoEn": "2026-12-31T17:40:43.557Z"
   },
   {
-    "id": "2026-12-30-cese-de-actividades-del-centro-despachantes-de-aduana-por-festividades-2026-5d6df6",
+    "id": "2026-12-31-cese-de-actividades-del-centro-despachantes-de-aduana-por-festividades-2026-a8a9d8",
     "slug": "cese-de-actividades-del-centro-despachantes-de-aduana-por-festividades-2026",
     "organismo": "Aduana",
     "fecha": "2026-12-29",
@@ -80,67 +104,140 @@
     "categoria": "logistica",
     "tags": [
       "operatividad aduanera",
-      "cierre de ejercicio",
-      "servicios aduaneros",
-      "despacho de aduana"
+      "cierre de operaciones",
+      "gestión documental",
+      "plazos",
+      "logística"
     ],
     "titulo": "Cese de actividades del Centro Despachantes de Aduana por festividades 2026",
-    "resumen": "El CDA informa el cronograma de inactividad operativa para las fechas de Navidad y Año Nuevo.",
-    "queSignifica": "Se sugiere verificar la disponibilidad de turnos y guardias en las terminales y depósitos fiscales para evitar demoras en el retiro o ingreso de mercadería durante los días de cierre.",
+    "resumen": "El CDA informa la suspensión de actividades administrativas durante los días 24, 25 y fechas de cierre por fin de año.",
+    "queSignifica": "Se recomienda revisar el cronograma de guardias y plazos operativos para evitar demoras en el despacho de mercaderías. Es aconsejable anticipar la gestión de documentos críticos antes de las fechas mencionadas.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42919"
     },
     "publicadoEn": "2026-12-21T19:38:37.312Z",
-    "actualizadoEn": "2026-12-30T17:46:27.857Z"
+    "actualizadoEn": "2026-12-31T17:40:43.557Z"
   },
   {
-    "id": "2026-12-30-beneficios-por-pago-anticipado-de-la-cuota-social-del-cda-07325a",
-    "slug": "beneficios-por-pago-anticipado-de-la-cuota-social-del-cda",
+    "id": "2026-12-31-beneficios-por-pago-anticipado-de-cuota-social-del-cda-157ff3",
+    "slug": "beneficios-por-pago-anticipado-de-cuota-social-del-cda",
     "organismo": "Aduana",
     "fecha": "2026-12-29",
     "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
       "CDA",
-      "asociados",
-      "gestión administrativa",
-      "costos",
-      "cuota social"
+      "Cuota social",
+      "Gestión administrativa",
+      "Costos operativos",
+      "Despachantes"
     ],
-    "titulo": "Beneficios por pago anticipado de la cuota social del CDA",
-    "resumen": "El CDA ofrece descuentos económicos a sus asociados que opten por el pago anual o semestral de la cuota social.",
-    "queSignifica": "Se sugiere revisar las condiciones de los planes de pago disponibles para evaluar posibles ahorros en los costos administrativos de la membresía.",
+    "titulo": "Beneficios por pago anticipado de cuota social del CDA",
+    "resumen": "El CDA ofrece descuentos económicos a sus asociados mediante la modalidad de pago anual o semestral de la cuota social.",
+    "queSignifica": "Se recomienda a los despachantes asociados verificar las condiciones y plazos vigentes en la web del CDA para evaluar si esta opción representa un ahorro financiero para su estructura de costos.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42908"
     },
     "publicadoEn": "2026-12-12T03:00:06.902Z",
-    "actualizadoEn": "2026-12-30T17:46:27.857Z"
+    "actualizadoEn": "2026-12-31T17:40:43.557Z"
   },
   {
-    "id": "2026-12-30-retiro-del-mercado-de-crema-hidratante-auren-fps-30-por-decision-de-anmat-115b78",
-    "slug": "retiro-del-mercado-de-crema-hidratante-auren-fps-30-por-decision-de-anmat",
+    "id": "2026-12-31-retiro-preventivo-del-mercado-crema-hidratante-de-dia-fps-30-marca-auren-661a99",
+    "slug": "retiro-preventivo-del-mercado-crema-hidratante-de-dia-fps-30-marca-auren",
     "organismo": "ANMAT / INAL",
     "fecha": "2026-12-29",
     "impacto": "alto",
     "categoria": "importacion",
     "tags": [
       "ANMAT",
-      "productos cosméticos",
       "retiro de mercado",
       "seguridad de producto",
-      "comercio exterior"
+      "cosméticos",
+      "bloqueo operativo"
     ],
-    "titulo": "Retiro del mercado de crema hidratante AUREN+ FPS 30 por decisión de ANMAT",
-    "resumen": "La ANMAT ha dispuesto el retiro preventivo del mercado de la crema hidratante marca AUREN+ FPS 30. La medida exige el cese de comercialización y distribución del producto mencionado.",
-    "queSignifica": "El importador debe verificar si cuenta con stock de este lote y suspender inmediatamente su despacho a plaza o venta. Se recomienda revisar el inventario y coordinar con el servicio de despacho el cumplimiento de las medidas de retiro dictadas por la autoridad sanitaria.",
+    "titulo": "Retiro preventivo del mercado: Crema Hidratante de Día FPS 30 marca AUREN+",
+    "resumen": "La ANMAT ha ordenado el retiro del mercado del producto cosmético 'Crema Hidratante de Día FPS 30, marca AUREN+'. Esta medida responde a una alerta sanitaria que exige el cese inmediato de su comercialización y distribución.",
+    "queSignifica": "Verifique su inventario para detectar existencias de este producto y detenga cualquier despacho o venta. Se sugiere consultar con su departamento de calidad y revisar si el producto se encuentra en procesos de importación pendientes para evaluar la pertinencia de la operación.",
     "fuente": {
       "nombre": "ANMAT – Alertas",
       "url": "https://www.argentina.gob.ar/noticias/retiro-del-mercado-del-producto-crema-hidratante-de-dia-fps-30-marca-auren-0"
     },
     "publicadoEn": "2026-12-30T17:46:22.413Z",
-    "actualizadoEn": "2026-12-30T17:46:27.857Z"
+    "actualizadoEn": "2026-12-31T17:40:43.557Z"
+  },
+  {
+    "id": "2026-12-31-anmat-implementa-actualizacion-anual-obligatoria-de-datos-para-establecimientos-ad9dd6",
+    "slug": "anmat-implementa-actualizacion-anual-obligatoria-de-datos-para-establecimientos",
+    "organismo": "ANMAT / INAL",
+    "fecha": "2026-12-28",
+    "impacto": "medio",
+    "categoria": "normativa",
+    "tags": [
+      "ANMAT",
+      "Registro de Establecimientos",
+      "Fiscalización",
+      "Declaración Jurada",
+      "Cumplimiento"
+    ],
+    "titulo": "ANMAT implementa actualización anual obligatoria de datos para establecimientos",
+    "resumen": "Se establece la obligación de presentar una declaración jurada anual para actualizar los datos de los establecimientos y acreditar el cumplimiento normativo ante la ANMAT.",
+    "queSignifica": "Deberá verificar si su establecimiento se encuentra alcanzado por esta medida y preparar la documentación necesaria para la presentación anual de la declaración jurada. Se recomienda consultar con su asesor técnico o responsable sanitario para asegurar el cumplimiento y evitar futuras restricciones en sus trámites.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42930"
+    },
+    "publicadoEn": "2026-12-28T20:31:41.334Z",
+    "actualizadoEn": "2026-12-31T17:40:43.557Z"
+  },
+  {
+    "id": "2026-12-31-cambios-en-la-identificacion-de-patentes-para-el-ingreso-a-la-terminal-exolgan-85fbe6",
+    "slug": "cambios-en-la-identificacion-de-patentes-para-el-ingreso-a-la-terminal-exolgan",
+    "organismo": "Aduana",
+    "fecha": "2026-12-28",
+    "impacto": "bajo",
+    "categoria": "logistica",
+    "tags": [
+      "Exolgan",
+      "puerto",
+      "patentes",
+      "ingreso",
+      "transporte"
+    ],
+    "titulo": "Cambios en la identificación de patentes para el ingreso a la terminal Exolgan",
+    "resumen": "La terminal portuaria Exolgan actualizó el procedimiento para la identificación y registro de las patentes de los vehículos de transporte.",
+    "queSignifica": "Se recomienda a los operadores logísticos y despachantes verificar con sus transportistas que el registro de las patentes cumpla con los nuevos requisitos informados por la terminal para evitar demoras en el acceso.",
+    "fuente": {
+      "nombre": "Centro Despachantes de Aduana – Noticias",
+      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42925"
+    },
+    "publicadoEn": "2026-12-23T16:58:36.065Z",
+    "actualizadoEn": "2026-12-31T17:40:43.557Z"
+  },
+  {
+    "id": "2026-12-31-auditoria-de-eeuu-a-senasa-sobre-el-programa-de-preembarque-de-frutas-6ad0d1",
+    "slug": "auditoria-de-eeuu-a-senasa-sobre-el-programa-de-preembarque-de-frutas",
+    "organismo": "SENASA",
+    "fecha": "2026-12-28",
+    "impacto": "bajo",
+    "categoria": "exportacion",
+    "tags": [
+      "fitosanitario",
+      "preembarque",
+      "frutas",
+      "barreras no arancelarias",
+      "certificación"
+    ],
+    "titulo": "Auditoría de EE.UU. a SENASA sobre el programa de preembarque de frutas",
+    "resumen": "Autoridades fitosanitarias estadounidenses realizaron auditorías en sitios de inspección y empaque en Río Negro y Neuquén. La actividad busca mantener la continuidad del programa de preembarque para la exportación de frutas.",
+    "queSignifica": "Los exportadores del sector frutícola deben revisar que sus establecimientos y procesos cumplan estrictamente con los protocolos vigentes. Se recomienda monitorear eventuales actualizaciones en los requisitos técnicos exigidos por el APHIS-USDA para evitar contingencias en futuras operaciones.",
+    "fuente": {
+      "nombre": "SENASA Comunica",
+      "url": "https://www.argentina.gob.ar/noticias/autoridades-fitosanitarias-de-eeuu-verificaron-con-senasa-el-programa-de-preembarque-para"
+    },
+    "publicadoEn": "2026-12-28T20:31:53.893Z",
+    "actualizadoEn": "2026-12-31T17:40:43.557Z"
   },
   {
     "id": "2026-12-30-actualizacion-de-regimenes-de-percepcion-de-impuestos-en-importaciones-051e3b",
@@ -165,78 +262,6 @@
     },
     "normativaRef": "Resolución General 5943/2026",
     "publicadoEn": "2026-12-28T20:31:36.272Z",
-    "actualizadoEn": "2026-12-30T17:46:27.857Z"
-  },
-  {
-    "id": "2026-12-30-implementacion-de-declaracion-jurada-anual-obligatoria-para-establecimientos-anm-e62ee9",
-    "slug": "implementacion-de-declaracion-jurada-anual-obligatoria-para-establecimientos-anm",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-28",
-    "impacto": "medio",
-    "categoria": "normativa",
-    "tags": [
-      "ANMAT",
-      "habilitaciones",
-      "cumplimiento",
-      "fiscalización",
-      "registros"
-    ],
-    "titulo": "Implementación de declaración jurada anual obligatoria para establecimientos ANMAT",
-    "resumen": "Se establece la obligación de actualizar anualmente los datos de los establecimientos y acreditar el cumplimiento de la normativa vigente mediante declaración jurada. Esta medida busca optimizar la trazabilidad y fiscalización del organismo.",
-    "queSignifica": "Debe revisar el estado de sus habilitaciones y asegurarse de contar con la documentación técnica actualizada para presentar la declaración jurada en los plazos que determine la autoridad. Se recomienda verificar los nuevos requerimientos en el portal de trámites a distancia para evitar inconsistencias en futuras operaciones.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42930"
-    },
-    "publicadoEn": "2026-12-28T20:31:41.334Z",
-    "actualizadoEn": "2026-12-30T17:46:27.857Z"
-  },
-  {
-    "id": "2026-12-30-cambios-en-el-procedimiento-de-identificacion-de-patentes-en-exolgan-9ee4c1",
-    "slug": "cambios-en-el-procedimiento-de-identificacion-de-patentes-en-exolgan",
-    "organismo": "Aduana",
-    "fecha": "2026-12-28",
-    "impacto": "medio",
-    "categoria": "logistica",
-    "tags": [
-      "EXOLGAN",
-      "terminal portuaria",
-      "puerto",
-      "logística",
-      "patentes"
-    ],
-    "titulo": "Cambios en el procedimiento de identificación de patentes en EXOLGAN",
-    "resumen": "La terminal EXOLGAN ha implementado modificaciones operativas en el registro y validación de patentes vehiculares para el ingreso y egreso de carga.",
-    "queSignifica": "Se sugiere verificar con su transportista o personal operativo que los vehículos cuenten con la documentación y datos actualizados conforme a los nuevos requerimientos de la terminal para evitar demoras en el acceso.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42925"
-    },
-    "publicadoEn": "2026-12-23T16:58:36.065Z",
-    "actualizadoEn": "2026-12-30T17:46:27.857Z"
-  },
-  {
-    "id": "2026-12-30-auditoria-de-eeuu-a-programas-de-preembarque-de-frutas-en-rio-negro-y-neuquen-000a0d",
-    "slug": "auditoria-de-eeuu-a-programas-de-preembarque-de-frutas-en-rio-negro-y-neuquen",
-    "organismo": "SENASA",
-    "fecha": "2026-12-28",
-    "impacto": "bajo",
-    "categoria": "exportacion",
-    "tags": [
-      "fitosanitario",
-      "preembarque",
-      "frutas",
-      "USDA",
-      "certificación"
-    ],
-    "titulo": "Auditoría de EE.UU. a programas de preembarque de frutas en Río Negro y Neuquén",
-    "resumen": "Autoridades fitosanitarias estadounidenses realizaron verificaciones conjuntas con SENASA en sitios de inspección y empaques.",
-    "queSignifica": "Los exportadores del sector frutícola deben revisar que sus protocolos de empaque y estándares fitosanitarios se mantengan alineados con las exigencias del programa de preembarque verificado, evitando posibles desviaciones en futuras inspecciones.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/autoridades-fitosanitarias-de-eeuu-verificaron-con-senasa-el-programa-de-preembarque-para"
-    },
-    "publicadoEn": "2026-12-28T20:31:53.893Z",
     "actualizadoEn": "2026-12-30T17:46:27.857Z"
   },
   {
@@ -460,169 +485,6 @@
       "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-el-destapa-canerias-de-la-marca-econor"
     },
     "publicadoEn": "2026-12-17T16:13:17.855Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-16-torres-eolicas-china-bd",
-    "slug": "torres-eolicas-china",
-    "organismo": "Ministerio de Economía",
-    "fecha": "2026-12-16",
-    "impacto": "medio",
-    "categoria": "importacion",
-    "tags": [
-      "Antidumping",
-      "China",
-      "Torres eólicas"
-    ],
-    "titulo": "Torres eólicas de China: sigue la investigación sin medidas provisionales",
-    "resumen": "La Resolución 529/2026 continúa la investigación por presunto dumping sobre determinadas torres eólicas industriales de acero y sus partes, originarias de China. En esta etapa no aplica medidas antidumping provisionales.",
-    "queSignifica": "Si tu operación puede estar alcanzada, cotejá descripción y origen con el artículo 1 y seguí la resolución final. Esta etapa no impone un derecho provisional.",
-    "fuente": {
-      "nombre": "Ministerio de Economía – Resolución 529/2026",
-      "url": "https://www.argentina.gob.ar/normativa/nacional/norma-433408/texto"
-    },
-    "normativaRef": "Resolución 529/2026",
-    "publicadoEn": "2026-12-20T02:20:38.687Z",
-    "actualizadoEn": "2026-12-20T02:20:38.687Z"
-  },
-  {
-    "id": "2026-12-16-record-agroindustria-bd",
-    "slug": "record-agroindustria",
-    "organismo": "Secretaría de Agricultura",
-    "fecha": "2026-12-16",
-    "impacto": "medio",
-    "categoria": "exportacion",
-    "tags": [
-      "Agroindustria",
-      "Aceites",
-      "Exportaciones"
-    ],
-    "titulo": "138 productos agroindustriales alcanzaron récords de exportación",
-    "resumen": "Agricultura informó que esos productos sumaron USD 18.802 millones entre enero y octubre de 2026. Entre ellos figuran aceite de soja, aceite y semillas de girasol y carne bovina.",
-    "queSignifica": "Es un dato para orientar el análisis comercial. El récord es en valor exportado: no implica necesariamente más volumen ni nuevas habilitaciones.",
-    "fuente": {
-      "nombre": "Secretaría de Agricultura, Ganadería y Pesca",
-      "url": "https://www.argentina.gob.ar/noticias/138-productos-agroindustriales-sumaron-usd18802-millones-en-los-primeros-10-meses-del-ano"
-    },
-    "publicadoEn": "2026-12-20T02:20:38.687Z",
-    "actualizadoEn": "2026-12-20T02:20:38.687Z"
-  },
-  {
-    "id": "2026-12-18-implementacion-de-vinculacion-obligatoria-entre-facturas-electronicas-y-permisos-130f69",
-    "slug": "implementacion-de-vinculacion-obligatoria-entre-facturas-electronicas-y-permisos",
-    "organismo": "Aduana",
-    "fecha": "2026-12-16",
-    "impacto": "medio",
-    "categoria": "normativa",
-    "tags": [
-      "SICNEA",
-      "Factura Electrónica",
-      "SIM",
-      "Permisos de Embarque",
-      "Control Aduanero"
-    ],
-    "titulo": "Implementación de vinculación obligatoria entre facturas electrónicas y permisos",
-    "resumen": "Se establece un nuevo procedimiento para la vinculación sistémica entre las facturas electrónicas y los permisos de embarque o destinos de importación.",
-    "queSignifica": "Debe verificar en el sistema Malvina la correcta asociación de los comprobantes electrónicos con sus respectivas destinaciones. Se recomienda auditar la consistencia de los datos para evitar inconsistencias en el cruce informativo aduanero.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42917"
-    },
-    "publicadoEn": "2026-12-16T19:45:39.687Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-18-cese-de-actividades-administrativas-en-el-cda-el-15-de-diciembre-96ff34",
-    "slug": "cese-de-actividades-administrativas-en-el-cda-el-15-de-diciembre",
-    "organismo": "Aduana",
-    "fecha": "2026-12-16",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "CDA",
-      "operatividad",
-      "gestión aduanera"
-    ],
-    "titulo": "Cese de actividades administrativas en el CDA el 15 de diciembre",
-    "resumen": "El Centro Despachantes de Aduana informa que suspenderá su atención presencial y administrativa el próximo 15 de diciembre.",
-    "queSignifica": "Se recomienda revisar las agendas de trámites internos ante la institución y verificar la disponibilidad de atención para evitar demoras en gestiones administrativas no operativas.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42899"
-    },
-    "publicadoEn": "2026-12-12T03:00:02.013Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-18-controles-de-senasa-al-transporte-de-productos-agropecuarios-en-la-pampa-y-san-l-f06027",
-    "slug": "controles-de-senasa-al-transporte-de-productos-agropecuarios-en-la-pampa-y-san-l",
-    "organismo": "SENASA",
-    "fecha": "2026-12-16",
-    "impacto": "bajo",
-    "categoria": "logistica",
-    "tags": [
-      "transporte terrestre",
-      "senasa",
-      "fiscalización",
-      "agroalimentos",
-      "logística"
-    ],
-    "titulo": "Controles de SENASA al transporte de productos agropecuarios en La Pampa y San Luis",
-    "resumen": "El SENASA realiza operativos de control en rutas para verificar el cumplimiento de las normas zoofitosanitarias en el transporte de carga viva y productos vegetales. El objetivo es asegurar el estatus sanitario y el cumplimiento de las normativas vigentes sobre inocuidad alimentaria.",
-    "queSignifica": "Se sugiere a los operadores de carga verificar que toda la documentación sanitaria y los certificados de tránsito estén vigentes y en orden para evitar demoras en los puestos de control carretero. Es recomendable asegurar que los transportistas cuenten con los permisos habilitantes correspondientes antes de iniciar la logística.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/verificacion-transporte-de-agroalimentos-vegetales-y-ganado-en-pie-en-rutas-de-la-pampa-y"
-    },
-    "publicadoEn": "2026-12-17T16:13:00.699Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-18-anmat-prohibe-la-comercializacion-y-uso-de-productos-cosmeticos-marca-ragnar-eb80c8",
-    "slug": "anmat-prohibe-la-comercializacion-y-uso-de-productos-cosmeticos-marca-ragnar",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-16",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "prohibición",
-      "cosméticos",
-      "fiscalización",
-      "seguridad sanitaria"
-    ],
-    "titulo": "ANMAT prohíbe la comercialización y uso de productos cosméticos marca RAGNAR",
-    "resumen": "La autoridad sanitaria dispuso la prohibición de uso, comercialización y distribución de diversos artículos cosméticos de la marca RAGNAR por carecer de registros sanitarios correspondientes.",
-    "queSignifica": "Verifique el stock actual y la mercadería en proceso de despacho de esta marca para evitar su comercialización. Se recomienda consultar el sistema VUCE/ANMAT y revisar la documentación de respaldo ante posibles bloqueos en la liberación a plaza.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-distintos-productos-cosmeticos-de-la-marca-ragnar"
-    },
-    "publicadoEn": "2026-12-16T19:46:39.998Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-18-prohibicion-de-comercializacion-y-uso-de-productos-medicos-marcas-aquilo-y-game--f2def5",
-    "slug": "prohibicion-de-comercializacion-y-uso-de-productos-medicos-marcas-aquilo-y-game-",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-16",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "productos médicos",
-      "prohibición",
-      "despacho a plaza",
-      "seguridad sanitaria"
-    ],
-    "titulo": "Prohibición de comercialización y uso de productos médicos marcas Aquilo y Game Ready",
-    "resumen": "La ANMAT prohibió el uso, comercialización y distribución en todo el país de todos los productos médicos identificados bajo las marcas Aquilo y Game Ready. La medida responde a la falta de registros sanitarios que autoricen su ingreso y venta en el mercado nacional.",
-    "queSignifica": "El importador debe verificar si posee stock o despachos en curso de estos productos y abstenerse de ingresarlos a consumo. Se sugiere auditar el inventario y consultar con el servicio técnico o legal para evitar sanciones administrativas o el decomiso de la mercadería por parte de la Aduana.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-medicos-de-las-marcas-aquilo-y-game-ready"
-    },
-    "publicadoEn": "2026-12-16T19:46:45.293Z",
     "actualizadoEn": "2026-12-18T16:03:12.521Z"
   }
 ]
