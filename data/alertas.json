@@ -1,31 +1,31 @@
 [
   {
-    "id": "2026-12-31-actualizacion-del-tipo-de-cambio-de-referencia-del-bcra-para-el-mulc-3e2755",
-    "slug": "actualizacion-del-tipo-de-cambio-de-referencia-del-bcra-para-el-mulc",
+    "id": "2027-01-01-actualizacion-del-tipo-de-cambio-oficial-del-bcra-al-31122026-c44f69",
+    "slug": "actualizacion-del-tipo-de-cambio-oficial-del-bcra-al-31122026",
     "organismo": "BCRA",
-    "fecha": "2026-12-31",
-    "impacto": "medio",
+    "fecha": "2027-01-01",
+    "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
       "MULC",
       "tipo de cambio",
-      "divisas",
       "BCRA",
-      "valoracion"
+      "divisas",
+      "operativa cambiaria"
     ],
-    "titulo": "Actualización del tipo de cambio de referencia del BCRA para el MULC",
-    "resumen": "El BCRA establece el valor de referencia del dólar oficial para las operaciones cursadas a través del Mercado Único y Libre de Cambios.",
-    "queSignifica": "Se debe verificar este valor para la correcta valuación de costos en pesos y la liquidación de operaciones cambiarias. Se sugiere validar con el banco interviniente la aplicación de esta cotización para el pago de importaciones o cobro de exportaciones.",
+    "titulo": "Actualización del tipo de cambio oficial del BCRA al 31/12/2026",
+    "resumen": "Se ha publicado la cotización del dólar estadounidense en el Mercado Único y Libre de Cambios para la fecha indicada.",
+    "queSignifica": "Utilice esta referencia para el cálculo de costos operativos y liquidación de divisas. Se recomienda verificar la aplicación de esta cotización con su entidad bancaria interviniente antes de formalizar pagos o cobros.",
     "fuente": {
       "nombre": "BCRA – Estadísticas Cambiarias",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Tipos_de_cambio_repo.asp"
     },
     "publicadoEn": "2026-06-28T15:11:17.497Z",
-    "actualizadoEn": "2026-12-31T17:40:43.557Z"
+    "actualizadoEn": "2027-01-01T17:53:24.217Z"
   },
   {
-    "id": "2026-12-31-cronograma-de-turnos-y-giros-de-verificadores-aduaneros-040127-al-100127-5371d6",
-    "slug": "cronograma-de-turnos-y-giros-de-verificadores-aduaneros-040127-al-100127",
+    "id": "2027-01-01-cronograma-de-giros-de-verificadores-aduaneros-040127-al-100127-b9c501",
+    "slug": "cronograma-de-giros-de-verificadores-aduaneros-040127-al-100127",
     "organismo": "Aduana",
     "fecha": "2026-12-30",
     "impacto": "bajo",
@@ -33,119 +33,118 @@
     "tags": [
       "verificadores",
       "aduana",
-      "operativa",
-      "despacho",
-      "control"
+      "control aduanero",
+      "operativa"
     ],
-    "titulo": "Cronograma de turnos y giros de verificadores aduaneros 04/01/27 al 10/01/27",
-    "resumen": "El CDA ha publicado la nómina y los turnos de los verificadores aduaneros vigentes para la segunda semana de enero de 2027. Esta información detalla la asignación de funcionarios por sección.",
-    "queSignifica": "Debe verificar la asignación de turno de su destinación según el cronograma para coordinar las inspecciones físicas. Se sugiere revisar la disponibilidad de los funcionarios en la sección correspondiente para evitar demoras en el despacho.",
+    "titulo": "Cronograma de giros de verificadores aduaneros 04/01/27 al 10/01/27",
+    "resumen": "El CDA publica la nómina de los funcionarios asignados a las tareas de verificación para el período indicado.",
+    "queSignifica": "Se recomienda revisar el cronograma para identificar al verificador asignado a sus destinaciones y coordinar la presencia en los canales de selectividad correspondientes.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42935"
     },
     "publicadoEn": "2026-12-31T17:39:49.349Z",
-    "actualizadoEn": "2026-12-31T17:40:43.557Z"
+    "actualizadoEn": "2027-01-01T17:53:24.217Z"
   },
   {
-    "id": "2026-12-31-cronograma-de-atencion-en-terminales-portuarias-por-las-fiestas-2026-e0dc75",
-    "slug": "cronograma-de-atencion-en-terminales-portuarias-por-las-fiestas-2026",
+    "id": "2027-01-01-cronogramas-de-operacion-en-terminales-portuarias-para-las-fiestas-2026-31447e",
+    "slug": "cronogramas-de-operacion-en-terminales-portuarias-para-las-fiestas-2026",
     "organismo": "Aduana",
     "fecha": "2026-12-30",
     "impacto": "bajo",
     "categoria": "logistica",
     "tags": [
-      "cronograma operativo",
       "terminales portuarias",
-      "logística",
-      "gestión de carga",
-      "aduanas"
+      "cronograma operativo",
+      "logistica",
+      "puertos",
+      "gestion de carga"
     ],
-    "titulo": "Cronograma de atención en terminales portuarias por las Fiestas 2026",
-    "resumen": "El informe detalla los horarios y guardias operativas en las terminales portuarias durante los feriados de fin de año. El objetivo es coordinar la logística de las operaciones de comercio exterior en periodos de baja actividad.",
-    "queSignifica": "Se recomienda consultar los horarios específicos de cada terminal para evitar demoras en la liberación o ingreso de mercadería. Es prudente verificar con sus proveedores logísticos si existen restricciones particulares para programar los movimientos de carga con anticipación.",
+    "titulo": "Cronogramas de operación en terminales portuarias para las fiestas 2026",
+    "resumen": "El CDA publica los horarios de atención y operatividad de las terminales portuarias durante las festividades de 2026. La información detalla las guardias y disponibilidad de servicios esenciales en dichas fechas.",
+    "queSignifica": "Se sugiere verificar los cronogramas específicos de las terminales involucradas en sus operaciones para prever posibles demoras en el retiro o ingreso de cargas. Es recomendable coordinar los turnos con los transportistas y depósitos fiscales con antelación.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42913"
     },
     "publicadoEn": "2026-12-21T19:38:49.336Z",
-    "actualizadoEn": "2026-12-31T17:40:43.557Z"
+    "actualizadoEn": "2027-01-01T17:53:24.217Z"
   },
   {
-    "id": "2026-12-31-nuevo-subtramite-sita-muela-en-el-sistema-sicnea-1fe120",
-    "slug": "nuevo-subtramite-sita-muela-en-el-sistema-sicnea",
+    "id": "2027-01-01-nuevo-subtramite-sita-muela-para-gestion-a-traves-de-sicnea-4c3712",
+    "slug": "nuevo-subtramite-sita-muela-para-gestion-a-traves-de-sicnea",
     "organismo": "Aduana",
     "fecha": "2026-12-30",
-    "impacto": "bajo",
+    "impacto": "medio",
     "categoria": "normativa",
     "tags": [
       "SICNEA",
       "SITA",
       "MUELA",
-      "Despachante de Aduanas",
-      "Gestión Documental"
+      "ARCA",
+      "Aduana"
     ],
-    "titulo": "Nuevo subtrámite SITA - MUELA en el sistema SICNEA",
-    "resumen": "Se comunica la implementación de un nuevo subtrámite dentro del sistema SITA denominado MUELA para la gestión de comunicaciones en SICNEA.",
-    "queSignifica": "Se sugiere verificar las notificaciones en el buzón electrónico y consultar la guía de uso del sistema SITA para identificar si sus operaciones requieren el uso de este nuevo subtrámite para presentaciones futuras.",
+    "titulo": "Nuevo subtrámite SITA - MUELA para gestión a través de SICNEA",
+    "resumen": "Se implementa un nuevo subtrámite dentro del sistema SITA para la gestión de solicitudes ante la División Análisis de la Aduana.",
+    "queSignifica": "Se recomienda verificar en la plataforma SITA la disponibilidad de esta nueva opción y evaluar si corresponde a sus presentaciones pendientes. Consulte con su despachante la aplicación de este procedimiento para sus trámites vigentes.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42934"
     },
     "publicadoEn": "2026-12-30T17:45:52.719Z",
-    "actualizadoEn": "2026-12-31T17:40:43.557Z"
+    "actualizadoEn": "2027-01-01T17:53:24.217Z"
   },
   {
-    "id": "2026-12-31-cese-de-actividades-del-centro-despachantes-de-aduana-por-festividades-2026-a8a9d8",
-    "slug": "cese-de-actividades-del-centro-despachantes-de-aduana-por-festividades-2026",
+    "id": "2027-01-01-suspension-de-actividades-del-cda-por-festividades-de-fin-de-ano-2026-a155e6",
+    "slug": "suspension-de-actividades-del-cda-por-festividades-de-fin-de-ano-2026",
     "organismo": "Aduana",
     "fecha": "2026-12-29",
     "impacto": "bajo",
     "categoria": "logistica",
     "tags": [
-      "operatividad aduanera",
-      "cierre de operaciones",
-      "gestión documental",
-      "plazos",
-      "logística"
+      "cierre operativo",
+      "fechas especiales",
+      "aduana",
+      "gestion operativa",
+      "cronograma"
     ],
-    "titulo": "Cese de actividades del Centro Despachantes de Aduana por festividades 2026",
-    "resumen": "El CDA informa la suspensión de actividades administrativas durante los días 24, 25 y fechas de cierre por fin de año.",
-    "queSignifica": "Se recomienda revisar el cronograma de guardias y plazos operativos para evitar demoras en el despacho de mercaderías. Es aconsejable anticipar la gestión de documentos críticos antes de las fechas mencionadas.",
+    "titulo": "Suspensión de actividades del CDA por festividades de fin de año 2026",
+    "resumen": "El CDA informa el cese de sus actividades administrativas durante las jornadas de Navidad y Año Nuevo de 2026. La medida responde a la observancia de las festividades por parte de la institución.",
+    "queSignifica": "Se recomienda revisar el cronograma de disponibilidad de servicios administrativos y prever la presentación de documentación con antelación. Verifique la operatividad de las terminales y dependencias aduaneras de su jurisdicción para evitar demoras en sus trámites.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42919"
     },
     "publicadoEn": "2026-12-21T19:38:37.312Z",
-    "actualizadoEn": "2026-12-31T17:40:43.557Z"
+    "actualizadoEn": "2027-01-01T17:53:24.217Z"
   },
   {
-    "id": "2026-12-31-beneficios-por-pago-anticipado-de-cuota-social-del-cda-157ff3",
-    "slug": "beneficios-por-pago-anticipado-de-cuota-social-del-cda",
+    "id": "2027-01-01-beneficios-por-pago-anticipado-de-la-cuota-social-del-cda-48fa77",
+    "slug": "beneficios-por-pago-anticipado-de-la-cuota-social-del-cda",
     "organismo": "Aduana",
     "fecha": "2026-12-29",
     "impacto": "bajo",
     "categoria": "normativa",
     "tags": [
       "CDA",
-      "Cuota social",
-      "Gestión administrativa",
-      "Costos operativos",
-      "Despachantes"
+      "gestión administrativa",
+      "cuota social",
+      "costos operativos",
+      "despachante de aduana"
     ],
-    "titulo": "Beneficios por pago anticipado de cuota social del CDA",
-    "resumen": "El CDA ofrece descuentos económicos a sus asociados mediante la modalidad de pago anual o semestral de la cuota social.",
-    "queSignifica": "Se recomienda a los despachantes asociados verificar las condiciones y plazos vigentes en la web del CDA para evaluar si esta opción representa un ahorro financiero para su estructura de costos.",
+    "titulo": "Beneficios por pago anticipado de la cuota social del CDA",
+    "resumen": "El Centro Despachantes de Aduana ofrece descuentos a sus asociados por el pago anual o semestral de la cuota social.",
+    "queSignifica": "Se sugiere verificar las condiciones y plazos de pago vigentes en la plataforma del CDA para evaluar el ahorro financiero en los gastos administrativos de la matrícula.",
     "fuente": {
       "nombre": "Centro Despachantes de Aduana – Noticias",
       "url": "https://www.cda.org.ar/detalle_noticia.php?id=42908"
     },
     "publicadoEn": "2026-12-12T03:00:06.902Z",
-    "actualizadoEn": "2026-12-31T17:40:43.557Z"
+    "actualizadoEn": "2027-01-01T17:53:24.217Z"
   },
   {
-    "id": "2026-12-31-retiro-preventivo-del-mercado-crema-hidratante-de-dia-fps-30-marca-auren-661a99",
-    "slug": "retiro-preventivo-del-mercado-crema-hidratante-de-dia-fps-30-marca-auren",
+    "id": "2027-01-01-retiro-voluntario-del-mercado-de-crema-hidratante-fps-30-marca-auren-51c65e",
+    "slug": "retiro-voluntario-del-mercado-de-crema-hidratante-fps-30-marca-auren",
     "organismo": "ANMAT / INAL",
     "fecha": "2026-12-29",
     "impacto": "alto",
@@ -153,19 +152,19 @@
     "tags": [
       "ANMAT",
       "retiro de mercado",
-      "seguridad de producto",
-      "cosméticos",
-      "bloqueo operativo"
+      "seguridad sanitaria",
+      "alerta sanitaria",
+      "control de mercaderia"
     ],
-    "titulo": "Retiro preventivo del mercado: Crema Hidratante de Día FPS 30 marca AUREN+",
-    "resumen": "La ANMAT ha ordenado el retiro del mercado del producto cosmético 'Crema Hidratante de Día FPS 30, marca AUREN+'. Esta medida responde a una alerta sanitaria que exige el cese inmediato de su comercialización y distribución.",
-    "queSignifica": "Verifique su inventario para detectar existencias de este producto y detenga cualquier despacho o venta. Se sugiere consultar con su departamento de calidad y revisar si el producto se encuentra en procesos de importación pendientes para evaluar la pertinencia de la operación.",
+    "titulo": "Retiro voluntario del mercado de Crema Hidratante FPS 30 marca AUREN+",
+    "resumen": "La ANMAT ordenó el retiro preventivo del mercado del producto cosmético Crema Hidratante de Día FPS 30 marca AUREN+ por irregularidades detectadas.",
+    "queSignifica": "Verifique si dispone de stock de este producto en sus depósitos, proceda a su aislamiento preventivo y consulte con el responsable inscripto para gestionar su disposición final o devolución.",
     "fuente": {
       "nombre": "ANMAT – Alertas",
       "url": "https://www.argentina.gob.ar/noticias/retiro-del-mercado-del-producto-crema-hidratante-de-dia-fps-30-marca-auren-0"
     },
     "publicadoEn": "2026-12-30T17:46:22.413Z",
-    "actualizadoEn": "2026-12-31T17:40:43.557Z"
+    "actualizadoEn": "2027-01-01T17:53:24.217Z"
   },
   {
     "id": "2026-12-31-anmat-implementa-actualizacion-anual-obligatoria-de-datos-para-establecimientos-ad9dd6",
@@ -392,99 +391,5 @@
     },
     "publicadoEn": "2026-12-20T02:20:38.687Z",
     "actualizadoEn": "2026-12-20T02:20:38.687Z"
-  },
-  {
-    "id": "2026-12-18-aviso-de-misa-en-memoria-del-past-president-gustavo-daniel-lopez-d19722",
-    "slug": "aviso-de-misa-en-memoria-del-past-president-gustavo-daniel-lopez",
-    "organismo": "Aduana",
-    "fecha": "2026-12-17",
-    "impacto": "bajo",
-    "categoria": "normativa",
-    "tags": [
-      "institucional",
-      "novedad",
-      "cda"
-    ],
-    "titulo": "Aviso de misa en memoria del Past President Gustavo Daniel López",
-    "resumen": "El Centro Despachantes de Aduana convoca a sus asociados a una misa conmemorativa.",
-    "queSignifica": "Es una comunicación meramente institucional sin impacto en la operatoria aduanera. Se sugiere verificar el calendario institucional si desea asistir por motivos profesionales o personales.",
-    "fuente": {
-      "nombre": "Centro Despachantes de Aduana – Noticias",
-      "url": "https://www.cda.org.ar/detalle_noticia.php?id=42896"
-    },
-    "publicadoEn": "2026-12-03T12:12:02.756Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-18-plazo-de-inscripcion-para-exportadores-de-granos-con-destino-a-china-f4a3a2",
-    "slug": "plazo-de-inscripcion-para-exportadores-de-granos-con-destino-a-china",
-    "organismo": "SENASA",
-    "fecha": "2026-12-17",
-    "impacto": "alto",
-    "categoria": "exportacion",
-    "tags": [
-      "SENASA",
-      "exportacion granos",
-      "China",
-      "registro",
-      "fitosanitario"
-    ],
-    "titulo": "Plazo de inscripción para exportadores de granos con destino a China",
-    "resumen": "Se abre la ventana de inscripción ante SENASA para empresas que deseen exportar cebada, trigo, soja, sorgo y maíz a China.",
-    "queSignifica": "Los exportadores del rubro deben verificar si sus plantas y establecimientos requieren esta habilitación específica. Se sugiere gestionar la solicitud antes del 28 de diciembre para evitar la imposibilidad de operar embarques hacia dicho mercado.",
-    "fuente": {
-      "nombre": "SENASA Comunica",
-      "url": "https://www.argentina.gob.ar/noticias/inscripcion-para-exportadores-de-granos-de-cebada-trigo-soja-sorgo-y-maiz-china-4"
-    },
-    "publicadoEn": "2026-12-18T16:02:03.936Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-18-anmat-prohibe-la-comercializacion-de-productos-cosmeticos-marcas-anza-y-azba-d04672",
-    "slug": "anmat-prohibe-la-comercializacion-de-productos-cosmeticos-marcas-anza-y-azba",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-17",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "prohibición",
-      "productos cosméticos",
-      "ventanilla única",
-      "cumplimiento normativo"
-    ],
-    "titulo": "ANMAT prohíbe la comercialización de productos cosméticos marcas ANZA y AZBA",
-    "resumen": "La autoridad sanitaria dispuso la prohibición de comercialización, uso y distribución de todos los productos cosméticos rotulados bajo las marcas ANZA y AZBA por carecer de registros ante el organismo. La medida se fundamenta en riesgos a la salud por falta de garantías de seguridad y eficacia.",
-    "queSignifica": "El importador debe verificar si posee stock en plaza o embarques en curso de estas marcas para frenar preventivamente su despacho o comercialización. Se recomienda consultar con el servicio técnico y el área de asuntos regulatorios para asegurar el cumplimiento ante el sistema VUCE y evitar sanciones aduaneras.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-cosmeticos-de-las-marcas-anza-y-azba"
-    },
-    "publicadoEn": "2026-12-17T16:13:11.738Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
-  },
-  {
-    "id": "2026-12-18-prohibicion-de-comercializacion-y-uso-del-destapa-canerias-marca-econor-90ceb2",
-    "slug": "prohibicion-de-comercializacion-y-uso-del-destapa-canerias-marca-econor",
-    "organismo": "ANMAT / INAL",
-    "fecha": "2026-12-17",
-    "impacto": "alto",
-    "categoria": "importacion",
-    "tags": [
-      "ANMAT",
-      "prohibición comercialización",
-      "productos químicos",
-      "seguridad sanitaria",
-      "gestión de residuos"
-    ],
-    "titulo": "Prohibición de comercialización y uso del destapa cañerías marca ECONOR",
-    "resumen": "La ANMAT ha prohibido la comercialización y uso de todos los productos marca ECONOR en todo el territorio nacional. La medida se fundamenta en la falta de registros sanitarios y habilitaciones necesarias para su distribución.",
-    "queSignifica": "Verifique su inventario actual para asegurar que no contenga productos de dicha marca. En caso de tener despachos en curso o stock en depósito, consulte con su técnica legal sobre los protocolos de restricción para evitar sanciones en el despacho a plaza.",
-    "fuente": {
-      "nombre": "ANMAT – Alertas",
-      "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-el-destapa-canerias-de-la-marca-econor"
-    },
-    "publicadoEn": "2026-12-17T16:13:17.855Z",
-    "actualizadoEn": "2026-12-18T16:03:12.521Z"
   }
 ]
